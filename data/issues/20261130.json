@@ -1,0 +1,2393 @@
+{
+  "date": "2026-11-30",
+  "data_as_of": "2026-11-30",
+  "source_ark": "當日方舟運算檔案",
+  "issue_no": 135,
+  "day": "MONDAY",
+  "brief_label": "早盤觀察",
+  "session_label": "11/30 10:08盤中｜美股11/27提早收盤",
+  "title": "美股科技反彈帶動早盤，水位下修限制追價",
+  "ark": {
+    "water_level": 77.6,
+    "holding_allocation_suggestion": "77.6%",
+    "prev": 82.7,
+    "previous_water_level": 82.7,
+    "delta": -5.1,
+    "change": -5.1,
+    "direction": "下降",
+    "as_of": "2026-11-30",
+    "captured_at": "2026-11-30T01:05:36Z",
+    "source_time": "09:05",
+    "comparison_date": "2026-11-27",
+    "previous_trading_date": "2026-11-27",
+    "comparison_is_provisional": false,
+    "source_file": "data/sources/20261130-ark/ark_stocks.json",
+    "source_sha256": "afc93f1bd9b15096cda29a1c5dd912ccf487e7b057d3ff8ca872b2e3d19b4b39",
+    "note": "水位為方舟配置建議，非私人實際持倉；與前一開市日11/27比較，不使用非交易日紀錄。"
+  },
+  "etf": {
+    "value": [
+      {
+        "code": "00875",
+        "name": "國泰網路資安",
+        "rank": 1,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "62.8",
+        "change": "▲1.45(2.36%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 62.8｜▲1.45(2.36%)"
+      },
+      {
+        "code": "00678",
+        "name": "群益那斯達克生技",
+        "rank": 2,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 47.07｜折溢價 0.98%",
+        "nav": "47.07",
+        "premium": "0.98%"
+      },
+      {
+        "code": "00960",
+        "name": "野村全球航運龍頭",
+        "rank": 3,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 21.05｜折溢價 0.24%",
+        "nav": "21.05",
+        "premium": "0.24%"
+      },
+      {
+        "code": "00701",
+        "name": "國泰股利精選30",
+        "rank": 4,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "39.5",
+        "change": "▲0.69(1.78%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 39.5｜▲0.69(1.78%)"
+      },
+      {
+        "code": "00939",
+        "name": "統一台灣高息動能",
+        "rank": 5,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "22.18",
+        "change": "▲0.5(2.31%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 22.18｜▲0.5(2.31%)"
+      },
+      {
+        "code": "0055",
+        "name": "元大MSCI金融",
+        "rank": 6,
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png",
+        "source_sha256": "73303c51e86d914c271db85212d063fc87f0b93ae8617a1fe1dc342729bf9fde",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "43",
+        "change": "▲0.88(2.09%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 43｜▲0.88(2.09%)"
+      },
+      {
+        "code": "00918",
+        "name": "大華優利高填息30",
+        "rank": 7,
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png",
+        "source_sha256": "3c225187c0a7038457095ea486a917bdeae1ace0e0ec5bf14db6ce8e2e57b526",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "30.73",
+        "change": "▲0.55(1.82%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 30.73｜▲0.55(1.82%)"
+      },
+      {
+        "code": "00972",
+        "name": "野村日本動能高息",
+        "rank": 8,
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png",
+        "source_sha256": "3c225187c0a7038457095ea486a917bdeae1ace0e0ec5bf14db6ce8e2e57b526",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 22.53｜折溢價 -1.02%",
+        "nav": "22.53",
+        "premium": "-1.02%"
+      },
+      {
+        "code": "00956",
+        "name": "中信日經高股息",
+        "rank": 9,
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png",
+        "source_sha256": "3c225187c0a7038457095ea486a917bdeae1ace0e0ec5bf14db6ce8e2e57b526",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "13.6",
+        "change": "▲0.12(0.89%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 13.6｜▲0.12(0.89%)"
+      },
+      {
+        "code": "00731",
+        "name": "復華富時高息低波",
+        "rank": 10,
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png",
+        "source_sha256": "3c225187c0a7038457095ea486a917bdeae1ace0e0ec5bf14db6ce8e2e57b526",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "90.2",
+        "change": "▲1.65(1.86%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 90.2｜▲1.65(1.86%)"
+      }
+    ],
+    "rising": [
+      {
+        "code": "00682U",
+        "name": "期元大美元指數",
+        "rank": 1,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 21.67｜折溢價 -0.92%",
+        "nav": "21.67",
+        "premium": "-0.92%"
+      },
+      {
+        "code": "00846B",
+        "name": "富邦歐洲銀行債",
+        "rank": 2,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 35.61｜折溢價 -0.02%",
+        "nav": "35.61",
+        "premium": "-0.02%"
+      },
+      {
+        "code": "00683L",
+        "name": "期元大美元指正2",
+        "rank": 3,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 23.76｜折溢價 -1.26%",
+        "nav": "23.76",
+        "premium": "-1.26%"
+      },
+      {
+        "code": "00791B",
+        "name": "復華信用債1-5",
+        "rank": 4,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 58.09｜折溢價 0.11%",
+        "nav": "58.09",
+        "premium": "0.11%"
+      },
+      {
+        "code": "00860B",
+        "name": "群益1-5Y投資級債",
+        "rank": 5,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 38.94｜折溢價 -0.01%",
+        "nav": "38.94",
+        "premium": "-0.01%"
+      },
+      {
+        "code": "00687C",
+        "name": "國泰20年美債+櫃U",
+        "rank": 6,
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png",
+        "source_sha256": "d652e3a191398456d652c54a860fcb1a902bd528e6facc740f3ed07a67381e8b",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing_nav_not_price",
+        "meta": "股價 —｜即時淨值 9.07｜折溢價 0.46%",
+        "nav": "9.07",
+        "premium": "0.46%"
+      },
+      {
+        "code": "00967B",
+        "name": "元大優息美債",
+        "rank": 7,
+        "source_file": "data/sources/20261130-ark/05_ETF升溫區_2.png",
+        "source_sha256": "76b48bbc18ae068e01a7d8996d8379f3129bf354242be6f90246b4601f4a69dc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "9.08",
+        "change": "▼0.07(-0.77%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 9.08｜▼0.07(-0.77%)"
+      }
+    ],
+    "overlap": [],
+    "overlap_names": {},
+    "note": "09:05–09:08方舟卡片快照；缺報價保留空值，不以淨值或營收補作股價。"
+  },
+  "stocks": {
+    "value": [
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "rank": 1,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "48",
+        "change": "▲0.95(2.02%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 48｜▲0.95(2.02%)"
+      },
+      {
+        "code": "2892",
+        "name": "第一金",
+        "rank": 2,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "36.3",
+        "change": "▲0.6(1.68%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 36.3｜▲0.6(1.68%)"
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "rank": 3,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "105.5",
+        "change": "▲1.5(1.44%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 105.5｜▲1.5(1.44%)"
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "rank": 4,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "36.25",
+        "change": "▲1.2(3.42%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 36.25｜▲1.2(3.42%)"
+      },
+      {
+        "code": "2884",
+        "name": "玉山金",
+        "rank": 5,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "40.55",
+        "change": "▲0.05(0.12%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 40.55｜▲0.05(0.12%)"
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "rank": 6,
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png",
+        "source_sha256": "886668bf91fb645c20cd7ced362e9823810bbfcfbbbd22b5bc4abd129432afdb",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "127.5",
+        "change": "▲4(3.24%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 127.5｜▲4(3.24%)"
+      },
+      {
+        "code": "8069",
+        "name": "元太",
+        "rank": 7,
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png",
+        "source_sha256": "5327299d0bd1dc3fcc9572ec3ce6efe21bbfdfbebcaace54de628a9606eae344",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "127.5",
+        "change": "▲3(2.41%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 127.5｜▲3(2.41%)"
+      },
+      {
+        "code": "1476",
+        "name": "儒鴻",
+        "rank": 8,
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png",
+        "source_sha256": "5327299d0bd1dc3fcc9572ec3ce6efe21bbfdfbebcaace54de628a9606eae344",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "379",
+        "change": "▲10(2.71%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 379｜▲10(2.71%)"
+      },
+      {
+        "code": "8464",
+        "name": "億豐",
+        "rank": 9,
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png",
+        "source_sha256": "5327299d0bd1dc3fcc9572ec3ce6efe21bbfdfbebcaace54de628a9606eae344",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "353",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 353｜0(0%)"
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "rank": 10,
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png",
+        "source_sha256": "5327299d0bd1dc3fcc9572ec3ce6efe21bbfdfbebcaace54de628a9606eae344",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "69.5",
+        "change": "▲0.6(0.87%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 69.5｜▲0.6(0.87%)"
+      },
+      {
+        "code": "2912",
+        "name": "統一超",
+        "rank": 11,
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png",
+        "source_sha256": "5327299d0bd1dc3fcc9572ec3ce6efe21bbfdfbebcaace54de628a9606eae344",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "207",
+        "change": "▼0.5(-0.24%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 207｜▼0.5(-0.24%)"
+      },
+      {
+        "code": "5289",
+        "name": "宜鼎",
+        "rank": 12,
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png",
+        "source_sha256": "8dac7808617128c6d66301cc133a375b730b4fc72ba0bf9b42353d37db682c49",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "823",
+        "change": "▲39(4.97%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 823｜▲39(4.97%)"
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "rank": 13,
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png",
+        "source_sha256": "8dac7808617128c6d66301cc133a375b730b4fc72ba0bf9b42353d37db682c49",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "142.5",
+        "change": "▲2.5(1.79%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 142.5｜▲2.5(1.79%)"
+      },
+      {
+        "code": "2885",
+        "name": "元大金",
+        "rank": 14,
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png",
+        "source_sha256": "8dac7808617128c6d66301cc133a375b730b4fc72ba0bf9b42353d37db682c49",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "65.2",
+        "change": "▲2(3.16%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 65.2｜▲2(3.16%)"
+      },
+      {
+        "code": "1216",
+        "name": "統一",
+        "rank": 15,
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png",
+        "source_sha256": "8dac7808617128c6d66301cc133a375b730b4fc72ba0bf9b42353d37db682c49",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "77.9",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 77.9｜0(0%)"
+      },
+      {
+        "code": "6409",
+        "name": "旭隼",
+        "rank": 16,
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png",
+        "source_sha256": "8dac7808617128c6d66301cc133a375b730b4fc72ba0bf9b42353d37db682c49",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "768",
+        "change": "▲19(2.54%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 768｜▲19(2.54%)"
+      },
+      {
+        "code": "5269",
+        "name": "祥碩",
+        "rank": 17,
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png",
+        "source_sha256": "d28d42dd77af2d6afcbe4492c1c3b979dba4b4939174b67a5e27b494e6c908a8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "1,150",
+        "change": "▲30(2.68%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 1,150｜▲30(2.68%)"
+      },
+      {
+        "code": "3706",
+        "name": "神達",
+        "rank": 18,
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png",
+        "source_sha256": "d28d42dd77af2d6afcbe4492c1c3b979dba4b4939174b67a5e27b494e6c908a8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "60",
+        "change": "▲1(1.69%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 60｜▲1(1.69%)"
+      },
+      {
+        "code": "2412",
+        "name": "中華電",
+        "rank": 19,
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png",
+        "source_sha256": "d28d42dd77af2d6afcbe4492c1c3b979dba4b4939174b67a5e27b494e6c908a8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "169",
+        "change": "▲3.5(2.11%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 169｜▲3.5(2.11%)"
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "rank": 20,
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png",
+        "source_sha256": "d28d42dd77af2d6afcbe4492c1c3b979dba4b4939174b67a5e27b494e6c908a8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "267",
+        "change": "▼6.5(-2.38%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 267｜▼6.5(-2.38%)"
+      },
+      {
+        "code": "3293",
+        "name": "鈊象",
+        "rank": 21,
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png",
+        "source_sha256": "d28d42dd77af2d6afcbe4492c1c3b979dba4b4939174b67a5e27b494e6c908a8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "785",
+        "change": "▲4(0.51%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 785｜▲4(0.51%)"
+      },
+      {
+        "code": "1513",
+        "name": "中興電",
+        "rank": 22,
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png",
+        "source_sha256": "bae9f1b50b6779fa9e42e6196d5d047a33cb0b80c1fc17f198dd3a7d651127d8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "143.5",
+        "change": "▲6.5(4.74%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 143.5｜▲6.5(4.74%)"
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "rank": 23,
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png",
+        "source_sha256": "bae9f1b50b6779fa9e42e6196d5d047a33cb0b80c1fc17f198dd3a7d651127d8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "2,225",
+        "change": "▲45(2.06%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 2,225｜▲45(2.06%)"
+      },
+      {
+        "code": "2633",
+        "name": "台灣高鐵",
+        "rank": 24,
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png",
+        "source_sha256": "bae9f1b50b6779fa9e42e6196d5d047a33cb0b80c1fc17f198dd3a7d651127d8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "25.5",
+        "change": "▼0.45(-1.73%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 25.5｜▼0.45(-1.73%)"
+      },
+      {
+        "code": "2404",
+        "name": "漢唐",
+        "rank": 25,
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png",
+        "source_sha256": "bae9f1b50b6779fa9e42e6196d5d047a33cb0b80c1fc17f198dd3a7d651127d8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "974",
+        "change": "▲46(4.96%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 974｜▲46(4.96%)"
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "rank": 26,
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png",
+        "source_sha256": "bae9f1b50b6779fa9e42e6196d5d047a33cb0b80c1fc17f198dd3a7d651127d8",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "165",
+        "change": "▲3(1.85%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 165｜▲3(1.85%)"
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "rank": 27,
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png",
+        "source_sha256": "e4c964f535c2ef10e08fc14925911ba61f483c47566fb051cc46006f487c8161",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "756",
+        "change": "▲1(0.13%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 756｜▲1(0.13%)"
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "rank": 28,
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png",
+        "source_sha256": "e4c964f535c2ef10e08fc14925911ba61f483c47566fb051cc46006f487c8161",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "1,705",
+        "change": "▲35(2.1%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 1,705｜▲35(2.1%)"
+      },
+      {
+        "code": "2382",
+        "name": "廣達",
+        "rank": 29,
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png",
+        "source_sha256": "e4c964f535c2ef10e08fc14925911ba61f483c47566fb051cc46006f487c8161",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "280.5",
+        "change": "▲2.5(0.9%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 280.5｜▲2.5(0.9%)"
+      },
+      {
+        "code": "6139",
+        "name": "亞翔",
+        "rank": 30,
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png",
+        "source_sha256": "e4c964f535c2ef10e08fc14925911ba61f483c47566fb051cc46006f487c8161",
+        "stamp": "value",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "618",
+        "change": "▲21(3.52%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 618｜▲21(3.52%)"
+      }
+    ],
+    "rising": [
+      {
+        "code": "5903",
+        "name": "全家",
+        "rank": 1,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "189.5",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 189.5｜0(0%)"
+      },
+      {
+        "code": "5523",
+        "name": "豐謙",
+        "rank": 2,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "8342",
+        "name": "益張",
+        "rank": 3,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "1341",
+        "name": "富林-KY",
+        "rank": 4,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "2756",
+        "name": "聯發國際",
+        "rank": 5,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "70.4",
+        "change": "▲1.5(2.18%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 70.4｜▲1.5(2.18%)"
+      },
+      {
+        "code": "1468",
+        "name": "昶和",
+        "rank": 6,
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png",
+        "source_sha256": "2fc55abb3e676f3f7271ed31ccda472017924fb34f0de2f6a1f5706f4ab06dcc",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "13.8",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 13.8｜0(0%)"
+      },
+      {
+        "code": "2640",
+        "name": "大車隊",
+        "rank": 7,
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png",
+        "source_sha256": "4dc501dd69d42f10ec4a93f2f62aad36bcba1789d201fadc1819b9eab69efd37",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "143.5",
+        "change": "▼0.5(-0.35%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 143.5｜▼0.5(-0.35%)"
+      },
+      {
+        "code": "4139",
+        "name": "馬光-KY",
+        "rank": 8,
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png",
+        "source_sha256": "4dc501dd69d42f10ec4a93f2f62aad36bcba1789d201fadc1819b9eab69efd37",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "36.4",
+        "change": "▲0.9(2.54%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 36.4｜▲0.9(2.54%)"
+      },
+      {
+        "code": "5283",
+        "name": "禾聯碩",
+        "rank": 9,
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png",
+        "source_sha256": "4dc501dd69d42f10ec4a93f2f62aad36bcba1789d201fadc1819b9eab69efd37",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "4106",
+        "name": "雃博",
+        "rank": 10,
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png",
+        "source_sha256": "4dc501dd69d42f10ec4a93f2f62aad36bcba1789d201fadc1819b9eab69efd37",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "25.35",
+        "change": "▲0.35(1.4%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 25.35｜▲0.35(1.4%)"
+      },
+      {
+        "code": "8941",
+        "name": "關中",
+        "rank": 11,
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png",
+        "source_sha256": "4dc501dd69d42f10ec4a93f2f62aad36bcba1789d201fadc1819b9eab69efd37",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "5601",
+        "name": "台聯櫃",
+        "rank": 12,
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png",
+        "source_sha256": "75c848b490720b9666ab887dc208b5ffaa802999788681da9279acfd87c822b0",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "33.5",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 33.5｜0(0%)"
+      },
+      {
+        "code": "8917",
+        "name": "欣泰",
+        "rank": 13,
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png",
+        "source_sha256": "75c848b490720b9666ab887dc208b5ffaa802999788681da9279acfd87c822b0",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "6199",
+        "name": "天品",
+        "rank": 14,
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png",
+        "source_sha256": "75c848b490720b9666ab887dc208b5ffaa802999788681da9279acfd87c822b0",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "173.5",
+        "change": "▲0.5(0.29%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 173.5｜▲0.5(0.29%)"
+      },
+      {
+        "code": "3310",
+        "name": "佳穎",
+        "rank": 15,
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png",
+        "source_sha256": "75c848b490720b9666ab887dc208b5ffaa802999788681da9279acfd87c822b0",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "6146",
+        "name": "耕興",
+        "rank": 16,
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png",
+        "source_sha256": "75c848b490720b9666ab887dc208b5ffaa802999788681da9279acfd87c822b0",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "200",
+        "change": "▲3.5(1.78%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 200｜▲3.5(1.78%)"
+      },
+      {
+        "code": "8426",
+        "name": "紅木-KY",
+        "rank": 17,
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png",
+        "source_sha256": "dbc91fffe97c63ca46e261653be8ce43a3604c99a3500430383ce33e1a15e256",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "23.9",
+        "change": "▲0.05(0.21%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 23.9｜▲0.05(0.21%)"
+      },
+      {
+        "code": "2504",
+        "name": "國產",
+        "rank": 18,
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png",
+        "source_sha256": "dbc91fffe97c63ca46e261653be8ce43a3604c99a3500430383ce33e1a15e256",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "32.45",
+        "change": "▼0.2(-0.61%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 32.45｜▼0.2(-0.61%)"
+      },
+      {
+        "code": "3609",
+        "name": "三一東林",
+        "rank": 19,
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png",
+        "source_sha256": "dbc91fffe97c63ca46e261653be8ce43a3604c99a3500430383ce33e1a15e256",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "29.95",
+        "change": "▲0.25(0.84%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 29.95｜▲0.25(0.84%)"
+      },
+      {
+        "code": "6881",
+        "name": "潤德",
+        "rank": 20,
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png",
+        "source_sha256": "dbc91fffe97c63ca46e261653be8ce43a3604c99a3500430383ce33e1a15e256",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "1259",
+        "name": "安心",
+        "rank": 21,
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png",
+        "source_sha256": "dbc91fffe97c63ca46e261653be8ce43a3604c99a3500430383ce33e1a15e256",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "4163",
+        "name": "鐿鈦",
+        "rank": 22,
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png",
+        "source_sha256": "19fc98ab2ef09e11c317587eb0be8f92589d46d6ceaee1672658ec10ce8b44db",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "4432",
+        "name": "銘旺實",
+        "rank": 23,
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png",
+        "source_sha256": "19fc98ab2ef09e11c317587eb0be8f92589d46d6ceaee1672658ec10ce8b44db",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "8432",
+        "name": "東生華",
+        "rank": 24,
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png",
+        "source_sha256": "19fc98ab2ef09e11c317587eb0be8f92589d46d6ceaee1672658ec10ce8b44db",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "64.5",
+        "change": "▼0.5(-0.77%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 64.5｜▼0.5(-0.77%)"
+      },
+      {
+        "code": "1477",
+        "name": "聚陽",
+        "rank": 25,
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png",
+        "source_sha256": "19fc98ab2ef09e11c317587eb0be8f92589d46d6ceaee1672658ec10ce8b44db",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "238.5",
+        "change": "▲3.5(1.49%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 238.5｜▲3.5(1.49%)"
+      },
+      {
+        "code": "2206",
+        "name": "三陽工業",
+        "rank": 26,
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png",
+        "source_sha256": "19fc98ab2ef09e11c317587eb0be8f92589d46d6ceaee1672658ec10ce8b44db",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "62.9",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 62.9｜0(0%)"
+      },
+      {
+        "code": "2597",
+        "name": "潤弘",
+        "rank": 27,
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png",
+        "source_sha256": "c8db320db9adce2e96f6401d51da087ada30523b5fd6ec461663ba794a1458ad",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "192",
+        "change": "0(0%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 192｜0(0%)"
+      },
+      {
+        "code": "6782",
+        "name": "視陽",
+        "rank": 28,
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png",
+        "source_sha256": "c8db320db9adce2e96f6401d51da087ada30523b5fd6ec461663ba794a1458ad",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "309",
+        "change": "▲2.5(0.82%)",
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "meta": "股價 309｜▲2.5(0.82%)"
+      },
+      {
+        "code": "4767",
+        "name": "誠泰科技",
+        "rank": 29,
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png",
+        "source_sha256": "c8db320db9adce2e96f6401d51da087ada30523b5fd6ec461663ba794a1458ad",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": null,
+        "change": null,
+        "price_status": "source_price_missing",
+        "meta": "股價 —｜漲跌 —"
+      },
+      {
+        "code": "5522",
+        "name": "遠雄",
+        "rank": 30,
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png",
+        "source_sha256": "c8db320db9adce2e96f6401d51da087ada30523b5fd6ec461663ba794a1458ad",
+        "stamp": "rising",
+        "identity_status": "ark_ax_ocr_agreement",
+        "price": "63.2",
+        "change": "▼0.3(-0.47%)",
+        "price_status": "ax_recovered_price_change",
+        "meta": "股價 63.2｜▼0.3(-0.47%)"
+      }
+    ],
+    "overlap": [],
+    "overlap_names": {},
+    "note": "09:05–09:08方舟卡片快照；缺報價保留空值，不以淨值或營收補作股價。"
+  },
+  "ark_source_validation": {
+    "source_target": "data/sources/20261130-ark/ark_stocks.json",
+    "source_sha256": "afc93f1bd9b15096cda29a1c5dd912ccf487e7b057d3ff8ca872b2e3d19b4b39",
+    "all_source_manifest_hashes_match": true,
+    "all_order_preserved": true,
+    "card_count": 77,
+    "unique_security_count": 77,
+    "zone_counts": {
+      "ETF價值區": 10,
+      "ETF升溫區": 7,
+      "產業價值區": 30,
+      "產業升溫區": 30
+    },
+    "rows": [
+      {
+        "code": "00875",
+        "section": "ETF價值區",
+        "rank": 1,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "00678",
+        "section": "ETF價值區",
+        "rank": 2,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "00960",
+        "section": "ETF價值區",
+        "rank": 3,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "00701",
+        "section": "ETF價值區",
+        "rank": 4,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "00939",
+        "section": "ETF價值區",
+        "rank": 5,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "0055",
+        "section": "ETF價值區",
+        "rank": 6,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/02_ETF價值區_1.png"
+      },
+      {
+        "code": "00918",
+        "section": "ETF價值區",
+        "rank": 7,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png"
+      },
+      {
+        "code": "00972",
+        "section": "ETF價值區",
+        "rank": 8,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png"
+      },
+      {
+        "code": "00956",
+        "section": "ETF價值區",
+        "rank": 9,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png"
+      },
+      {
+        "code": "00731",
+        "section": "ETF價值區",
+        "rank": 10,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/03_ETF價值區_2.png"
+      },
+      {
+        "code": "00682U",
+        "section": "ETF升溫區",
+        "rank": 1,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00846B",
+        "section": "ETF升溫區",
+        "rank": 2,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00683L",
+        "section": "ETF升溫區",
+        "rank": 3,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00791B",
+        "section": "ETF升溫區",
+        "rank": 4,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00860B",
+        "section": "ETF升溫區",
+        "rank": 5,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00687C",
+        "section": "ETF升溫區",
+        "rank": 6,
+        "price_status": "source_price_missing_nav_not_price",
+        "source_file": "data/sources/20261130-ark/04_ETF升溫區_1.png"
+      },
+      {
+        "code": "00967B",
+        "section": "ETF升溫區",
+        "rank": 7,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/05_ETF升溫區_2.png"
+      },
+      {
+        "code": "2886",
+        "section": "產業價值區",
+        "rank": 1,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "2892",
+        "section": "產業價值區",
+        "rank": 2,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "4904",
+        "section": "產業價值區",
+        "rank": 3,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "2890",
+        "section": "產業價值區",
+        "rank": 4,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "2884",
+        "section": "產業價值區",
+        "rank": 5,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "3045",
+        "section": "產業價值區",
+        "rank": 6,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/06_產業價值區_1.png"
+      },
+      {
+        "code": "8069",
+        "section": "產業價值區",
+        "rank": 7,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png"
+      },
+      {
+        "code": "1476",
+        "section": "產業價值區",
+        "rank": 8,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png"
+      },
+      {
+        "code": "8464",
+        "section": "產業價值區",
+        "rank": 9,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png"
+      },
+      {
+        "code": "2891",
+        "section": "產業價值區",
+        "rank": 10,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png"
+      },
+      {
+        "code": "2912",
+        "section": "產業價值區",
+        "rank": 11,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/07_產業價值區_2.png"
+      },
+      {
+        "code": "5289",
+        "section": "產業價值區",
+        "rank": 12,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png"
+      },
+      {
+        "code": "2881",
+        "section": "產業價值區",
+        "rank": 13,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png"
+      },
+      {
+        "code": "2885",
+        "section": "產業價值區",
+        "rank": 14,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png"
+      },
+      {
+        "code": "1216",
+        "section": "產業價值區",
+        "rank": 15,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png"
+      },
+      {
+        "code": "6409",
+        "section": "產業價值區",
+        "rank": 16,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/08_產業價值區_3.png"
+      },
+      {
+        "code": "5269",
+        "section": "產業價值區",
+        "rank": 17,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png"
+      },
+      {
+        "code": "3706",
+        "section": "產業價值區",
+        "rank": 18,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png"
+      },
+      {
+        "code": "2412",
+        "section": "產業價值區",
+        "rank": 19,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png"
+      },
+      {
+        "code": "2376",
+        "section": "產業價值區",
+        "rank": 20,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png"
+      },
+      {
+        "code": "3293",
+        "section": "產業價值區",
+        "rank": 21,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/09_產業價值區_4.png"
+      },
+      {
+        "code": "1513",
+        "section": "產業價值區",
+        "rank": 22,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png"
+      },
+      {
+        "code": "2330",
+        "section": "產業價值區",
+        "rank": 23,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png"
+      },
+      {
+        "code": "2633",
+        "section": "產業價值區",
+        "rank": 24,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png"
+      },
+      {
+        "code": "2404",
+        "section": "產業價值區",
+        "rank": 25,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png"
+      },
+      {
+        "code": "3231",
+        "section": "產業價值區",
+        "rank": 26,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/10_產業價值區_5.png"
+      },
+      {
+        "code": "2379",
+        "section": "產業價值區",
+        "rank": 27,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png"
+      },
+      {
+        "code": "6669",
+        "section": "產業價值區",
+        "rank": 28,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png"
+      },
+      {
+        "code": "2382",
+        "section": "產業價值區",
+        "rank": 29,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png"
+      },
+      {
+        "code": "6139",
+        "section": "產業價值區",
+        "rank": 30,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/11_產業價值區_6.png"
+      },
+      {
+        "code": "5903",
+        "section": "產業升溫區",
+        "rank": 1,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "5523",
+        "section": "產業升溫區",
+        "rank": 2,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "8342",
+        "section": "產業升溫區",
+        "rank": 3,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "1341",
+        "section": "產業升溫區",
+        "rank": 4,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "2756",
+        "section": "產業升溫區",
+        "rank": 5,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "1468",
+        "section": "產業升溫區",
+        "rank": 6,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/12_產業升溫區_1.png"
+      },
+      {
+        "code": "2640",
+        "section": "產業升溫區",
+        "rank": 7,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png"
+      },
+      {
+        "code": "4139",
+        "section": "產業升溫區",
+        "rank": 8,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png"
+      },
+      {
+        "code": "5283",
+        "section": "產業升溫區",
+        "rank": 9,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png"
+      },
+      {
+        "code": "4106",
+        "section": "產業升溫區",
+        "rank": 10,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png"
+      },
+      {
+        "code": "8941",
+        "section": "產業升溫區",
+        "rank": 11,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/13_產業升溫區_2.png"
+      },
+      {
+        "code": "5601",
+        "section": "產業升溫區",
+        "rank": 12,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png"
+      },
+      {
+        "code": "8917",
+        "section": "產業升溫區",
+        "rank": 13,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png"
+      },
+      {
+        "code": "6199",
+        "section": "產業升溫區",
+        "rank": 14,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png"
+      },
+      {
+        "code": "3310",
+        "section": "產業升溫區",
+        "rank": 15,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png"
+      },
+      {
+        "code": "6146",
+        "section": "產業升溫區",
+        "rank": 16,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/14_產業升溫區_3.png"
+      },
+      {
+        "code": "8426",
+        "section": "產業升溫區",
+        "rank": 17,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png"
+      },
+      {
+        "code": "2504",
+        "section": "產業升溫區",
+        "rank": 18,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png"
+      },
+      {
+        "code": "3609",
+        "section": "產業升溫區",
+        "rank": 19,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png"
+      },
+      {
+        "code": "6881",
+        "section": "產業升溫區",
+        "rank": 20,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png"
+      },
+      {
+        "code": "1259",
+        "section": "產業升溫區",
+        "rank": 21,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/15_產業升溫區_4.png"
+      },
+      {
+        "code": "4163",
+        "section": "產業升溫區",
+        "rank": 22,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png"
+      },
+      {
+        "code": "4432",
+        "section": "產業升溫區",
+        "rank": 23,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png"
+      },
+      {
+        "code": "8432",
+        "section": "產業升溫區",
+        "rank": 24,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png"
+      },
+      {
+        "code": "1477",
+        "section": "產業升溫區",
+        "rank": 25,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png"
+      },
+      {
+        "code": "2206",
+        "section": "產業升溫區",
+        "rank": 26,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/16_產業升溫區_5.png"
+      },
+      {
+        "code": "2597",
+        "section": "產業升溫區",
+        "rank": 27,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png"
+      },
+      {
+        "code": "6782",
+        "section": "產業升溫區",
+        "rank": 28,
+        "price_status": "source_price_ax_direction_arithmetic_checked",
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png"
+      },
+      {
+        "code": "4767",
+        "section": "產業升溫區",
+        "rank": 29,
+        "price_status": "source_price_missing",
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png"
+      },
+      {
+        "code": "5522",
+        "section": "產業升溫區",
+        "rank": 30,
+        "price_status": "ax_recovered_price_change",
+        "source_file": "data/sources/20261130-ark/17_產業升溫區_6.png"
+      }
+    ],
+    "field_boundaries": "ETF缺值經原始截圖確認；產業缺股價不使用右側月營收欄；玉山金與元太保留主截圖時點；遠雄5522以AX恢復身份和報價。"
+  },
+  "market": {
+    "spx": {
+      "value": "7,297.49",
+      "close": 7297.49,
+      "previous_close": 7182.78,
+      "change": 114.71,
+      "change_pct": 1.5970139695215502,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10d&interval=1d",
+      "line": "7,297.49 / +1.60%（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/GSPC-yahoo.raw"
+    },
+    "dow": {
+      "value": "50,774.94",
+      "close": 50774.94,
+      "previous_close": 50182.95,
+      "change": 591.99,
+      "change_pct": 1.1796636108479075,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=10d&interval=1d",
+      "line": "50,774.94 / +1.18%（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/DJI-yahoo.raw"
+    },
+    "nasdaq": {
+      "value": "24,129.50",
+      "close": 24129.5,
+      "previous_close": 23585.8,
+      "change": 543.7,
+      "change_pct": 2.305200586793749,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=10d&interval=1d",
+      "line": "24,129.50 / +2.31%（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/IXIC-yahoo.raw"
+    },
+    "vix": {
+      "value": "23.81",
+      "close": 23.81,
+      "previous_close": 28.29,
+      "change": -4.48,
+      "change_pct": -15.83598444680099,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=10d&interval=1d",
+      "line": "23.81（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/VIX-yahoo.raw",
+      "note": "僅使用11/27收盤水準；供應商11/26另有假日列，不把該列當作美股正常現貨交易日。",
+      "previous_session": "2026-11-25"
+    },
+    "sox": {
+      "value": "9,186.71",
+      "close": 9186.71,
+      "previous_close": 8774.86,
+      "change": 411.85,
+      "change_pct": 4.693522175852379,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/SOX/summary?assetclass=index",
+      "line": "9,186.71 / +4.69%（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/SOX-info.raw"
+    },
+    "ndx": {
+      "value": "26,726.39",
+      "close": 26726.39,
+      "previous_close": 26046.9,
+      "change": 679.49,
+      "change_pct": 2.6087173521609097,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/NDX/summary?assetclass=index",
+      "line": "26,726.39 / +2.61%（11/27收盤）",
+      "session": "cash_close",
+      "evidence_file": "data/research/20261130/NDX-info.raw"
+    },
+    "tw_index": {
+      "value": "40,194.06",
+      "close": 40194.06,
+      "previous_close": 39308.08,
+      "change": 885.98,
+      "change_pct": 2.2539386304291633,
+      "data_as_of": "2026-11-30T10:08:00+08:00",
+      "source_url": "https://mis.twse.com.tw/stock/api/getChartOhlcStatis.jsp?ex=tse&ch=t00.tw",
+      "line": "40,194.06 / +2.25%（10:08盤中）",
+      "session": "intraday_not_close"
+    },
+    "futures": {
+      "value": "40,351.00",
+      "close": 40351.0,
+      "previous_close": 39350.0,
+      "change": 1001.0,
+      "change_pct": 2.5438373570520962,
+      "data_as_of": "2026-11-30T10:08:00+08:00",
+      "source_url": "https://mis.taifex.com.tw/futures/api/getChartData1M",
+      "line": "40,351.00 / +2.54%（10:08盤中）",
+      "session": "intraday_not_close",
+      "contract": "2026-12",
+      "symbol": "TXFL6-F"
+    },
+    "basis": {
+      "value": 156.94,
+      "data_as_of": "2026-11-30T10:08:00+08:00",
+      "method": "same completed minute futures minus spot"
+    },
+    "institutional": [
+      {
+        "institution": "自營商(自行買賣)",
+        "buy_twd": 8189248944,
+        "sell_twd": 6157652299,
+        "net_twd": 2031596645,
+        "net_twd_100m": 20.31596645,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      },
+      {
+        "institution": "自營商(避險)",
+        "buy_twd": 19499978147,
+        "sell_twd": 21726653146,
+        "net_twd": -2226674999,
+        "net_twd_100m": -22.26674999,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      },
+      {
+        "institution": "投信",
+        "buy_twd": 35209646059,
+        "sell_twd": 26689029648,
+        "net_twd": 8520616411,
+        "net_twd_100m": 85.20616411,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      },
+      {
+        "institution": "外資及陸資(不含外資自營商)",
+        "buy_twd": 287725324729,
+        "sell_twd": 317353391369,
+        "net_twd": -29628066640,
+        "net_twd_100m": -296.2806664,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      },
+      {
+        "institution": "外資自營商",
+        "buy_twd": 0,
+        "sell_twd": 0,
+        "net_twd": 0,
+        "net_twd_100m": 0.0,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      },
+      {
+        "institution": "合計",
+        "buy_twd": 350624197879,
+        "sell_twd": 371926726462,
+        "net_twd": -21302528583,
+        "net_twd_100m": -213.02528583,
+        "data_as_of": "2026-11-27",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261127&type=day&response=json"
+      }
+    ],
+    "foreign_oi": {
+      "value": "-107,503口（11/27）",
+      "net": -107503,
+      "long": 7862,
+      "short": 115365,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+      "note": "前一交易日完成部位，不是今日流量"
+    },
+    "systemic_risk": "VIX 23.81（11/27），降溫但仍須控速"
+  },
+  "mag7": [
+    {
+      "value": "358.54",
+      "close": 358.54,
+      "previous_close": 355.58,
+      "change": 2.96,
+      "change_pct": 0.8324427695595928,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/AAPL/info?assetclass=stocks",
+      "line": "358.54 / +0.83%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": "358.54",
+      "change_abs": "+2.96",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "收漲0.83%，落後那指；消費電子續航仍待確認。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/AAPL-info.raw"
+    },
+    {
+      "value": "492.85",
+      "close": 492.85,
+      "previous_close": 489.93,
+      "change": 2.92,
+      "change_pct": 0.596003510705611,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/MSFT/info?assetclass=stocks",
+      "line": "492.85 / +0.60%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "price": "492.85",
+      "change_abs": "+2.92",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "收漲0.60%，弱於科技指數；雲端股尚非齊步轉強。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/MSFT-info.raw"
+    },
+    {
+      "value": "150.49",
+      "close": 150.49,
+      "previous_close": 149.3,
+      "change": 1.19,
+      "change_pct": 0.7970529135967849,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks",
+      "line": "150.49 / +0.80%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": "150.49",
+      "change_abs": "+1.19",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "僅漲0.80%，落後費半4.69%；不以整體反彈掩蓋個股事件風險。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/NVDA-info.raw"
+    },
+    {
+      "value": "254.12",
+      "close": 254.12,
+      "previous_close": 244.43,
+      "change": 9.69,
+      "change_pct": 3.964325164668821,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/AMZN/info?assetclass=stocks",
+      "line": "254.12 / +3.96%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "price": "254.12",
+      "change_abs": "+9.69",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "漲3.96%，優於那指；雲端與消費題材須由續量確認。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/AMZN-info.raw"
+    },
+    {
+      "value": "274.96",
+      "close": 274.96,
+      "previous_close": 273.1,
+      "change": 1.86,
+      "change_pct": 0.6810692054192604,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks",
+      "line": "274.96 / +0.68%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "GOOGL",
+      "name": "Alphabet A",
+      "price": "274.96",
+      "change_abs": "+1.86",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "漲0.68%，弱於同業反彈；新增算力租用消息仍屬興趣，非新訂單。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/GOOGL-info.raw"
+    },
+    {
+      "value": "628.96",
+      "close": 628.96,
+      "previous_close": 609.89,
+      "change": 19.07,
+      "change_pct": 3.1267933561789834,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/META/info?assetclass=stocks",
+      "line": "628.96 / +3.13%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "META",
+      "name": "Meta",
+      "price": "628.96",
+      "change_abs": "+19.07",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "漲3.13%，優於那指；回測能否守住較單日漲幅重要。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/META-info.raw"
+    },
+    {
+      "value": "400.00",
+      "close": 400.0,
+      "previous_close": 380.14,
+      "change": 19.86,
+      "change_pct": 5.224391013837008,
+      "data_as_of": "2026-11-27",
+      "source_url": "https://api.nasdaq.com/api/quote/TSLA/info?assetclass=stocks",
+      "line": "400.00 / +5.22%（11/27收盤）",
+      "session": "cash_close",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": "400.00",
+      "change_abs": "+19.86",
+      "tier": "neutral",
+      "tier_label": "收漲",
+      "signal": "漲5.22%，七雄最強；高波動反彈不可直接當作新基本面上修。",
+      "quote_type": "regular_session_close_13_00_EST_early_close",
+      "evidence_file": "data/research/20261130/TSLA-info.raw"
+    }
+  ],
+  "hero": {
+    "headline": "美股科技反彈帶動早盤，水位下修限制追價",
+    "subhead": "美股費半強彈、台股早盤上揚，但水位明顯下修；前一交易日外資仍賣超，反彈不等於配置同步轉強。",
+    "reader_subhead": "美股費半強彈、台股早盤上揚，但水位明顯下修；前一交易日外資仍賣超，反彈不等於配置同步轉強。"
+  },
+  "strategy": {
+    "thesis": "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。",
+    "tape": "10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。",
+    "playbook": "不追急拉；已有部位先檢查弱勢與槓桿，新增曝險等回測守穩、廣度與量能確認。",
+    "risk": "12/4週五21:30台灣時間公布美國11月就業報告；利率預期易反覆，不追價、不重押。",
+    "reader": {
+      "thesis": "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。",
+      "tape": "10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。",
+      "playbook": "不追急拉；已有部位先檢查弱勢與槓桿，新增曝險等回測守穩、廣度與量能確認。",
+      "risk": "12/4週五21:30台灣時間公布美國11月就業報告；利率預期易反覆，不追價、不重押。"
+    }
+  },
+  "temperature": {
+    "vix_note": "11/27 VIX收23.81，低於11/25的28.29；波動降溫不代表所有風險已解除。",
+    "signal_headline": "價格強彈，配置建議卻下修",
+    "signal_note": "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。"
+  },
+  "editorial": {
+    "pull_quote": "指數上漲可以是真的，追價空間縮小也可以同時是真的。",
+    "body": "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。 10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。 11/27外資現貨賣超296.28億元、投信買超85.21億元；外資臺指期淨空107,503口。這是前一交易日資料，非今日盤中流量。 不追急拉；已有部位先檢查弱勢與槓桿，新增曝險等回測守穩、廣度與量能確認。"
+  },
+  "home": {
+    "thesis_blurb": "美股費半強彈、台股早盤上揚，但水位明顯下修；前一交易日外資仍賣超，反彈不等於配置同步轉強。",
+    "recent_summary": "10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。",
+    "water_note": "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。",
+    "risk_tagline": "06 風險收縮｜反彈不追價"
+  },
+  "validation": {
+    "strengthened": [
+      "11/27台股收39,308.08點、漲0.40%；今早10:08再走高。",
+      "美股11/27費半上漲4.69%，但輝達僅漲0.80%，內部分化仍在。",
+      "四區10／7／30／30張卡片，共77檔，無雙區重疊。"
+    ],
+    "pressure": [
+      "方舟水位77.6%，較11/27的82.7%下降5.1個百分點；上漲盤仍須收斂追價。",
+      "11/27外資現貨賣超296.28億元、投信買超85.21億元；外資臺指期淨空107,503口。這是前一交易日資料，非今日盤中流量。",
+      "11/27美國10年期公債殖利率4.94%，較11/25升9基點；長端壓力未隨股市反彈消失。"
+    ],
+    "long_term": [
+      "AP於11/30報導台灣11/28公投支持終止非核家園政策；這是政策方向，不代表任何電廠已重啟。對重電與電力供應鏈僅屬中期題材，仍須核安、核廢與社會共識等程序。",
+      "算力租用興趣與股價反彈，不等於新增採購已確定。"
+    ]
+  },
+  "analysis": {
+    "us_close": "美股11/27提早收盤：道瓊50,774.94（+1.18%）、標普7,297.49（+1.60%）、那指24,129.50（+2.31%）、費半9,186.71（+4.69%）。",
+    "tx_night": "11/30日盤，10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。",
+    "axes": {
+      "thesis": "美股科技反彈傳導到台股，但方舟水位下修，必須分開價格與配置風險。",
+      "policy": "AP於11/30報導台灣11/28公投支持終止非核家園政策；這是政策方向，不代表任何電廠已重啟。對重電與電力供應鏈僅屬中期題材，仍須核安、核廢與社會共識等程序。",
+      "risk": "12/4週五21:30台灣時間公布美國11月就業報告；利率預期易反覆，不追價、不重押。"
+    }
+  },
+  "intelligence": {
+    "trump": [
+      {
+        "time": "11/29媒體轉述",
+        "content": "FOX 2於11/29報導白宮經濟顧問為川普介入輝達領導層事件辯護；治理與晶片出口安全風險仍在，不把政治表態當作新訂單。未獨立核實川普當日原始社群貼文。"
+      }
+    ],
+    "musk": "路透11/28報導，馬斯克稱Google有興趣向SpaceX租用更多算力，未提供新增金額或細節。這是路透轉述的興趣表達，不是新簽約或營收；台股伺服器、電源與散熱僅列需求觀察。未獨立核實原始貼文。",
+    "policy": [
+      "AP於11/30報導台灣11/28公投支持終止非核家園政策；這是政策方向，不代表任何電廠已重啟。對重電與電力供應鏈僅屬中期題材，仍須核安、核廢與社會共識等程序。",
+      "12/4週五21:30台灣時間公布美國11月就業報告；利率預期易反覆，不追價、不重押。",
+      "11/27費半反彈4.69%，但輝達僅漲0.80%；對台股半導體、伺服器與光通訊是情緒映射，不是已確認的新資金流或訂單。"
+    ]
+  },
+  "capital_flow": {
+    "headline": "股票反彈，加密申贖未跟上",
+    "stance": "價格修復與資金申贖分開判讀",
+    "summary": "11/27美股反彈，但比特幣與以太幣ETF仍流出3.89億及6,940萬美元；黃金十月有淨流入，不能視作同日換倉。",
+    "as_of": "股債美元完成資料11/27；加密報價11/30 10:08台灣；BTC/ETH申贖11/27；WGC十月月流量",
+    "assets": [
+      {
+        "asset": "黃金",
+        "role": "傳統儲備避險",
+        "evidence": "GLD 11/27收334.40美元（黃金ETF價格代理，非現貨定盤）",
+        "flow_signal": "WGC十月全球實物黃金ETF淨流入27億美元；不可推成11月底當日流入",
+        "confidence": "medium",
+        "watch": "月度申贖反轉或價格跌破回測支撐會削弱承接解讀",
+        "tone": "neutral"
+      },
+      {
+        "asset": "美元現金",
+        "role": "流動性與美元風險",
+        "evidence": "DXY 11/27完成日線104.01；11/30近即時104.225，價格不是現金基金申購",
+        "flow_signal": "同日現金基金申贖未核實；不得宣稱美元資金確已流入",
+        "confidence": "low",
+        "watch": "美元若續強，留意估值與非美風險資產壓力",
+        "tone": "neutral"
+      },
+      {
+        "asset": "美債久期",
+        "role": "利率敏感度",
+        "evidence": "美國財政部11/27：2年4.69%、10年4.94%、30年5.33%；10年較11/25升9基點；TLT收81.27美元",
+        "flow_signal": "殖利率是價格證據，非久期基金淨申購；沒有證據宣稱長債已吸金",
+        "confidence": "medium",
+        "watch": "若長端再升，長債與科技估值仍受壓",
+        "tone": "neutral"
+      },
+      {
+        "asset": "比特幣 BTC",
+        "role": "高波動非主權稀缺資產",
+        "evidence": "11/30 10:08台灣近即時59,859.31美元；保留日線OHLCV，11/29日線缺值，不推算當日報酬",
+        "flow_signal": "11/27美國現貨ETF淨流出3.890億美元；12基金全欄加總已核對",
+        "confidence": "medium",
+        "watch": "價格回測守穩且完整ETF轉淨流入，才上調風險偏好",
+        "tone": "neutral"
+      },
+      {
+        "asset": "以太幣 ETH",
+        "role": "加密風險資產",
+        "evidence": "11/30 10:08台灣近即時1,652.22美元；ETH/BTC 0.02760；不以BTC強弱代替ETH",
+        "flow_signal": "11/27美國現貨ETF淨流出6,940萬美元；11基金全欄加總已核對",
+        "confidence": "medium",
+        "watch": "ETH/BTC、價格與ETF申贖須共同改善；OI與funding未核實",
+        "tone": "neutral"
+      },
+      {
+        "asset": "股票風險",
+        "role": "權益風險承擔",
+        "evidence": "11/27美股科技反彈、今早台股走高；但水位下修5.1個百分點",
+        "flow_signal": "11/27外資現貨賣超296.28億元、投信買超85.21億元；外資臺指期淨空107,503口。這是前一交易日資料，非今日盤中流量。",
+        "confidence": "medium",
+        "watch": "台股回測守穩、上漲廣度擴大，且後續法人實際流量改善",
+        "tone": "neutral"
+      }
+    ],
+    "interpretation": [
+      "股票反彈尚未擴散成全面風險偏好；美元與長端利率仍對估值施壓。"
+    ],
+    "confirmation": [
+      "只看台股回測與廣度、長端殖利率，以及下一筆完整BTC／ETH ETF申贖。"
+    ],
+    "caveat": "價格不是資金流；不同頻率不可拼成同日換倉。美元現金基金、久期淨申購、OI與funding未核實。",
+    "reader": {
+      "headline": "股票反彈，加密申贖未跟上",
+      "flow": "11/27美股反彈，但比特幣與以太幣ETF仍流出3.89億及6,940萬美元；黃金十月有淨流入，不能視作同日換倉。",
+      "meaning": "股票反彈尚未擴散成全面風險偏好；美元與長端利率仍對估值施壓。",
+      "action": "台股不因海外急彈追高；水位下修時先控制槓桿，回測確認再分批。",
+      "watch": "只看台股回測與廣度、長端殖利率，以及下一筆完整BTC／ETH ETF申贖。"
+    }
+  },
+  "conclusion": "今日一句話：<em>科技反彈可觀察，水位下修先控速，不追第一段。</em>",
+  "appendix": {
+    "after_hours": "台股與臺指期採11/30 10:08同分鐘盤中；法人與美股完成資料為11/27。方舟為09:05–09:08原始快照，水位以11/27前一開市日比較；缺報價不補造。",
+    "map_bullets": [
+      "半導體與AI伺服器：海外反彈先作情緒參考，個股量價另行確認。",
+      "電力與重電：政策方向不等於電廠重啟或新工程訂單。",
+      "美元與債券ETF：匯率及久期風險須分開；槓桿ETF每日重設，不因進入升溫區直接長抱。"
+    ],
+    "execution": "不追急拉；已有部位先檢查弱勢與槓桿，新增曝險等回測守穩、廣度與量能確認。"
+  },
+  "disclaimer": "Kelvin Wiggly Morning Brief｜2026/11/30早盤觀察。僅供研究參考，非投資建議。",
+  "xurl_signal_layer": {
+    "status": "no_material_signal",
+    "signals_count": 0,
+    "included_in_revision": false
+  },
+  "lock_scenario": true,
+  "scenario_id": "06",
+  "scenario_reason": "美股與台股早盤價格修復，但方舟水位較前一交易日大降5.1個百分點、長端殖利率回升，優先收斂風險而非把急彈當成全面擴張。",
+  "research": {
+    "cutoff": "2026-11-30T10:08:00+08:00",
+    "news_window": "11/27美股完成收盤至11/30台灣晨間；更早WGC月資料明確分列",
+    "market_verification": {
+      "previous_trading_date": "2026-11-27",
+      "official_previous_day_index": [
+        "發行量加權股價指數",
+        "39,308.08",
+        "<p style ='color:red'>+</p>",
+        "156.27",
+        "0.40",
+        ""
+      ],
+      "common_tw_minute": "2026-11-30T10:08:00+08:00",
+      "mag7_count": 7,
+      "us_session": "2026-11-27",
+      "us_early_close": "13:00 EST; completed"
+    },
+    "worldmonitor": "Live feed queried, economy category empty; broader intelligence discovered AP Taiwan nuclear-policy and White House context; originals/authorized syndication checked. News has zero signal weight.",
+    "crypto": {
+      "BTC-USD": {
+        "price": 59859.31,
+        "as_of": "2026-11-30T02:08:45+00:00",
+        "ohlcv": [
+          {
+            "timestamp": 1795219200,
+            "open": 58798.98046875,
+            "low": 55149.56640625,
+            "high": 60843.76171875,
+            "volume": 58412154472,
+            "close": 60094.08984375
+          },
+          {
+            "timestamp": 1795305600,
+            "open": 60094.08984375,
+            "low": 58660.47265625,
+            "high": 61561.59375,
+            "volume": 26196142466,
+            "close": 61161.91015625
+          },
+          {
+            "timestamp": 1795392000,
+            "open": 61161.91015625,
+            "low": 60297.49609375,
+            "high": 64478.36328125,
+            "volume": 44884723836,
+            "close": 61210.984375
+          },
+          {
+            "timestamp": 1795478400,
+            "open": 61210.984375,
+            "low": 59212.9921875,
+            "high": 61582.0859375,
+            "volume": 32818286641,
+            "close": 59747.765625
+          },
+          {
+            "timestamp": 1795564800,
+            "open": 59747.765625,
+            "low": 57241.84375,
+            "high": 60479.328125,
+            "volume": 40503362037,
+            "close": 60378.19921875
+          },
+          {
+            "timestamp": 1795651200,
+            "open": 60378.19921875,
+            "low": 59879.4453125,
+            "high": 61532.5546875,
+            "volume": 21740250213,
+            "close": 60494.7109375
+          },
+          {
+            "timestamp": 1795737600,
+            "open": 60494.7109375,
+            "low": 58759.46875,
+            "high": 62104.90234375,
+            "volume": 32034442369,
+            "close": 59866.37109375
+          },
+          {
+            "timestamp": 1795824000,
+            "open": 59866.37109375,
+            "low": 58896.078125,
+            "high": 60198.08984375,
+            "volume": 13208591028,
+            "close": 59321.421875
+          },
+          {
+            "timestamp": 1795910400,
+            "open": null,
+            "low": null,
+            "high": null,
+            "volume": null,
+            "close": null
+          },
+          {
+            "timestamp": 1795996800,
+            "open": 59953.65625,
+            "low": 59590.95703125,
+            "high": 60304.8671875,
+            "volume": 24200194048,
+            "close": 59859.30859375
+          }
+        ],
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=10d&interval=1d"
+      },
+      "ETH-USD": {
+        "price": 1652.22,
+        "as_of": "2026-11-30T02:08:43+00:00",
+        "ohlcv": [
+          {
+            "timestamp": 1795219200,
+            "close": 1682.20458984375,
+            "low": 1538.6019287109375,
+            "volume": 18933971464,
+            "high": 1712.4072265625,
+            "open": 1619.43212890625
+          },
+          {
+            "timestamp": 1795305600,
+            "close": 1721.07568359375,
+            "low": 1645.3004150390625,
+            "volume": 8352233671,
+            "high": 1728.552978515625,
+            "open": 1682.20458984375
+          },
+          {
+            "timestamp": 1795392000,
+            "close": 1708.851318359375,
+            "low": 1694.37353515625,
+            "volume": 16111424138,
+            "high": 1842.1920166015625,
+            "open": 1721.07568359375
+          },
+          {
+            "timestamp": 1795478400,
+            "close": 1677.69482421875,
+            "low": 1662.449951171875,
+            "volume": 11272603815,
+            "high": 1719.5010986328125,
+            "open": 1708.851318359375
+          },
+          {
+            "timestamp": 1795564800,
+            "close": 1690.76904296875,
+            "low": 1607.6038818359375,
+            "volume": 13491638685,
+            "high": 1696.44921875,
+            "open": 1677.69482421875
+          },
+          {
+            "timestamp": 1795651200,
+            "close": 1687.7418212890625,
+            "low": 1667.6614990234375,
+            "volume": 7626766254,
+            "high": 1726.6934814453125,
+            "open": 1690.76904296875
+          },
+          {
+            "timestamp": 1795737600,
+            "close": 1661.083251953125,
+            "low": 1633.4620361328125,
+            "volume": 11707197206,
+            "high": 1750.4844970703125,
+            "open": 1687.7418212890625
+          },
+          {
+            "timestamp": 1795824000,
+            "close": 1645.990966796875,
+            "low": 1634.1688232421875,
+            "volume": 6809819797,
+            "high": 1670.59521484375,
+            "open": 1661.083251953125
+          },
+          {
+            "timestamp": 1795910400,
+            "close": null,
+            "low": null,
+            "volume": null,
+            "high": null,
+            "open": null
+          },
+          {
+            "timestamp": 1795996800,
+            "close": 1652.219970703125,
+            "low": 1642.265625,
+            "volume": 8654309376,
+            "high": 1664.4674072265625,
+            "open": 1654.568359375
+          }
+        ],
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?range=10d&interval=1d"
+      }
+    },
+    "eth_btc": 0.027601721436481645,
+    "flow_rows": {
+      "date": "2026-11-27",
+      "btc_funds_usdm": [
+        -327.2,
+        -20.8,
+        -12.3,
+        -5.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -23,
+        0
+      ],
+      "btc_total_usdm": -389.0,
+      "eth_funds_usdm": [
+        -57.3,
+        0,
+        -4.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2.7,
+        -4.8
+      ],
+      "eth_total_usdm": -69.39999999999999
+    },
+    "treasury": {
+      "date": "2026-11-27",
+      "two_year": 4.69,
+      "ten_year": 4.94,
+      "thirty_year": 5.33,
+      "previous_date": "2026-11-25",
+      "ten_year_change_bp": 9,
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202611"
+    },
+    "source_health": {
+      "treasury": "XML failed; official TextView table verified",
+      "farside": "complete 11/27 rows, fund columns reconciled",
+      "direct_x": "not verified; media attribution only",
+      "tx_list": "list endpoint 400; verified active December TXFL6-F chart and date",
+      "crypto_oi_funding": "not verified, withheld"
+    }
+  },
+  "research_sources": [
+    {
+      "title": "Reuters 11/27 US close authorized syndication",
+      "url": "https://www.marketscreener.com/news/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week-ce7851d9d189f520",
+      "checked_at": "2026-11-30T02:20:22.683616+00:00"
+    },
+    {
+      "title": "Reuters Musk Google interest 11/28",
+      "url": "https://www.newsobserver.com/news/business/article318289613.html",
+      "checked_at": "2026-11-30T02:20:22.683617+00:00"
+    },
+    {
+      "title": "AP Taiwan nuclear policy 11/30",
+      "url": "https://macaudailytimes.com.mo/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use.html",
+      "checked_at": "2026-11-30T02:20:22.683618+00:00"
+    },
+    {
+      "title": "AP White House response 11/29 via FOX",
+      "url": "https://www.fox2detroit.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings",
+      "checked_at": "2026-11-30T02:20:22.683619+00:00"
+    },
+    {
+      "title": "BTC ETF 11/27 full funds",
+      "url": "https://farside.co.uk/btc/",
+      "checked_at": "2026-11-30T02:20:22.683619+00:00"
+    },
+    {
+      "title": "ETH ETF 11/27 full funds",
+      "url": "https://farside.co.uk/eth/",
+      "checked_at": "2026-11-30T02:20:22.683620+00:00"
+    },
+    {
+      "title": "WGC October 2026",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+      "checked_at": "2026-11-30T02:20:22.683620+00:00"
+    },
+    {
+      "title": "BLS employment release official calendar",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "checked_at": "2026-11-30T02:20:22.683621+00:00"
+    },
+    {
+      "title": "US Treasury dated table",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202611",
+      "checked_at": "2026-11-30T02:20:22.683621+00:00"
+    }
+  ],
+  "mag7_heading": "七巨頭11/27收盤與本日觀察"
+}

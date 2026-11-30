@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-11-30",
+  "valid_for_trading_date": "2026-11-30",
+  "data_as_of": "2026-11-30",
+  "stale": false,
+  "issue_no": 135,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "美股與台股早盤價格修復，但方舟水位較前一交易日大降5.1個百分點、長端殖利率回升，優先收斂風險而非把急彈當成全面擴張。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 77.6,
+    "previous": 82.7,
+    "change": -5.1,
+    "direction": "falling",
+    "previous_trading_date": "2026-11-27",
+    "comparison_date": "2026-11-27",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "falling",
+      "change": -5.1,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "不追急拉；已有部位先檢查弱勢與槓桿，新增曝險等回測守穩、廣度與量能確認。",
+      "12/4週五21:30台灣時間公布美國11月就業報告；利率預期易反覆，不追價、不重押。",
+      "10:08加權40,194.06點（+2.25%），臺指期40,351點；正價差156.94點。",
+      "AP於11/30報導台灣11/28公投支持終止非核家園政策；這是政策方向，不代表任何電廠已重啟。對重電與電力供應鏈僅屬中期題材，仍須核安、核廢與社會共識等程序。"
+    ],
+    "systemic_risk": "VIX 23.81（11/27），降溫但仍須控速",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "美股與台股早盤價格修復，但方舟水位較前一交易日大降5.1個百分點、長端殖利率回升，優先收斂風險而非把急彈當成全面擴張。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261130.json",
+    "generated_at": "2026-11-30T10:20:22+08:00"
+  }
+}
