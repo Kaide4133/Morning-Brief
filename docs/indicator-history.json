@@ -1708,7 +1708,7 @@
     {
       "date": "2026-11-26",
       "water_level": 82.8,
-      "taiex_close": null,
+      "taiex_close": 39151.81,
       "indicators": {
         "全球散戶": 16,
         "外資情緒": 68,
@@ -1720,7 +1720,7 @@
     {
       "date": "2026-11-27",
       "water_level": 82.7,
-      "taiex_close": null,
+      "taiex_close": 39308.08,
       "indicators": {
         "全球散戶": 16,
         "外資情緒": 43,
@@ -1732,13 +1732,25 @@
     {
       "date": "2026-11-30",
       "water_level": 77.6,
-      "taiex_close": null,
+      "taiex_close": 41119.55,
       "indicators": {
         "全球散戶": 27,
         "外資情緒": 42,
         "位階增溫": 62,
         "社交反指": 48,
         "量能爆衝": 51
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "water_level": 75.7,
+      "taiex_close": null,
+      "indicators": {
+        "全球散戶": 31,
+        "外資情緒": 38,
+        "位階增溫": 76,
+        "社交反指": 51,
+        "量能爆衝": 52
       }
     }
   ],
@@ -2482,6 +2494,80 @@
       ],
       "available_at": "2026-11-30T02:21:44.386320+00:00",
       "first_publication": "2026-11-30T02:21:44.386320+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "revision": 1,
+      "captured_at": "2026-12-01T01:05:35Z",
+      "source_sha256": "403cd0217bbe1d09559fa31ae4e5225aab16e80f3af4c8f0431f299ddbd50944",
+      "source_json_sha256": "e8836798309c7844fc6495859d5477e8337d029bd2754a160c8352ae4a9f6252",
+      "estimation_method_version": "pointer-angle-v1",
+      "indicators": [
+        {
+          "name": "全球散戶",
+          "value": 31,
+          "approximate": true
+        },
+        {
+          "name": "外資情緒",
+          "value": 38,
+          "approximate": true
+        },
+        {
+          "name": "位階增溫",
+          "value": 76,
+          "approximate": true
+        },
+        {
+          "name": "社交反指",
+          "value": 51,
+          "approximate": true
+        },
+        {
+          "name": "量能爆衝",
+          "value": 52,
+          "approximate": true
+        }
+      ],
+      "available_at": null,
+      "first_publication": null
+    },
+    {
+      "date": "2026-12-01",
+      "revision": 2,
+      "captured_at": "2026-12-01T01:05:35Z",
+      "source_sha256": "403cd0217bbe1d09559fa31ae4e5225aab16e80f3af4c8f0431f299ddbd50944",
+      "source_json_sha256": "e8836798309c7844fc6495859d5477e8337d029bd2754a160c8352ae4a9f6252",
+      "estimation_method_version": "ark-screenshot-angle-estimate-v1",
+      "indicators": [
+        {
+          "name": "全球散戶",
+          "value": 31,
+          "approximate": true
+        },
+        {
+          "name": "外資情緒",
+          "value": 38,
+          "approximate": true
+        },
+        {
+          "name": "位階增溫",
+          "value": 76,
+          "approximate": true
+        },
+        {
+          "name": "社交反指",
+          "value": 51,
+          "approximate": true
+        },
+        {
+          "name": "量能爆衝",
+          "value": 52,
+          "approximate": true
+        }
+      ],
+      "available_at": null,
+      "first_publication": null
     }
   ],
   "publication_events": [

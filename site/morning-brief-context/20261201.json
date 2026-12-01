@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-01",
+  "valid_for_trading_date": "2026-12-01",
+  "data_as_of": "2026-12-01",
+  "stale": false,
+  "issue_no": 136,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "昨台股強彈後早盤仍漲、美股科技延續修復，但方舟水位由77.6%降至75.7%，高水位區續下修，先控速度與槓桿，不把續彈視作全面放行。",
+    "source": "manual_override",
+    "classifier_suggestion": "05"
+  },
+  "water": {
+    "level": 75.7,
+    "previous": 77.6,
+    "change": -1.9,
+    "direction": "falling",
+    "previous_trading_date": "2026-11-30",
+    "comparison_date": "2026-11-30",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "cautious_review",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "falling",
+      "change": -1.9,
+      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "不追連續急彈；已有部位檢查弱勢與槓桿，新部位等回測守穩、量能確認後分批。",
+      "12/4週五21:30台灣時間公布美國11月就業報告；利率預期仍會反覆，不追價、不重押。",
+      "09:12加權41,396.19點（+0.67%），臺指期41,362點；逆價差34.19點。",
+      "路透11/30收盤報導指出AI股延續修復，但標普當月仍跌3.1%、那指跌3.8%；反彈與月度調整可以同時存在。"
+    ],
+    "systemic_risk": "VIX 21.96（11/30），降溫但配置仍須控速",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "昨台股強彈後早盤仍漲、美股科技延續修復，但方舟水位由77.6%降至75.7%，高水位區續下修，先控速度與槓桿，不把續彈視作全面放行。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261201.json",
+    "generated_at": "2026-12-01T09:17:16+08:00"
+  }
+}
