@@ -1744,13 +1744,25 @@
     {
       "date": "2026-12-01",
       "water_level": 75.7,
-      "taiex_close": null,
+      "taiex_close": 41540.04,
       "indicators": {
         "全球散戶": 31,
         "外資情緒": 38,
         "位階增溫": 76,
         "社交反指": 51,
         "量能爆衝": 52
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "water_level": 70.9,
+      "taiex_close": null,
+      "indicators": {
+        "全球散戶": 37,
+        "外資情緒": 36,
+        "位階增溫": 81,
+        "社交反指": 67,
+        "量能爆衝": 74
       }
     }
   ],
@@ -2568,6 +2580,43 @@
       ],
       "available_at": "2026-12-01T01:21:49Z",
       "first_publication": "2026-12-01T01:21:49Z"
+    },
+    {
+      "date": "2026-12-02",
+      "revision": 1,
+      "captured_at": "2026-12-02T01:05:43Z",
+      "source_sha256": "3ad239db4ce01428ad73077d31dcf1f4767e7447108aab0ca9bac1b0a4b7f4b3",
+      "source_json_sha256": "4c7b7209793a3a0976f13c0c3d79345a364fd4ae25862f57ecbd677515deb990",
+      "estimation_method_version": "ark-dial-angle-v1",
+      "indicators": [
+        {
+          "name": "全球散戶",
+          "value": 37,
+          "approximate": true
+        },
+        {
+          "name": "外資情緒",
+          "value": 36,
+          "approximate": true
+        },
+        {
+          "name": "位階增溫",
+          "value": 81,
+          "approximate": true
+        },
+        {
+          "name": "社交反指",
+          "value": 67,
+          "approximate": true
+        },
+        {
+          "name": "量能爆衝",
+          "value": 74,
+          "approximate": true
+        }
+      ],
+      "available_at": null,
+      "first_publication": null
     }
   ],
   "publication_events": [

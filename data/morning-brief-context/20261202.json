@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-02",
+  "valid_for_trading_date": "2026-12-02",
+  "data_as_of": "2026-12-02",
+  "stale": false,
+  "issue_no": 137,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "方舟配置建議較前一開市日下降4.8個百分點，雖然指數與半導體反彈，風險預算仍須先收縮；不將價格改善視為配置放行。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 70.9,
+    "previous": 75.7,
+    "change": -4.8,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-01",
+    "comparison_date": "2026-12-01",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "falling",
+      "change": -4.8,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "不追急彈；先檢查弱勢與槓桿曝險，新部位暫緩；待水位止降、回測守穩與量能確認，再評估小量分批。",
+      "12/4 21:30公布美國11月就業報告；12/8–9 FOMC前利率仍有變數，不重押單一情境。",
+      "09:16加權42,190.78點（+1.57%），臺指期42,036點；逆價差154.78點。",
+      "Cerebras於12/1宣布與NVIDIA多年合作，初期由GB300 NVL72處理提示、CS-3處理token生成，以Dynamo協調；後續路線圖仍屬公司前瞻規劃。"
+    ],
+    "systemic_risk": "中｜反彈仍須控風險",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "方舟配置建議較前一開市日下降4.8個百分點，雖然指數與半導體反彈，風險預算仍須先收縮；不將價格改善視為配置放行。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261202.json",
+    "generated_at": "2026-12-02T09:26:00+08:00"
+  }
+}

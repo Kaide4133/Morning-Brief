@@ -1,61 +1,60 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-01",
-  "valid_for_trading_date": "2026-12-01",
-  "data_as_of": "2026-12-01",
+  "date": "2026-12-02",
+  "valid_for_trading_date": "2026-12-02",
+  "data_as_of": "2026-12-02",
   "stale": false,
-  "issue_no": 136,
+  "issue_no": 137,
   "scenario": {
-    "id": "03",
-    "slug": "high-level-speed-control",
-    "label": "高位控速",
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
     "confidence": 1.0,
-    "reason": "昨台股強彈後早盤仍漲、美股科技延續修復，但方舟水位由77.6%降至75.7%，高水位區續下修，先控速度與槓桿，不把續彈視作全面放行。",
+    "reason": "方舟配置建議較前一開市日下降4.8個百分點，雖然指數與半導體反彈，風險預算仍須先收縮；不將價格改善視為配置放行。",
     "source": "manual_override",
-    "classifier_suggestion": "05"
+    "classifier_suggestion": "06"
   },
   "water": {
-    "level": 75.7,
-    "previous": 77.6,
-    "change": -1.9,
+    "level": 70.9,
+    "previous": 75.7,
+    "change": -4.8,
     "direction": "falling",
-    "previous_trading_date": "2026-11-30",
-    "comparison_date": "2026-11-30",
+    "previous_trading_date": "2026-12-01",
+    "comparison_date": "2026-12-01",
     "comparison_is_provisional": false
   },
   "leader_policy": {
     "source": "morning_brief_editorial_policy",
-    "short_term_bias": "cautious_review",
-    "risk_posture": "balanced_cautious",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
     "water_policy": {
       "direction": "falling",
-      "change": -1.9,
-      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+      "change": -4.8,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
     },
     "scenario_context": {
-      "id": "03",
-      "label": "高位控速",
+      "id": "06",
+      "label": "風險收縮",
       "confidence": 1.0
     },
     "policy_focus": [
-      "不追連續急彈；已有部位檢查弱勢與槓桿，新部位等回測守穩、量能確認後分批。",
-      "12/4週五21:30台灣時間公布美國11月就業報告；利率預期仍會反覆，不追價、不重押。",
-      "09:12加權41,396.19點（+0.67%），臺指期41,362點；逆價差34.19點。",
-      "路透11/30收盤報導指出AI股延續修復，但標普當月仍跌3.1%、那指跌3.8%；反彈與月度調整可以同時存在。"
+      "不追急彈；先檢查弱勢與槓桿曝險，新部位暫緩；待水位止降、回測守穩與量能確認，再評估小量分批。",
+      "12/4 21:30公布美國11月就業報告；12/8–9 FOMC前利率仍有變數，不重押單一情境。",
+      "09:16加權42,190.78點（+1.57%），臺指期42,036點；逆價差154.78點。",
+      "Cerebras於12/1宣布與NVIDIA多年合作，初期由GB300 NVL72處理提示、CS-3處理token生成，以Dynamo協調；後續路線圖仍屬公司前瞻規劃。"
     ],
-    "systemic_risk": "VIX 21.96（11/30），降溫但配置仍須控速",
+    "systemic_risk": "中｜反彈仍須控風險",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
-    "risk_bias": "balanced_cautious",
-    "allow_add": true,
+    "risk_bias": "risk_off",
+    "allow_add": false,
     "allow_trim": true,
-    "deploy_mode": "slow_selective_add",
-    "max_initial_deploy_pct": 0.25,
+    "deploy_mode": "reduce_exposure",
     "trim": {
       "allowed": true,
-      "mode": "selective_trim",
+      "mode": "reduce_exposure",
       "max_overshoot_pct": 0.25,
       "priority": [
         "positive_return_overheated_branch",
@@ -65,23 +64,18 @@
       ]
     },
     "deploy": {
-      "allowed": true,
-      "mode": "slow_selective_add",
-      "max_initial_deploy_pct": 0.25,
+      "allowed": false,
+      "mode": "disabled",
       "conditions": [
-        "conditional_only",
-        "core_or_high_quality_only",
-        "pullback_confirmed",
-        "no_chase"
+        "risk_off_no_new_exposure"
       ]
     },
     "rebuy": {
-      "allowed": true,
-      "mode": "wait_for_pullback",
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
       "conditions": [
-        "sold_name_drawdown_2_to_3_pct",
-        "MA20_support",
-        "murphy_right_side_reconfirmation"
+        "risk_bias_improves",
+        "water_stabilizes"
       ]
     },
     "trim_priority": [
@@ -94,11 +88,11 @@
     "source": "morning_brief_classifier"
   },
   "editorial": {
-    "state_label": "高位控速",
-    "summary": "昨台股強彈後早盤仍漲、美股科技延續修復，但方舟水位由77.6%降至75.7%，高水位區續下修，先控速度與槓桿，不把續彈視作全面放行。"
+    "state_label": "風險收縮",
+    "summary": "方舟配置建議較前一開市日下降4.8個百分點，雖然指數與半導體反彈，風險預算仍須先收縮；不將價格改善視為配置放行。"
   },
   "source": {
-    "issue_file": "data/issues/20261201.json",
-    "generated_at": "2026-12-01T09:21:49+08:00"
+    "issue_file": "data/issues/20261202.json",
+    "generated_at": "2026-12-02T09:26:00+08:00"
   }
 }
