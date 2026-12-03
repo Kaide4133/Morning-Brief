@@ -4,23 +4,36 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: "Issue date YYYYMMDD (blank = rebuild all)"
+        description: "Issue date YYYYMMDD (blank = latest issue)"
         required: false
         default: ""
+      rebuild_all:
+        description: "Rebuild all archived issues (leave date blank)"
+        type: boolean
+        default: false
   push:
+    branches: [main]
     paths:
       - "data/issues/*.json"
       - "templates/**"
       - "tools/**"
+      - ".github/workflows/publish-brief.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: morning-brief-publish-main
+  cancel-in-progress: false
+
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -29,41 +42,53 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Select issue
+        id: issue
+        env:
+          REQUESTED_DATE: ${{ inputs.date }}
+          REBUILD_ALL: ${{ inputs.rebuild_all }}
+        run: bash tools/select_publish_issue.sh
+
       - name: Fetch X signals (optional)
+        if: steps.issue.outputs.mode == 'single' && steps.issue.outputs.is_latest == 'true'
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          ISSUE_PATH: ${{ steps.issue.outputs.path }}
         run: |
           if [ -n "$X_BEARER_TOKEN" ]; then
-            DATE="${{ github.event.inputs.date }}"
-            if [ -n "$DATE" ] && [ -f "data/issues/${DATE}.json" ]; then
-              python tools/x_fetch.py "data/issues/${DATE}.json"
-            else
-              LATEST=$(ls data/issues/*.json 2>/dev/null | grep -v _template | sort | tail -1)
-              if [ -n "$LATEST" ]; then
-                python tools/x_fetch.py "$LATEST"
-              fi
-            fi
+            python tools/x_fetch.py "$ISSUE_PATH"
           else
-            echo "X_BEARER_TOKEN not set — skip x_fetch"
+            echo "X_BEARER_TOKEN not set; skip x_fetch"
           fi
 
-      - name: Build HTML
+      - name: Build HTML and context
+        env:
+          MODE: ${{ steps.issue.outputs.mode }}
+          ISSUE_PATH: ${{ steps.issue.outputs.path }}
         run: |
-          DATE="${{ github.event.inputs.date }}"
-          if [ -n "$DATE" ] && [ -f "data/issues/${DATE}.json" ]; then
-            python tools/build_brief.py "data/issues/${DATE}.json"
-          else
+          if [ "$MODE" = all ]; then
             python tools/build_brief.py --all
+          else
+            python tools/build_brief.py "$ISSUE_PATH"
           fi
+          cp data/morning-brief-context-latest.json docs/morning-brief-context-latest.json
+          mkdir -p docs/morning-brief-context
+          if [ "$MODE" = all ]; then
+            cp data/morning-brief-context/*.json docs/morning-brief-context/
+          else
+            issue="${ISSUE_PATH##*/}"
+            cp "data/morning-brief-context/$issue" "docs/morning-brief-context/$issue"
+          fi
+          cmp data/morning-brief-context-latest.json docs/morning-brief-context-latest.json
 
-      - name: Commit and push docs
+      - name: Commit and push docs and context
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs data/water-level-history.json
+          git add docs data/water-level-history.json data/morning-brief-context-latest.json data/morning-brief-context/
           if git diff --staged --quiet; then
             echo "No changes to publish."
             exit 0
           fi
           git commit -m "Publish morning brief [skip ci]"
-          git push
+          git push origin HEAD:main

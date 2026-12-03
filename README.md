@@ -65,7 +65,8 @@ GitHub Pages：**Settings → Pages → Branch `main` → Folder `/docs`**
 
 Repo → **Actions** → **Publish Morning Brief** → **Run workflow**
 
-- `date` 可填 `20260530`（只建置該日）或留空（重建全部）
+- 日常發布：`date` 留空，預設建置最新一期。
+- 補刊：`date` 填已有的 `YYYYMMDD`。要整批重建才勾選 `rebuild_all`，此時請將日期留空。
 - 約 1–2 分鐘後，網站自動更新
 
 **③ 預覽**
