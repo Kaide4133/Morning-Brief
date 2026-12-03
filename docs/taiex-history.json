@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_name": "Taiwan Stock Exchange (TWSE) MI_5MINS_HIST",
-  "retrieved_at": "2026-12-02T09:26:00+08:00",
+  "retrieved_at": "2026-12-03T09:44:41.646988+08:00",
   "months": {
     "2026-05": {
       "status": "complete",
@@ -63,10 +63,10 @@
     },
     "2026-12": {
       "status": "partial",
-      "coverage_end": "2026-12-01",
-      "request_url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
-      "retrieved_at": "2026-12-02T09:26:00+08:00",
-      "row_count": 1
+      "coverage_end": "2026-12-02",
+      "request_url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
+      "retrieved_at": "2026-12-03T09:44:41.646988+08:00",
+      "row_count": 2
     }
   },
   "rows": [
@@ -1084,6 +1084,13 @@
       "high": 42291.2,
       "low": 41118.57,
       "close": 41540.04
+    },
+    {
+      "date": "2026-12-02",
+      "open": 42262.38,
+      "high": 42655.36,
+      "low": 40884.15,
+      "close": 41252.01
     }
   ]
 }

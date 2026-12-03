@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "status": "verified_partial_ready_for_publisher",
+  "cutoff_taipei": "2026-12-03T09:31:00+08:00",
+  "cutoff_utc": "2026-12-03T01:31:00Z",
+  "scope": "國際新聞、美股、跨資產與資金流；只納入截止時間之前的來源版本。資金流使用較早已公布週資料並明示落後，不冒充12月2日流量。",
+  "publisher_summary_zh_tw": [
+    "美股12月2日收盤分化：道瓊上漲0.63%、標普500下跌0.04%、那斯達克下跌0.45%；Reuters綜述指出標普與那指中止連三日上漲，Nvidia收跌3%。本包未核得三指數精確收盤點位與SOX，勿自行補入。",
+    "利率與美元仍構成科技估值壓力：Reuters較晚綜述的美債2年殖利率4.87%、10年5.08%，美元指數104.84；這是來源版本行情快照，不是交易所官方定盤。",
+    "荷姆茲航運遇襲風險推升油價；較晚跨資產綜述報WTI每桶87.41美元、Brent每桶95.70美元，黃金現貨每盎司3,661.68美元。油市專稿的報價／結算敘述與較晚綜述不一致，發布時建議僅用較晚綜述快照，不稱正式結算。",
+    "美元兌日圓盤中觸161.47，之後回160.83；日本財務大臣警告必要時採取果斷行動。這是干預風險，不代表日本已實施干預。",
+    "可核實的較早資金流：截至11月25日一週，全球股票基金淨流出227.3億美元、美國股票基金流出305.7億、歐洲流入72.9億；政府債基金流入71.4億，但貨幣市場基金流出494.2億，不宜概括為全面流向現金。不是12月2日即時資金流。",
+    "Fed官方2026年日曆確認下一次FOMC為12月8日至9日並附經濟預測；Reuters引述當時FedWatch為升息定價，並非Fed已宣布決策。"
+  ],
+  "items": [
+    {
+      "id": "us_equities_20261202",
+      "category": "美股",
+      "title_zh_tw": "美股收盤分化，科技股落後、Nvidia跌3%",
+      "source_ids": [
+        "reuters_global_markets"
+      ],
+      "source_timestamp_utc": "2026-12-02T22:03:29Z",
+      "source_timestamp_taipei": "2026-12-03T06:03:29+08:00",
+      "event_date": "2026-12-02",
+      "evidence_class": "Reuters attributed; full body checked on Euronext syndication",
+      "verified_facts_zh_tw": [
+        "道瓊上漲0.63%；標普500下跌0.04%；那斯達克綜合下跌0.45%。",
+        "標普500與那指中止連三個交易日上漲；Nvidia收跌3%。",
+        "歐洲STOXX 600上漲1.12%，連五日上漲；MSCI全球股指上漲0.14%。"
+      ],
+      "figures": {
+        "DJIA_change_pct": 0.63,
+        "SP500_change_pct": -0.04,
+        "NasdaqComposite_change_pct": -0.45,
+        "NVDA_change_pct": -3,
+        "STOXX600_change_pct": 1.12,
+        "MSCI_global_change_pct": 0.14
+      },
+      "taiwan_mapping_inference_zh_tw": "短線偏向傳產／非科技相對抗跌而非全面風險偏好回升；AI伺服器、晶圓代工與半導體供應鏈情緒需防震盪。這是產業映射，不是已驗證台股資金流。",
+      "uncertainty_zh_tw": "未取得交易所官方收盤檔、精確指數點位或SOX；不得用前一交易日或ETF漲跌替代。涉及Nvidia個人與國安指控尚無原始文件交叉查證，本包不建議發布細節。"
+    },
+    {
+      "id": "cross_asset_snapshot",
+      "category": "跨資產",
+      "title_zh_tw": "美債殖利率上升，美元偏強；黃金與油價同步走高",
+      "source_ids": [
+        "reuters_global_markets"
+      ],
+      "source_timestamp_utc": "2026-12-02T22:03:29Z",
+      "quote_type": "Reuters source-version snapshot; not official settlement",
+      "verified_facts_zh_tw": [
+        "美債2年殖利率升3.74基點至4.87%；10年升2.64基點至5.08%。",
+        "美元指數升0.11%至104.84，歐元下跌0.18%至1.0836美元；美元兌日圓160.83。",
+        "WTI每桶87.41美元、上漲1.16%；Brent每桶95.70美元、上漲0.96%；現貨黃金每盎司3,661.68美元、上漲1.55%。"
+      ],
+      "figures": {
+        "UST2Y_yield_pct": 4.87,
+        "UST2Y_change_bp": 3.74,
+        "UST10Y_yield_pct": 5.08,
+        "UST10Y_change_bp": 2.64,
+        "DXY": 104.84,
+        "DXY_change_pct": 0.11,
+        "EURUSD": 1.0836,
+        "USDJPY": 160.83,
+        "WTI_USD_per_barrel": 87.41,
+        "WTI_change_pct": 1.16,
+        "Brent_USD_per_barrel": 95.7,
+        "Brent_change_pct": 0.96,
+        "spot_gold_USD_per_oz": 3661.68,
+        "spot_gold_change_pct": 1.55
+      },
+      "taiwan_mapping_inference_zh_tw": "較高長債殖利率不利高估值科技股；美元走強增加亞幣壓力。油價上行對航空與進口成本偏不利、對能源供應鏈可能偏有利，但實際影響取決於避險及成本轉嫁。",
+      "uncertainty_zh_tw": "各資產取價時間未逐一標明；不可稱為台北09:31同步即時報價。黃金為現貨，不是COMEX期貨結算。"
+    },
+    {
+      "id": "hormuz_shipping_oil",
+      "category": "國際新聞／能源",
+      "title_zh_tw": "荷姆茲航運再受威脅；油價上行但美國庫存增加",
+      "source_ids": [
+        "reuters_oil"
+      ],
+      "source_timestamp_utc": "2026-12-02T20:33:35Z",
+      "source_timestamp_taipei": "2026-12-03T04:33:35+08:00",
+      "verified_facts_zh_tw": [
+        "Reuters報導，伊朗革命衛隊海軍稱兩艘油輪週二夜在荷姆茲海峽觸雷起火；此處為對伊方說法的引述，不是本研究獨立確認。",
+        "Reuters引述EIA稱上週美國原油庫存增加330萬桶，Reuters調查原預估增加36.3萬桶。"
+      ],
+      "taiwan_mapping_inference_zh_tw": "能源成本、航運安全與供應鏈交期風險上升；不能單憑油輪遇襲即推論所有航商運價或獲利上升。",
+      "uncertainty_zh_tw": "油市專稿寫Brent在15:58 GMT settled 95.43美元，WTI則為up to 86.99美元，結算／盤中標籤混雜且與較晚綜述不同。本包保留衝突，不發布其為正式結算。EIA原始週報尚未核查。"
+    },
+    {
+      "id": "yen_intervention_risk",
+      "category": "國際新聞／外匯",
+      "title_zh_tw": "日圓一度貶破161，干預風險升溫但未證實已干預",
+      "source_ids": [
+        "reuters_fx"
+      ],
+      "source_timestamp_utc": "2026-12-02T19:51:33Z",
+      "source_timestamp_taipei": "2026-12-03T03:51:33+08:00",
+      "verified_facts_zh_tw": [
+        "Reuters報美元兌日圓盤中升至161.47、為四個月高點，該版本後報160.83。",
+        "日本財務大臣片山皋月表示有需要時準備在外匯市場採取果斷行動。",
+        "該較早外匯專稿美元指數104.85、盤中高104.90；10年美債殖利率5.076%、2年4.864%，與較晚綜述為不同時間快照。"
+      ],
+      "taiwan_mapping_inference_zh_tw": "關注日圓急升或官方干預引發的跨市場波動；不直接等同新台幣必然升值。",
+      "uncertainty_zh_tw": "未直接取得日本財務省原文；干預警告不等於實際干預。發布主行情應統一採用較晚綜述，勿混拼小數點精度。"
+    },
+    {
+      "id": "fund_flows_week_20261125",
+      "category": "資金流／落後週資料",
+      "title_zh_tw": "較早週資料顯示美股基金流出、歐股與政府債基金流入",
+      "source_ids": [
+        "reuters_flows"
+      ],
+      "source_publication_date": "2026-11-27",
+      "source_display_time": "Fri 27/11/2026 - 11:24; UTC metadata not yet parsed",
+      "observation_period_end": "2026-11-25",
+      "outside_overnight_window": true,
+      "evidence_class": "Reuters attributed to LSEG Lipper; full body checked on Euronext",
+      "verified_facts_zh_tw": [
+        "截至11月25日一週，全球股票基金淨流出227.3億美元，為2025年9月17日以來最大週流出。",
+        "美國股票基金淨流出305.7億美元、亞洲流出27.5億、歐洲流入72.9億。",
+        "全球債券基金淨流出35.1億美元，但政府債基金淨流入71.4億、短債基金流入11.7億。",
+        "貨幣市場基金淨流出494.2億美元；黃金與其他貴金屬基金淨流出21.4億。",
+        "新興市場股票基金流入9.71億美元，連八週淨流入；新興市場債券基金流出14.2億，連五週淨流出。"
+      ],
+      "figures_USD_billion": {
+        "global_equity": -22.73,
+        "US_equity": -30.57,
+        "Asia_equity": -2.75,
+        "Europe_equity": 7.29,
+        "global_bond": -3.51,
+        "government_bond": 7.14,
+        "short_term_bond": 1.17,
+        "money_market": -49.42,
+        "gold_and_other_precious_metal": -2.14,
+        "EM_equity": 0.971,
+        "EM_bond": -1.42
+      },
+      "taiwan_mapping_inference_zh_tw": "可支持較早期間美股撤資與區域／債券輪動，不支持12月2日或12月3日已出現同方向新流量。",
+      "uncertainty_zh_tw": "非隔夜資料，若發布規則限24小時，移至歷史背景或不採用。基金淨申贖不等同交易所買賣超；區域加總不必等於全球，來源涵蓋可能不同。未核得12月2日美國ETF、比特幣ETF或最新一週Lipper數據。"
+    },
+    {
+      "id": "fomc_calendar",
+      "category": "官方事件日曆",
+      "title_zh_tw": "Fed官方日曆：2026年12月FOMC為8日至9日",
+      "source_ids": [
+        "fed_calendar",
+        "reuters_global_markets"
+      ],
+      "source_last_update_date": "2026-11-18",
+      "verified_facts_zh_tw": [
+        "Fed官方頁2026 FOMC Meetings區塊列December 8-9*，星號表示附經濟預測摘要。",
+        "Reuters綜述報當時交易員定價本次會議升息，升50基點機率8.5%；這是CME FedWatch的媒體引述，不是Fed決策。",
+        "Reuters綜述報ADP的11月民間就業增加7.6萬人、10月下修至6.7萬人；官方ADP原始發布尚未另行核查。"
+      ],
+      "uncertainty_zh_tw": "日曆是既有背景而非隔夜新決策。FedWatch機率會變動，不稱為截止時間即時機率；未核CME原始頁。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters_global_markets",
+      "publisher": "Reuters via Euronext",
+      "title": "Tech stocks lag as traders weigh AI trade, Fed path",
+      "url": "https://live.euronext.com/en/financial-news/tech-stocks-lag-traders-weigh-ai-trade-fed-path",
+      "retrieved_url": "https://live.euronext.com/en/financial-news/stocks-mixed-dollar-holds-gains-hawkish-fed-bets",
+      "canonical_reuters_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/",
+      "timestamp_utc": "2026-12-02T22:03:29Z",
+      "verification": "HTTP 200; checked full readable body and HTML time datetime"
+    },
+    {
+      "id": "reuters_fx",
+      "publisher": "Reuters via Euronext",
+      "title": "Dollar gains on Fed expectations, yen eyed for intervention",
+      "url": "https://live.euronext.com/en/financial-news/dollar-gains-fed-expectations-yen-eyed-intervention",
+      "timestamp_utc": "2026-12-02T19:51:33Z",
+      "verification": "HTTP 200; checked full body and HTML time datetime"
+    },
+    {
+      "id": "reuters_oil",
+      "publisher": "Reuters via Euronext",
+      "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+      "url": "https://live.euronext.com/en/financial-news/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns",
+      "timestamp_utc": "2026-12-02T20:33:35Z",
+      "verification": "HTTP 200; checked full body and HTML time datetime; conflicting quote labels retained"
+    },
+    {
+      "id": "reuters_flows",
+      "publisher": "Reuters via Euronext",
+      "title": "Global equity funds log biggest weekly outflow in 14 months",
+      "url": "https://live.euronext.com/en/financial-news/global-equity-funds-log-biggest-weekly-outflow-14-months",
+      "publication_date": "2026-11-27",
+      "verification": "HTTP 200; full body checked; explicitly lagged historical context"
+    },
+    {
+      "id": "fed_calendar",
+      "publisher": "Federal Reserve Board",
+      "title": "Meeting calendars and information",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "verification": "HTTP 200; 2026 subsection checked separately from 2027; page Last Update November 18, 2026"
+    }
+  ],
+  "publication_guardrails_zh_tw": [
+    "發布者可直接使用已核實繁中摘要，但需保留Reuters歸因、行情版本時間與落後資金流標籤。",
+    "未驗證直接X貼文；不新增川普／馬斯克直接社群發言、社群熱度或假造情緒。",
+    "不將Nvidia涉及個人與國安指控的媒體敘述當作已成立事實；目前僅保留可核行情表現。",
+    "不能用美元上漲、黃金上漲或歐股相對強勢直接聲稱已出現相應淨流入。",
+    "所有台股映射均為推論；未取得台股12月3日盤中資金流。"
+  ],
+  "gaps": [
+    "美股三大指數精確收盤點位與SOX官方收盤",
+    "最新VIX、比特幣行情與12月2日ETF淨申贖",
+    "12月2日EIA與ADP原始數據頁",
+    "最新一週全球基金流量",
+    "日本財務省原始聲明與直接X驗證"
+  ],
+  "issues": [
+    "web_extract因Nous gateway不可用而失敗，改以requests直接抓取Reuters在Euronext的全文與HTML時間。",
+    "Reuters直接頁HTTP 401，使用可讀轉載而非從搜尋摘要擴寫內文。",
+    "本機未裝bs4，改用標準庫html/re處理，未安裝套件或修改repo。",
+    "油市專稿結算文字與時間存在內部矛盾，未將其數字冒充正式結算。"
+  ],
+  "evidence_files": [
+    "/Users/kaide/.hermes/cache/scratch/kmb-20261203-evidence.json",
+    "/Users/kaide/.hermes/cache/scratch/kmb-20261203-evidence-extra.json"
+  ]
+}
