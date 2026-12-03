@@ -1345,11 +1345,18 @@
       "session": "cash_close",
       "tier": "neutral",
       "tier_label": "收跌",
-      "signal": "收跌且弱於那指，AI供應鏈不追反彈。",
+      "signal": "除息0.25美元後跌3.00%（依除息參考價）；弱於那指，AI供應鏈不追急彈。",
       "quote_type": "regular_session_close_verified_16_00_EST",
       "source_url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks",
       "source_timestamp": "Dec 2, 2026",
-      "evidence_file": "data/research/20261203/NVDA.raw"
+      "evidence_file": "data/research/20261203/NVDA.raw",
+      "previous_raw_close": 156.67,
+      "previous_close_reference_type": "ex_dividend_adjusted",
+      "cash_dividend": 0.25,
+      "ex_dividend_date": "2026-12-02",
+      "raw_close_to_close_change": -4.95,
+      "raw_close_to_close_change_pct": -3.1595072445267047,
+      "source_adjusted_change_pct": -3.0
     },
     {
       "ticker": "AMZN",
@@ -1766,8 +1773,8 @@
         "油市專稿結算文字與時間存在內部矛盾，未將其數字冒充正式結算。"
       ],
       "evidence_files": [
-        "/Users/kaide/.hermes/cache/scratch/kmb-20261203-evidence.json",
-        "/Users/kaide/.hermes/cache/scratch/kmb-20261203-evidence-extra.json"
+        "kmb-20261203-evidence.json",
+        "kmb-20261203-evidence-extra.json"
       ]
     },
     "crypto": {
@@ -1919,6 +1926,10 @@
     {
       "title": "BLS官方日曆",
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "title": "NVDA除息官方市場資料",
+      "url": "https://api.nasdaq.com/api/quote/NVDA/dividends?assetclass=stocks"
     }
   ],
   "capital_flow": {
