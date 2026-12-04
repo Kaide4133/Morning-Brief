@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-04",
+  "valid_for_trading_date": "2026-12-04",
+  "data_as_of": "2026-12-04 10:06 Asia/Taipei",
+  "stale": false,
+  "issue_no": 139,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "前日台股急彈，但方舟水位下降2.4個百分點，早盤漲幅收斂；以風險收縮控制總曝險，不把資安題材當成全面追價依據。",
+    "source": "manual_override",
+    "classifier_suggestion": "05"
+  },
+  "water": {
+    "level": 69.5,
+    "previous": 71.9,
+    "change": -2.4,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-03",
+    "comparison_date": "2026-12-03",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "falling",
+      "change": -2.4,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "不追急漲與槓桿ETF；先檢查弱勢持股風險線，回測守穩再分批，換強不增加總曝險。",
+      "今晚12/4 21:30美國就業報告，12/8–9 FOMC；數據前不追價、不重押。",
+      "10:06加權42,143.64點（+0.24%），臺指期42,122點；皆為盤中。",
+      "Reuters隔夜綜述報資安股上漲、比特幣急跌，並引述企業加速後量子密碼遷移的呼籲；不代表現有加密已被破解。"
+    ],
+    "systemic_risk": "中高｜水位回落，資安與加密資產分化",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "前日台股急彈，但方舟水位下降2.4個百分點，早盤漲幅收斂；以風險收縮控制總曝險，不把資安題材當成全面追價依據。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261204.json",
+    "generated_at": "2026-12-04T10:17:10+08:00"
+  }
+}

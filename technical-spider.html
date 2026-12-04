@@ -21,8 +21,8 @@
   <p class="subtitle">單檔優先 · 多方/空方/中性 型態矩陣 · 交易計畫</p>
   <div class="meta-row" aria-label="系統資訊">
     <span class="meta-chip">版本 v0.7.0</span>
-    <span class="meta-chip" id="metaDataDate">資料日期 2026-12-01</span>
-    <span class="meta-chip">今日資料為盤中暫定K線，非收盤</span>
+    <span class="meta-chip" id="metaDataDate">資料日期 2026-12-04</span>
+    <span class="meta-chip">今日資料為盤中暫定K線，非收盤；00420A歷史僅13日，排除掃描／買點</span>
     <span class="meta-chip" id="metaPoolSize">可用 76／候選 76 檔</span>
     <span class="meta-chip">模式 精簡標註</span>
   </div>
@@ -2332,7 +2332,7 @@
       const scanPool = {
         ...pool,
         records: (pool.records || []).filter(function (r) {
-          return !r.no_trade_marker;
+          return !r.no_trade_marker && r.history_status !== 'insufficient_new_listing';
         }),
       };
       const scan = TechnicalEngine.scan(scanPool, pool.as_of);
@@ -2382,6 +2382,11 @@
       return;
     }
 
+    const raw = pool.records.find(function(r) { return r.code === q; });
+    if (raw && raw.history_status === 'insufficient_new_listing') {
+      showErrorOnly(raw.name + '（' + q + '）：新上市僅 ' + raw.series.length + ' 個交易日；歷史不足，僅供價格觀察，不產生形態或買點。');
+      return;
+    }
     const norm = TechnicalEngine.findRecord(pool, q);
     if (!norm) {
       showErrorOnly('此股票尚未在技術資料池中');
