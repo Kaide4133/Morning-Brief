@@ -1,0 +1,146 @@
+{
+  "spx": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.192228+00:00",
+    "ok": true
+  },
+  "dow": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.131292+00:00",
+    "ok": true
+  },
+  "nasdaq": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.189624+00:00",
+    "ok": true
+  },
+  "sox": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.200389+00:00",
+    "ok": true
+  },
+  "vix": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.186307+00:00",
+    "ok": true
+  },
+  "gold": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.136077+00:00",
+    "ok": true
+  },
+  "dxy": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.131381+00:00",
+    "ok": true
+  },
+  "bond": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.218686+00:00",
+    "ok": true
+  },
+  "btc": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.196053+00:00",
+    "ok": true
+  },
+  "eth": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.203095+00:00",
+    "ok": true
+  },
+  "AAPL": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.195993+00:00",
+    "ok": true
+  },
+  "MSFT": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.275368+00:00",
+    "ok": true
+  },
+  "NVDA": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.269281+00:00",
+    "ok": true
+  },
+  "AMZN": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.307856+00:00",
+    "ok": true
+  },
+  "GOOGL": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.318953+00:00",
+    "ok": true
+  },
+  "META": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.323842+00:00",
+    "ok": true
+  },
+  "TSLA": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1mo&interval=1d",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.265343+00:00",
+    "ok": true
+  },
+  "tw_prior": {
+    "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261204&type=IND",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:36.083568+00:00",
+    "ok": true
+  },
+  "tw_now": {
+    "url": "https://mis.twse.com.tw/stock/api/getChartOhlcStatis.jsp?ex=tse&ch=t00.tw",
+    "ok": false,
+    "error": "<urlopen error [Errno 54] Connection reset by peer>"
+  },
+  "institutional": {
+    "url": "https://www.twse.com.tw/fund/BFI82U?response=json&dayDate=20261204&type=day",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.280429+00:00",
+    "ok": true
+  },
+  "oi": {
+    "url": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F04&commodityId=TXF",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.474281+00:00",
+    "ok": true
+  },
+  "tx": {
+    "url": "https://mis.taifex.com.tw/futures/api/getChartData1M",
+    "body": {
+      "SymbolID": "TXFL6-F"
+    },
+    "retrieved_at": "2026-12-07T02:12:34.333016+00:00",
+    "ok": true
+  },
+  "treasury": {
+    "url": "https://home.treasury.gov/resource-center-data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "fed": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "body": null,
+    "retrieved_at": "2026-12-07T02:12:34.630744+00:00",
+    "ok": true
+  }
+}

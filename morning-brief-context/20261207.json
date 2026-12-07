@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-07",
+  "valid_for_trading_date": "2026-12-07",
+  "data_as_of": "2026-12-07 10:13 Asia/Taipei",
+  "stale": false,
+  "issue_no": 140,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "水位回升5.6個百分點，但前一交易日台股與海外晶片重挫，早盤賣壓仍在；以風險收縮維持價格優先，不把配置改善誤讀為止跌。",
+    "source": "manual_override",
+    "classifier_suggestion": "05"
+  },
+  "water": {
+    "level": 75.1,
+    "previous": 69.5,
+    "change": 5.6,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-04",
+    "comparison_date": "2026-12-04",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "rising",
+      "change": 5.6,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先守既有風險線，價值區等回測守穩再分批；反彈不追，槓桿ETF不因水位回升而放大。",
+      "12/8–9美國FOMC，台灣12/10凌晨留意決策與展望；會前不追價、不重押。",
+      "10:13加權39,695.39點（-3.10%）、臺指期39,761點；皆為盤中。",
+      "Reuters 12/4報導輝達可能延遲季報，加上OpenAI營收目標報導，AI變現與內控疑慮壓抑晶片股；尚非正式確認台灣供應鏈訂單縮減。"
+    ],
+    "systemic_risk": "高｜海外半導體急跌，水位回升不等於價格止跌",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "水位回升5.6個百分點，但前一交易日台股與海外晶片重挫，早盤賣壓仍在；以風險收縮維持價格優先，不把配置改善誤讀為止跌。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261207.json",
+    "generated_at": "2026-12-07T10:19:09+08:00"
+  }
+}
