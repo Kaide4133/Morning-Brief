@@ -1,0 +1,17 @@
+{
+  "records": 77,
+  "missing": [],
+  "errors": [],
+  "min_daily_rows": 250,
+  "min_weekly_rows": 52,
+  "dates": [
+    "2026-12-08"
+  ],
+  "official_00972_recovery": {
+    "source_url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_00972.tw&json=1&delay=0",
+    "query_time": "2026-12-08 10:15:24 +08:00",
+    "trade_time": "09:57:27",
+    "field": "trade.z",
+    "note": "z is unavailable; nested trade.z is actual dated last trade, not ask/bid/midpoint."
+  }
+}
