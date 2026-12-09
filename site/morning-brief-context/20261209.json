@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-09",
+  "valid_for_trading_date": "2026-12-09",
+  "data_as_of": "2026-12-09",
+  "stale": false,
+  "issue_no": 142,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "配置建議82.5%維持高水位、日增幅放緩至0.6個百分點，但台股盤中回落、費半仍跌；執行上高位控速，不因海外大盤反彈追價。",
+    "source": "manual_override",
+    "classifier_suggestion": "03"
+  },
+  "water": {
+    "level": 82.5,
+    "previous": 81.9,
+    "change": 0.6,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-08",
+    "comparison_date": "2026-12-08",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "increase_exposure_allowed",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "rising",
+      "change": 0.6,
+      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先守風險線，價值區等回測守穩再分批；升溫區只觀察，不用水位高當加槓桿理由。",
+      "台灣12/10凌晨03:00留意Fed利率決策與經濟預測、03:30記者會；結果尚未公布，會前不追價、不重押。",
+      "12/9 09:45加權38,551.45點（-1.09%）；臺指期38,519點（-1.34%），同分鐘盤中收值。",
+      "Fed官方行事曆確認美東12/8–9會議並附經濟預測。台灣12/10凌晨03:00留意Fed利率決策與經濟預測、03:30記者會；結果尚未公布，會前不追價、不重押。"
+    ],
+    "systemic_risk": "偏高｜晶片仍弱，Fed會前不追價",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "配置建議82.5%維持高水位、日增幅放緩至0.6個百分點，但台股盤中回落、費半仍跌；執行上高位控速，不因海外大盤反彈追價。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261209.json",
+    "generated_at": "2026-12-09T09:51:18+08:00"
+  }
+}
