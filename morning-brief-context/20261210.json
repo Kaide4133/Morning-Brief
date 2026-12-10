@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-10",
+  "valid_for_trading_date": "2026-12-10",
+  "data_as_of": "2026-12-10",
+  "stale": false,
+  "issue_no": 143,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "水位83.5%仍高且日增1.0個百分點；晶片修復、台股開高回吐，今晚CPI前採高位控速，不把配置改善當追價理由。",
+    "source": "manual_override",
+    "classifier_suggestion": "01"
+  },
+  "water": {
+    "level": 83.5,
+    "previous": 82.5,
+    "change": 1.0,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-09",
+    "comparison_date": "2026-12-09",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "increase_exposure_allowed",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "rising",
+      "change": 1.0,
+      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "價值區等回測守穩再分批；開高第一段不追，升溫區只觀察，跌破風險線就縮手。",
+      "台灣12/10今晚21:30公布美國11月CPI；Fed升息已公布，不再當待決事件。數據前不追價、不重押。",
+      "12/10 10:44加權39,000.75點（+0.95%）；臺指期10:45:37為39,062點（+1.13%），非同步盤中快照。",
+      "Fed美東12/9官方聲明：一致決議升息25基點至4%–4.25%；政策已落地，後續通膨仍是約束。"
+    ],
+    "systemic_risk": "反彈仍控速｜今晚CPI待驗證",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "水位83.5%仍高且日增1.0個百分點；晶片修復、台股開高回吐，今晚CPI前採高位控速，不把配置改善當追價理由。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261210.json",
+    "generated_at": "2026-12-10T10:49:16+08:00"
+  }
+}
