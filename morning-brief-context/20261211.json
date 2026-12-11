@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-11",
+  "valid_for_trading_date": "2026-12-11",
+  "data_as_of": "2026-12-11",
+  "stale": false,
+  "issue_no": 144,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "水位雖升至84.9%，但費半跌4.69%、VIX升至26.23，台股09:40跌逾4%，以實際急跌與價格風險優先採風險收縮，不聲稱水位下降。",
+    "source": "manual_override",
+    "classifier_suggestion": "05"
+  },
+  "water": {
+    "level": 84.9,
+    "previous": 83.5,
+    "change": 1.4,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-10",
+    "comparison_date": "2026-12-10",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "rising",
+      "change": 1.4,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先守風險線與現金，不因跌深攤平；價值區等止跌與回測承接，升溫區不追強，反彈不過壓力先減速。",
+      "美國11月CPI已於台灣12/10 21:30公布，不再列待決；下一個BLS重要數據為12/15 21:30的11月PPI。數據與融資風險未消，不追價、不重押。",
+      "12/11 09:40:00加權37,035.28點（-4.74%）；臺指期09:40:34為36,981點（-5.10%），非同步盤中快照。",
+      "BLS公布11月CPI月減0.1%、年增3.7%；核心月增0.2%、年增2.9%。數據已落地，不能繼續寫今晚等待CPI。"
+    ],
+    "systemic_risk": "急跌先守風險｜配置改善不等於止跌",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "水位雖升至84.9%，但費半跌4.69%、VIX升至26.23，台股09:40跌逾4%，以實際急跌與價格風險優先採風險收縮，不聲稱水位下降。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261211.json",
+    "generated_at": "2026-12-11T09:46:43+08:00"
+  }
+}

@@ -1,61 +1,60 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-10",
-  "valid_for_trading_date": "2026-12-10",
-  "data_as_of": "2026-12-10",
+  "date": "2026-12-11",
+  "valid_for_trading_date": "2026-12-11",
+  "data_as_of": "2026-12-11",
   "stale": false,
-  "issue_no": 143,
+  "issue_no": 144,
   "scenario": {
-    "id": "03",
-    "slug": "high-level-speed-control",
-    "label": "高位控速",
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
     "confidence": 1.0,
-    "reason": "水位83.5%仍高且日增1.0個百分點；晶片修復、台股開高回吐，今晚CPI前採高位控速，不把配置改善當追價理由。",
+    "reason": "水位雖升至84.9%，但費半跌4.69%、VIX升至26.23，台股09:40跌逾4%，以實際急跌與價格風險優先採風險收縮，不聲稱水位下降。",
     "source": "manual_override",
-    "classifier_suggestion": "01"
+    "classifier_suggestion": "05"
   },
   "water": {
-    "level": 83.5,
-    "previous": 82.5,
-    "change": 1.0,
+    "level": 84.9,
+    "previous": 83.5,
+    "change": 1.4,
     "direction": "rising",
-    "previous_trading_date": "2026-12-09",
-    "comparison_date": "2026-12-09",
+    "previous_trading_date": "2026-12-10",
+    "comparison_date": "2026-12-10",
     "comparison_is_provisional": false
   },
   "leader_policy": {
     "source": "morning_brief_editorial_policy",
-    "short_term_bias": "increase_exposure_allowed",
-    "risk_posture": "balanced_cautious",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
     "water_policy": {
       "direction": "rising",
-      "change": 1.0,
-      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
+      "change": 1.4,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
     },
     "scenario_context": {
-      "id": "03",
-      "label": "高位控速",
+      "id": "06",
+      "label": "風險收縮",
       "confidence": 1.0
     },
     "policy_focus": [
-      "價值區等回測守穩再分批；開高第一段不追，升溫區只觀察，跌破風險線就縮手。",
-      "台灣12/10今晚21:30公布美國11月CPI；Fed升息已公布，不再當待決事件。數據前不追價、不重押。",
-      "12/10 10:44加權39,000.75點（+0.95%）；臺指期10:45:37為39,062點（+1.13%），非同步盤中快照。台積電今日除息每股7.00000137元，2027/1/7發放；開盤2,160元完成填息。除息估計使加權指數減少約55.53點，屬機械性調整，不等同賣壓。",
-      "Fed美東12/9官方聲明：一致決議升息25基點至4%–4.25%；政策已落地，後續通膨仍是約束。"
+      "先守風險線與現金，不因跌深攤平；價值區等止跌與回測承接，升溫區不追強，反彈不過壓力先減速。",
+      "美國11月CPI已於台灣12/10 21:30公布，不再列待決；下一個BLS重要數據為12/15 21:30的11月PPI。數據與融資風險未消，不追價、不重押。",
+      "12/11 09:40:00加權37,035.28點（-4.74%）；臺指期09:40:34為36,981點（-5.10%），非同步盤中快照。",
+      "BLS公布11月CPI月減0.1%、年增3.7%；核心月增0.2%、年增2.9%。數據已落地，不能繼續寫今晚等待CPI。"
     ],
-    "systemic_risk": "反彈仍控速｜今晚CPI待驗證",
+    "systemic_risk": "急跌先守風險｜配置改善不等於止跌",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
-    "risk_bias": "balanced_cautious",
-    "allow_add": true,
+    "risk_bias": "risk_off",
+    "allow_add": false,
     "allow_trim": true,
-    "deploy_mode": "slow_selective_add",
-    "max_initial_deploy_pct": 0.25,
+    "deploy_mode": "reduce_exposure",
     "trim": {
       "allowed": true,
-      "mode": "selective_trim",
+      "mode": "reduce_exposure",
       "max_overshoot_pct": 0.25,
       "priority": [
         "positive_return_overheated_branch",
@@ -65,23 +64,18 @@
       ]
     },
     "deploy": {
-      "allowed": true,
-      "mode": "slow_selective_add",
-      "max_initial_deploy_pct": 0.25,
+      "allowed": false,
+      "mode": "disabled",
       "conditions": [
-        "conditional_only",
-        "core_or_high_quality_only",
-        "pullback_confirmed",
-        "no_chase"
+        "risk_off_no_new_exposure"
       ]
     },
     "rebuy": {
-      "allowed": true,
-      "mode": "wait_for_pullback",
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
       "conditions": [
-        "sold_name_drawdown_2_to_3_pct",
-        "MA20_support",
-        "murphy_right_side_reconfirmation"
+        "risk_bias_improves",
+        "water_stabilizes"
       ]
     },
     "trim_priority": [
@@ -94,11 +88,11 @@
     "source": "morning_brief_classifier"
   },
   "editorial": {
-    "state_label": "高位控速",
-    "summary": "水位83.5%仍高且日增1.0個百分點；晶片修復、台股開高回吐，今晚CPI前採高位控速，不把配置改善當追價理由。"
+    "state_label": "風險收縮",
+    "summary": "水位雖升至84.9%，但費半跌4.69%、VIX升至26.23，台股09:40跌逾4%，以實際急跌與價格風險優先採風險收縮，不聲稱水位下降。"
   },
   "source": {
-    "issue_file": "data/issues/20261210.json",
-    "generated_at": "2026-12-10T23:23:36+08:00"
+    "issue_file": "data/issues/20261211.json",
+    "generated_at": "2026-12-11T09:46:43+08:00"
   }
 }

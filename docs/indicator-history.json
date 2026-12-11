@@ -1828,13 +1828,25 @@
     {
       "date": "2026-12-10",
       "water_level": 83.5,
-      "taiex_close": null,
+      "taiex_close": 38880.12,
       "indicators": {
         "全球散戶": 31,
         "外資情緒": 54,
         "位階增溫": 29,
         "社交反指": 22,
         "量能爆衝": 32
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "water_level": 84.9,
+      "taiex_close": null,
+      "indicators": {
+        "全球散戶": 26,
+        "外資情緒": 68,
+        "位階增溫": 18,
+        "社交反指": 16,
+        "量能爆衝": 24
       }
     }
   ],
@@ -2948,6 +2960,80 @@
       ],
       "available_at": "2026-12-10T02:51:32Z",
       "first_publication": "2026-12-10T02:51:32Z"
+    },
+    {
+      "date": "2026-12-11",
+      "revision": 1,
+      "captured_at": "2026-12-11T01:05:33Z",
+      "source_sha256": "6351b5fd5e1a008e3a2b432948476f1dd03a16a3b64ad4416923d20dae725e98",
+      "source_json_sha256": "85d2353892c46574a04e21c0b6849c7d604c4113389f6048fba6e0cdf1a443ac",
+      "estimation_method_version": "local-angle-v1",
+      "indicators": [
+        {
+          "name": "全球散戶",
+          "value": 26,
+          "approximate": true
+        },
+        {
+          "name": "外資情緒",
+          "value": 68,
+          "approximate": true
+        },
+        {
+          "name": "位階增溫",
+          "value": 18,
+          "approximate": true
+        },
+        {
+          "name": "社交反指",
+          "value": 16,
+          "approximate": true
+        },
+        {
+          "name": "量能爆衝",
+          "value": 24,
+          "approximate": true
+        }
+      ],
+      "available_at": null,
+      "first_publication": null
+    },
+    {
+      "date": "2026-12-11",
+      "revision": 2,
+      "captured_at": "2026-12-11T01:05:33Z",
+      "source_sha256": "6351b5fd5e1a008e3a2b432948476f1dd03a16a3b64ad4416923d20dae725e98",
+      "source_json_sha256": "85d2353892c46574a04e21c0b6849c7d604c4113389f6048fba6e0cdf1a443ac",
+      "estimation_method_version": "ark-dial-angle-v1",
+      "indicators": [
+        {
+          "name": "全球散戶",
+          "value": 26,
+          "approximate": true
+        },
+        {
+          "name": "外資情緒",
+          "value": 68,
+          "approximate": true
+        },
+        {
+          "name": "位階增溫",
+          "value": 18,
+          "approximate": true
+        },
+        {
+          "name": "社交反指",
+          "value": 16,
+          "approximate": true
+        },
+        {
+          "name": "量能爆衝",
+          "value": 24,
+          "approximate": true
+        }
+      ],
+      "available_at": null,
+      "first_publication": null
     }
   ],
   "publication_events": [
