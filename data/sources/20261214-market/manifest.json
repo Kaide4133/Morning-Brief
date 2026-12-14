@@ -1,0 +1,93 @@
+{
+  "retrieved_at": "2026-12-14T02:16:01.696582+00:00",
+  "requests": [
+    {
+      "key": "spx",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
+    },
+    {
+      "key": "dow",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=1mo&interval=1d"
+    },
+    {
+      "key": "nasdaq",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1mo&interval=1d"
+    },
+    {
+      "key": "sox",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1mo&interval=1d"
+    },
+    {
+      "key": "vix",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1mo&interval=1d"
+    },
+    {
+      "key": "gold",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1mo&interval=1d"
+    },
+    {
+      "key": "dxy",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
+    },
+    {
+      "key": "btc",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1mo&interval=1d"
+    },
+    {
+      "key": "eth",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?range=1mo&interval=1d"
+    },
+    {
+      "key": "tlt",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=1mo&interval=1d"
+    },
+    {
+      "key": "gld",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1mo&interval=1d"
+    },
+    {
+      "key": "AAPL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1mo&interval=1d"
+    },
+    {
+      "key": "MSFT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1mo&interval=1d"
+    },
+    {
+      "key": "NVDA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1mo&interval=1d"
+    },
+    {
+      "key": "AMZN",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1mo&interval=1d"
+    },
+    {
+      "key": "GOOGL",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1mo&interval=1d"
+    },
+    {
+      "key": "META",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1mo&interval=1d"
+    },
+    {
+      "key": "TSLA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1mo&interval=1d"
+    },
+    {
+      "key": "tw_mis",
+      "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw&json=1&delay=0"
+    },
+    {
+      "key": "tw_prev",
+      "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261211&type=IND"
+    },
+    {
+      "key": "bfi",
+      "url": "https://www.twse.com.tw/fund/BFI82U?response=json&dayDate=20261211&type=day"
+    },
+    {
+      "key": "futures",
+      "url": "https://mis.taifex.com.tw/futures/api/getQuoteList"
+    }
+  ]
+}
