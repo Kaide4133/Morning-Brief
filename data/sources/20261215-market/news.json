@@ -1,0 +1,195 @@
+{
+  "brief_date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "window": {
+    "start": "2026-12-14T18:00:00+08:00",
+    "end": "2026-12-15T09:37:00+08:00",
+    "note": "傍晚操作性定義18:00"
+  },
+  "mode": "獨立採訪；未編輯專案、未發布",
+  "status": "partial_verified_with_explicit_gaps",
+  "news": [
+    {
+      "id": "ai_risk_market",
+      "title": "Reuters收盤評論：AI疑慮壓低美股，美元觸及21個月高點",
+      "source_class": "Reuters commentary via MarketScreener；正文已讀",
+      "url": "https://hk.marketscreener.com/news/trading-day-ai-gloom-thickens-ce7850dedd81ff27",
+      "canonical_url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
+      "published_at": "2026-12-15T06:01:00+08:00",
+      "updated_at": "2026-12-15T06:06:00+08:00",
+      "time_basis": "授權轉載正文頁明列HKT，台北同UTC+8",
+      "body_verified": true,
+      "within_window": true,
+      "facts": [
+        "道瓊約跌1%、S&P 500與Nasdaq約跌1.2%，科技類股約跌2%，Nvidia約跌3%。",
+        "美元升至21個月高點，美元兌日圓接近162；美債2年與10年利差約10基點。",
+        "文中ECB、BoE、BoJ本週各升息25基點是市場預期，不是已宣布決策。"
+      ],
+      "evidence_excerpt": "STOCKS: Dow -1%, S&P 500 and Nasdaq -1.2%.",
+      "uncertainties": [
+        "數字為Reuters評論約數，非本次獨立交易所收盤表，不能用於精確點數或SOX替代。",
+        "展望屬作者/市場判斷。"
+      ]
+    },
+    {
+      "id": "cloudflare_cpu_contract",
+      "title": "Cloudflare公布逾86億美元七年AI協議，重點是CPU運算",
+      "source_class": "官方原始新聞稿與Reuters正文交叉核對",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "reuters_url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "syndication_url": "https://whtc.com/2026/12/14/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/",
+      "published_at": "2026-12-14T21:15:00+08:00",
+      "time_basis": "官方頁抽取JSON-LD datePublished 2026-12-14T13:15:00.000Z；Reuters相關頁索引另列12/14 17:17 EST，台北12/15 06:17。WHTC正文5:17 PM但未明示時區，不獨立用以換算。",
+      "body_verified": true,
+      "within_window": true,
+      "facts": [
+        "與未具名美國AI公司簽署七年、總額逾86億美元協議。",
+        "其中79億美元為CPU運算基礎設施合約，另含逾7.5億美元雲端服務承諾。",
+        "Reuters完整正文稱新增設備支出約23億美元，2027年第二季末交付約45%運算容量、2027年底全面部署。",
+        "官方正文載逾12億美元平均年合約值；總合約值不等於當期認列營收。"
+      ],
+      "evidence_excerpt": "a $7.9 billion contract for CPU computing infrastructure",
+      "uncertainties": [
+        "客戶與台灣設備/ODM供應商未揭露，不可宣稱任何台廠獲單。",
+        "官方抽取有截句，金額與部署節點另有完整Reuters正文支持。",
+        "官方稱協議相對先前展望增益de minimis，Reuters將上修展望歸因新協議；不採用該歸因以免誇大即期營收。"
+      ]
+    },
+    {
+      "id": "trump_musk_g20",
+      "title": "川普邀科技主管參加G20晚宴；Reuters引述川普稱馬斯克將出席",
+      "source_class": "Reuters attribution；非本人原文核實",
+      "url": "https://www.reuters.com/technology/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-2026-12-14/",
+      "published_at": "2026-12-15T07:25:00+08:00",
+      "time_basis": "Reuters相關頁Read Next索引明列December 14, 2026 6:25 PM EST；本篇正文只顯示Published 1 hour ago，故時間是交叉頁索引，非本篇可讀絕對時間戳。",
+      "body_verified": true,
+      "within_window": true,
+      "facts": [
+        "Reuters稱川普邀科技CEO出席佛州G20晚宴，並稱川普確認馬斯克將出席。",
+        "知情人士稱黃仁勳獲邀但無法出席、人在加州；Nvidia與白宮未立即回應。",
+        "Altman與Tim Cook列初步名單為Reuters轉述Fox News，不是已出席。"
+      ],
+      "evidence_excerpt": "Trump confirmed Tesla CEO Elon Musk would attend",
+      "uncertainties": [
+        "將出席不等於已出席，不代表達成AI或出口管制政策。",
+        "未打開本人原帖/影片，無直接X核實。"
+      ]
+    }
+  ],
+  "background_body_checked_but_time_incomplete": [
+    {
+      "title": "G20開幕聚焦烏克蘭、AI治理與貿易；川習晚宴尚待舉行",
+      "url": "https://virginiabusiness.com/tensions-ukraine-war-trump-g20-summit-florida/",
+      "source_class": "Reuters署名授權轉載；正文已讀",
+      "source_date": "2026-12-14",
+      "published_at": null,
+      "within_window": null,
+      "facts": [
+        "正文稱川習週二晚間在Doral晚宴，白宮表示不預期重大宣布。",
+        "各國領袖提出AI護欄與俄烏戰爭問題；不可寫成關稅或晶片出口管制已放鬆。"
+      ],
+      "uncertainties": [
+        "轉載頁只有日期，無精確時間，不列嚴格時間窗已核清單。",
+        "較早版本，WorldMonitor稍後已有聖誕停火線索，不可據此斷言截至截點毫無新進展。"
+      ]
+    }
+  ],
+  "weekly_events": [
+    {
+      "event": "美國11月PPI",
+      "event_at_taipei": "2026-12-15T21:30:00+08:00",
+      "source_time": "2026-12-15 08:30 Eastern Time",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "source_updated": "2026-12-07",
+      "body_verified": true,
+      "status_at_cutoff": "尚未公布，不填實際值/預測值"
+    },
+    {
+      "event": "美國11月工業生產與產能利用率",
+      "event_at_taipei": "2026-12-16T22:15:00+08:00",
+      "source_time": "2026-12-16 09:15 Eastern Time",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "body_verified": true,
+      "status_at_cutoff": "排程；本週非FOMC決策週，月曆載12/8–9已開會"
+    },
+    {
+      "event": "ECB利率決策、記者會",
+      "event_at_taipei": "2026-12-17T21:15:00+08:00",
+      "press_conference_taipei": "2026-12-17T21:45:00+08:00",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.pl.html",
+      "source_updated": "2026-12-11 12:01 CET",
+      "body_verified": true,
+      "status_at_cutoff": "12/16–17會議；未決策，不將升息預期寫成結果",
+      "source_warning": "英文路徑抽取顯示2025年週曆，已拒用；此波蘭語路徑顯示英文2026年週曆且年月日明確。"
+    },
+    {
+      "event": "日本銀行貨幣政策會議",
+      "event_date_local": "2026-12-17至2026-12-18，日本",
+      "decision_date_taipei": "2026-12-18",
+      "decision_time": null,
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "original_schedule_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+      "source_updated": "2026-12-11（日程頁）；2025-07-31（原始2026排程PDF）",
+      "body_verified": true,
+      "status_at_cutoff": "官方12/18政策聲明時間undecided，不填推定時間"
+    }
+  ],
+  "taiwan_mappings_inference": [
+    {
+      "rank": 1,
+      "theme": "AI估值壓力不等於AI訂單取消",
+      "source_ids": [
+        "ai_risk_market"
+      ],
+      "mapping": "美科技與Nvidia下跌，可能先壓抑台積電、AI伺服器ODM、高估值散熱/高速傳輸族群短線風險承擔；觀察相對強弱，不能由美股跌幅推定台廠接單下修。",
+      "direction": "短線情緒偏負面",
+      "horizon": "當日到數日",
+      "not_verified": "未驗台股盤中反應、台廠新訂單或SOX精確收盤"
+    },
+    {
+      "rank": 2,
+      "theme": "AI agent帶動通用CPU基建，不是GPU鏈全套受惠",
+      "source_ids": [
+        "cloudflare_cpu_contract"
+      ],
+      "mapping": "對通用伺服器ODM、電源、網通及機房基建有中期需求映射；廣達、緯創、緯穎、台達電僅為產業觀察代表，非此案已證實供應商。CPU工作負載不能直接推出CoWoS或GPU需求等比例增加。",
+      "direction": "中期需求偏正面，受惠名單未證實",
+      "horizon": "2027年部署",
+      "not_verified": "BOM、晶片平台與台廠承接比例未揭露"
+    },
+    {
+      "rank": 3,
+      "theme": "川習與央行週，政策條文比晚宴名單重要",
+      "source_ids": [
+        "trump_musk_g20",
+        "ai_risk_market"
+      ],
+      "mapping": "台灣半導體須分開追蹤美中關稅與晶片出口管制。川普/馬斯克出席不代表台鏈獲單。ECB/BoJ與美元日圓波動可能影響外資風險預算和出口商匯兌；台幣方向未核，不能一律稱利多出口。",
+      "direction": "政策事件風險雙向",
+      "horizon": "本週",
+      "not_verified": "無新晶片管制放寬條文，不推定Nvidia限制解除"
+    }
+  ],
+  "worldmonitor": {
+    "tool": "mcp__worldmonitor__get_news_intelligence",
+    "cached_at": "2026-12-15T01:30:13.391Z",
+    "stale": false,
+    "usage": "僅作線索，不把AI摘要當原始正文",
+    "unconfirmed_lead": {
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+      "feed_published_at": "2026-12-14T21:58:22Z",
+      "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/",
+      "body_verified": false,
+      "problem": "正文HTTP403；搜尋雖顯示長段內容仍不升格已開啟正文。RSS時間與搜尋相對時間可能不同版本，不合併推定。",
+      "publication_recommendation": "要用需補開Reuters正文或官方聲明，暫不宣稱停火達成。"
+    },
+    "excluded": "晚於截點的旅行警示時間、模型跨源風險分數。"
+  },
+  "gaps": [
+    "川普、馬斯克直接X/Truth Social原帖與官方逐字稿未核；只可用Reuters歸因，無社群情緒推估。",
+    "Oracle財報Reuters候選頁HTTP401，不填未核財報或RPO數字。",
+    "BoE會議、Micron財報、商務部出口管制聽證未核官方日程，不填確定時間。",
+    "俄烏聖誕停火為WorldMonitor重大候選但Reuters正文403，列待核。",
+    "幾分鐘定向查核，非全球完整盤點；台股映射皆推論，不是台廠訂單事實。"
+  ]
+}

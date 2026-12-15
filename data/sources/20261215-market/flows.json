@@ -1,0 +1,199 @@
+{
+  "cutoff_taipei": "2026-12-15T09:37:00+08:00",
+  "cutoff_utc": "2026-12-15T01:37:00Z",
+  "method": "獨立採集；已開正文或直接交易所API，不用搜尋摘要數字。價量與流量分離；新聞因果僅作解釋。網站讀取時間略晚於截點，僅使用截點前事件；Farside無更新時刻，不能嚴格證明09:37前已公布，列候選不列硬截點事實。",
+  "macro": [
+    {
+      "asset": "DXY",
+      "session": "12/14美國交易時段後報價，非官方結算",
+      "value": 105.911,
+      "change_pct": 0.38,
+      "source_time_est": "2026-12-14 17:52",
+      "source_time_taipei": "2026-12-15 06:52",
+      "url": "https://www.cnbc.com/quotes/.DXY",
+      "volume": null,
+      "flow": null,
+      "note": "價升；無可核淨流量，不稱美元資金流入。近5日+1.21%、1月+2.41%（同頁）。"
+    },
+    {
+      "asset": "US10Y",
+      "session": "12/14報價，非財政部官方收盤",
+      "yield_pct": 4.849,
+      "change_bp": -3.4,
+      "source_time_est": "2026-12-14 17:05",
+      "source_time_taipei": "2026-12-15 06:05",
+      "url": "https://www.cnbc.com/quotes/US10Y",
+      "volume": null,
+      "flow": null,
+      "note": "報價主欄4.849、前值4.883；頁內圖表另見4.859，存在不同快照，不混合。Babypips 16:00近似值4.851/-4.6bp採不同基準，不硬湊。"
+    },
+    {
+      "asset": "US2Y",
+      "session": "12/14紐約晚間／12/15亞洲盤中報價，非12/14官方收盤",
+      "yield_pct": 4.715,
+      "change_bp": -2.1,
+      "source_time_est": "2026-12-14 20:26",
+      "source_time_taipei": "2026-12-15 09:26",
+      "url": "https://www.cnbc.com/quotes/US2Y",
+      "volume": null,
+      "flow": null,
+      "note": "前值4.736%；早盤Scotia 4.76%不是收盤，未拿舊快照充最新。CNBC僅時間無日曆日，日期依當下交易日與2028-11-30到期債識別，信心中等。"
+    },
+    {
+      "asset": "gold spot XAUUSD",
+      "session": "12/14美股收盤附近報價，非全球統一收盤／非期貨結算",
+      "price_usd_oz": 3661.51,
+      "change_pct": -1.82,
+      "source_time_est": "2026-12-14 16:01",
+      "source_time_taipei": "2026-12-15 05:01",
+      "url": "https://www.cnbc.com/quotes/XAU=",
+      "volume": null,
+      "flow": null,
+      "note": "5日-3.12%、1月-5.59%；未取得同日COMEX成交量或GLD申贖，不寫黃金避險流入。"
+    }
+  ],
+  "crypto": [
+    {
+      "symbol": "BTCUSDT",
+      "venue": "Binance spot; USDT quote, not global USD composite",
+      "closed_day_utc": "2026-12-14",
+      "closed_day_taipei": "2026-12-14 08:00–2026-12-15 07:59:59",
+      "open": 47601.21,
+      "close": 45740.22,
+      "day_change_pct": -3.91,
+      "base_volume": 23989.33283,
+      "quote_volume_usdt": 1122901527.4956436,
+      "prior_day_base_volume": 15637.2461,
+      "volume_change_pct": 53.411,
+      "latest_completed_minute_taipei": "2026-12-15 09:36:00–09:36:59.999",
+      "latest": 45615.41,
+      "since_utc_day_open_pct": -0.273,
+      "daily_source_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=3&endTime=1797298620000",
+      "minute_source_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=1&endTime=1797298619999",
+      "interpretation": "12/14 UTC日線價跌量增；不代表淨流出，交易量是雙邊成交。12/15尚為盤中，未使用未完成日K作收盤。"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "venue": "Binance spot; USDT quote, not global USD composite",
+      "closed_day_utc": "2026-12-14",
+      "closed_day_taipei": "2026-12-14 08:00–2026-12-15 07:59:59",
+      "open": 1469.86,
+      "close": 1384.6,
+      "day_change_pct": -5.801,
+      "base_volume": 312168.4167,
+      "quote_volume_usdt": 451051982.457444,
+      "prior_day_base_volume": 252202.0443,
+      "volume_change_pct": 23.777,
+      "latest_completed_minute_taipei": "2026-12-15 09:36:00–09:36:59.999",
+      "latest": 1390.65,
+      "since_utc_day_open_pct": 0.437,
+      "daily_source_url": "https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=1d&limit=3&endTime=1797298620000",
+      "minute_source_url": "https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=1m&limit=1&endTime=1797298619999",
+      "interpretation": "12/14 UTC日線價跌量增；不代表淨流出，交易量是雙邊成交。12/15尚為盤中，未使用未完成日K作收盤。"
+    }
+  ],
+  "actual_flows": [
+    {
+      "asset": "US spot BTC ETFs",
+      "date": "2026-12-14",
+      "url": "https://farside.co.uk/btc/",
+      "unit": "USD million",
+      "reported_partial_total": -19.7,
+      "complete": false,
+      "missing": [
+        "IBIT",
+        "FBTC",
+        "ARKB",
+        "BRRR"
+      ],
+      "reported_funds": {
+        "BITB": -3.3,
+        "BTCO": 0,
+        "EZBC": 0,
+        "HODL": 0,
+        "BTCW": 0,
+        "MSBT": -5.6,
+        "GBTC": -48,
+        "BTC": 37.2
+      },
+      "last_complete_date": "2026-12-11",
+      "last_complete_total": -197.2,
+      "cutoff_publication_verified": false,
+      "publication_use": "12/14僅部分已回報、表無更新時間，不能稱全市場淨流出；硬截點版省略當日金額。12/11只可作日期清楚的前期參考。"
+    },
+    {
+      "asset": "US spot ETH ETFs",
+      "date": "2026-12-14",
+      "url": "https://farside.co.uk/eth/",
+      "unit": "USD million",
+      "reported_partial_total": -24.7,
+      "complete": false,
+      "missing": [
+        "ETHA",
+        "ETHB",
+        "FETH"
+      ],
+      "reported_funds": {
+        "ETHW": 0,
+        "TETH": -0.5,
+        "ETHV": -1,
+        "QETH": 0,
+        "EZET": 0,
+        "MSSE": 0,
+        "ETHE": -9.5,
+        "ETH": -13.7
+      },
+      "last_complete_date": "2026-12-11",
+      "last_complete_total": -3.0,
+      "cutoff_publication_verified": false,
+      "publication_use": "同BTC：表格部分回報不能外推完整流量，且無硬截點發布時刻。"
+    },
+    {
+      "asset": "gold GLD",
+      "date": "2026-12-14",
+      "url": "https://www.spdrgoldshares.com/usa/historical-data/",
+      "flow": null,
+      "status": "官方歷史頁可開但數值皆AWAITING；SSGA抽取僅風險聲明，搜尋摘要12/11數字未採用。無法核實12/14黃金ETF申贖／持金噸數變化。"
+    },
+    {
+      "asset": "USD / Treasury ETF or other realized flows",
+      "date": "2026-12-14",
+      "flow": null,
+      "status": "限時未取得同日UUP/IEF/SHY/TLT淨申贖或可比較官方持有量，不以殖利率下跌推論淨流入。"
+    }
+  ],
+  "secondary_close_context": {
+    "date_published_utc": "2026-12-14T22:20:00Z",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
+    "scope": "表明18:00 ET週日至16:00 ET週一近似值；只作時段驗證和背景，不當作09:37即時價",
+    "approx_values": {
+      "dxy": 105.92,
+      "us10y_yield_pct": 4.851,
+      "gold": 3661,
+      "btc": 46258
+    },
+    "note": "BTC與交易所UTC日收盤不同口徑，不混用；安全買債等敘述為作者推論，不是已證流量。"
+  },
+  "public_mapping": [
+    {
+      "bucket": "公開ETF類別",
+      "examples": [
+        "GLD（黃金）",
+        "美國公債ETF類別",
+        "美國現貨BTC/ETH ETF類別"
+      ],
+      "note": "僅為曝險映射，不代表用戶持有；未查到的個別ETF數值與持倉不推斷。"
+    },
+    {
+      "bucket": "台灣產業推論",
+      "note": "美元走強對出口商換匯與外幣成本影響方向不同；利率下行可影響金融業債券評價，但沒有外資買超／基金申贖不能斷言資金轉入台股。"
+    }
+  ],
+  "suggested_public_text": "截至台北12/15 09:37，美元偏強、美債殖利率下行，但黃金與加密資產仍弱：DXY在06:52報105.911（+0.38%）；10年債殖利率06:05報4.849%，2年債09:26報4.715%，均為不同時點報價而非同一收盤。黃金在12/14紐約16:01報每盎司3,661.51美元、跌1.82%。Binance現貨12/14 UTC日線BTC、ETH均價跌量增；到09:36完成分鐘，分別報45,615.41與1,390.65 USDT。成交量不是淨流量；12/14加密ETF申贖尚未齊表、黃金與美債同日淨流量未核實，因此不寫資金已流入美元、美債或黃金。",
+  "issues": [
+    "財政部三種官網路徑均404；改採CNBC Tradeweb報價並明列非官方收盤。",
+    "CNBC各頁快照時間不一，且10Y圖表與主欄不一致；不計算同時點2s10s。",
+    "未取得美元、美債、黃金可核實同日成交量與ETF完整流量。",
+    "Farside有日期但無更新時刻，當日部分金額不可嚴格證明截點前可得。"
+  ]
+}

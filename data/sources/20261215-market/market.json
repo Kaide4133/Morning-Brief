@@ -1,0 +1,598 @@
+{
+  "requested_report_date": "2026-12-15",
+  "collected_at": "2026-12-15T09:38:51.438343+08:00",
+  "timezone": "Asia/Taipei",
+  "raw_evidence_file": "market-raw.json",
+  "formulas": {
+    "change": "value - previous_close",
+    "return_pct": "(value / previous_close - 1) * 100",
+    "open_interest_net": "long_open_interest - short_open_interest"
+  },
+  "issues": [
+    "Nasdaq SOX historical and Cboe VIX history latest rows are 2026-12-11; 12/14 index closes use explicitly permitted Yahoo daily Chart.",
+    "All seven Yahoo 12/14 stock daily closes are null; verified close is unavailable. Dated Nasdaq closed-market last sales provided as labeled fallback, not final-close bars.",
+    "META Nasdaq netChange disagrees with dated prior close; independently computed change used and conflict retained.",
+    "TWSE quote is 09:36:00; separately recorded completed-minute series can be newer. Never present as synchronized same-time values."
+  ],
+  "taiwan_trading_day": {
+    "date": "2026-12-15",
+    "is_trading_day": true,
+    "evidence": "TWSE successful current-date quote and nonempty same-date minute bars",
+    "source": {
+      "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw&json=1&delay=0",
+      "retrieved_at": "2026-12-15T09:37:51.181929+08:00",
+      "http_status": 200
+    },
+    "quote_time": "09:36:00",
+    "first_bar": {
+      "c": "36278.90",
+      "s": "31823",
+      "t": "1797296460000",
+      "ts": "090100"
+    }
+  },
+  "twse_intraday": {
+    "status": "verified",
+    "trade_date": "2026-12-15",
+    "exchange_time": "09:36:00",
+    "timezone": "Asia/Taipei",
+    "value": "36341.14",
+    "previous_close": "37028.17",
+    "change": "-687.03",
+    "return_pct": "-1.855425207348891398089616640",
+    "return_pct_2dp": "-1.86",
+    "source": {
+      "url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw&json=1&delay=0",
+      "retrieved_at": "2026-12-15T09:37:51.181929+08:00",
+      "http_status": 200
+    },
+    "note": "Official current quote timestamp; earlier than independently retrieved minute-series tail; not a closing price."
+  },
+  "twse_latest_fully_elapsed_minute": {
+    "date": "2026-12-15",
+    "bar_label": "093600",
+    "value": "36341.14",
+    "previous_close": "37028.17",
+    "change": "-687.03",
+    "return_pct": "-1.855425207348891398089616640",
+    "return_pct_2dp": "-1.86",
+    "source": {
+      "url": "https://mis.twse.com.tw/stock/api/getChartOhlcStatis.jsp?ex=tse&ch=t00.tw",
+      "retrieved_at": "2026-12-15T09:37:51.696207+08:00",
+      "http_status": 200
+    },
+    "note": "Strictly earlier than retrieval-minute start; excludes any current/forming minute label. Quote and minute-series have separate data times.",
+    "raw_bar": {
+      "c": "36341.14",
+      "s": "2072",
+      "t": "1797298560000",
+      "ts": "093600"
+    },
+    "tail_observed": {
+      "c": "36280.98",
+      "s": "5044",
+      "t": "1797298680000",
+      "ts": "093800"
+    }
+  },
+  "taifex_foreign_tx_open_interest": {
+    "status": "verified",
+    "trade_date": "20261214",
+    "latest_complete_date_in_response": "20261214",
+    "contract": "臺股期貨 (TX)",
+    "institution": "外資及陸資",
+    "long_contracts": 13603,
+    "short_contracts": 105535,
+    "net_contracts": -91932,
+    "reported_net_contracts": -91932,
+    "trading_volume_net_not_oi": 3451,
+    "source": {
+      "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+      "retrieved_at": "2026-12-15T09:37:51.239702+08:00",
+      "http_status": 200
+    },
+    "source_row": {
+      "Date": "20261214",
+      "ContractCode": "臺股期貨",
+      "Item": "外資及陸資",
+      "TradingVolume(Long)": "130666",
+      "TradingValue(Long)(Thousands)": "971843664",
+      "TradingVolume(Short)": "127215",
+      "TradingValue(Short)(Thousands)": "947590869",
+      "TradingVolume(Net)": "3451",
+      "TradingValue(Net)(Thousands)": "24252795",
+      "OpenInterest(Long)": "13603",
+      "ContractValueofOpenInterest(Long)(Thousands)": "101144564",
+      "OpenInterest(Short)": "105535",
+      "ContractValueofOpenInterest(Short)(Thousands)": "785315432",
+      "OpenInterest(Net)": "-91932",
+      "ContractValueofOpenInterest(Net)(Thousands)": "-684170868"
+    }
+  },
+  "us_indices": [
+    {
+      "symbol": "^SOX",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "8886.08",
+      "previous_close": "9167.84",
+      "change": "-281.76",
+      "return_pct": "-3.073352065481072968114626780",
+      "return_pct_2dp": "-3.07",
+      "raw_close": 8886.0830078125,
+      "raw_previous_close": 9167.83984375,
+      "raw_return_calc": {
+        "change": "-281.7568359375",
+        "return_pct": "-3.073317605232625767639681340",
+        "return_pct_2dp": "-3.07"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.312441+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T17:15:59-05:00",
+      "official_crosscheck": {
+        "historical_latest_date": "2026-12-11",
+        "history_source": {
+          "url": "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+          "retrieved_at": "2026-12-15T09:37:51.225460+08:00",
+          "http_status": 200
+        },
+        "summary_source": {
+          "url": "https://api.nasdaq.com/api/quote/SOX/summary?assetclass=index",
+          "retrieved_at": "2026-12-15T09:38:05.159679+08:00",
+          "http_status": 200
+        },
+        "summary": {
+          "symbol": "SOX",
+          "summaryData": {
+            "CurrentPrice": {
+              "label": "Current Value",
+              "value": "8,886.08"
+            },
+            "NetChangePercentageChange": {
+              "label": "Net Change / %",
+              "value": "-281.76/-3.07%"
+            },
+            "PreviousClose": {
+              "label": "Previous Close",
+              "value": "9,167.84"
+            },
+            "TodaysHigh": {
+              "label": "Today's High",
+              "value": "9,385.28"
+            },
+            "TodaysLow": {
+              "label": "Today's Low",
+              "value": "8,883.34"
+            }
+          },
+          "assetClass": "INDEX",
+          "additionalData": null,
+          "bidAsk": null
+        },
+        "note": "Summary value agrees to cents but summary lacks trade date; Yahoo daily row establishes 12/14 date."
+      }
+    },
+    {
+      "symbol": "^VIX",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "24.61",
+      "previous_close": "23.25",
+      "change": "1.36",
+      "return_pct": "5.849462365591397849462365600",
+      "return_pct_2dp": "5.85",
+      "raw_close": 24.610000610351562,
+      "raw_previous_close": 23.25,
+      "raw_return_calc": {
+        "change": "1.360000610351562",
+        "return_pct": "5.849464990759406451612903200",
+        "return_pct_2dp": "5.85"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.222895+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T16:15:01-05:00",
+      "official_crosscheck": {
+        "latest_date": "12/11/2026",
+        "source": {
+          "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+          "retrieved_at": "2026-12-15T09:37:51.408366+08:00",
+          "http_status": 200
+        },
+        "note": "Cboe history lagged to 12/11, so 12/14 is Yahoo completed daily row, not claimed Cboe verification."
+      }
+    },
+    {
+      "symbol": "^GSPC",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "6984.58",
+      "previous_close": "7066.17",
+      "change": "-81.59",
+      "return_pct": "-1.154656624451435501834798770",
+      "return_pct_2dp": "-1.15",
+      "raw_close": 6984.580078125,
+      "raw_previous_close": 7066.169921875,
+      "raw_return_calc": {
+        "change": "-81.589843750",
+        "return_pct": "-1.154654425977209298597327330",
+        "return_pct_2dp": "-1.15"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.217970+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T16:53:31-05:00"
+    },
+    {
+      "symbol": "^DJI",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "48499.55",
+      "previous_close": "48993.88",
+      "change": "-494.33",
+      "return_pct": "-1.008962752082504998583496550",
+      "return_pct_2dp": "-1.01",
+      "raw_close": 48499.55078125,
+      "raw_previous_close": 48993.87890625,
+      "raw_return_calc": {
+        "change": "-494.32812500",
+        "return_pct": "-1.008958947598125499255208300",
+        "return_pct_2dp": "-1.01"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.219986+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T16:53:36-05:00"
+    },
+    {
+      "symbol": "^IXIC",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "23308.75",
+      "previous_close": "23587.96",
+      "change": "-279.21",
+      "return_pct": "-1.183697106489921129254077080",
+      "return_pct_2dp": "-1.18",
+      "raw_close": 23308.75,
+      "raw_previous_close": 23587.9609375,
+      "raw_return_calc": {
+        "change": "-279.2109375",
+        "return_pct": "-1.183701033929185936019400790",
+        "return_pct_2dp": "-1.18"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.220916+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T17:15:59-05:00"
+    },
+    {
+      "symbol": "^NDX",
+      "status": "verified_daily_close_distributor",
+      "trade_date": "2026-12-14",
+      "previous_trade_date": "2026-12-11",
+      "close": "25951.63",
+      "previous_close": "26312.85",
+      "change": "-361.22",
+      "return_pct": "-1.372789340569341595456212460",
+      "return_pct_2dp": "-1.37",
+      "raw_close": 25951.630859375,
+      "raw_previous_close": 26312.849609375,
+      "raw_return_calc": {
+        "change": "-361.218750000",
+        "return_pct": "-1.372784610418255280010754010",
+        "return_pct_2dp": "-1.37"
+      },
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1796860800&period2=1797379200&interval=1d&events=history",
+        "retrieved_at": "2026-12-15T09:37:51.220632+08:00",
+        "http_status": 200
+      },
+      "timestamp_semantics": "Daily row anchor, not an exact closing clock time",
+      "regular_market_time": "2026-12-14T17:15:59-05:00"
+    }
+  ],
+  "mag7": [
+    {
+      "symbol": "AAPL",
+      "share_class": "Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "332.63",
+      "previous_close": "338.65",
+      "previous_trade_date": "2026-12-11",
+      "change": "-6.02",
+      "return_pct": "-1.777646537723313155174959400",
+      "return_pct_2dp": "-1.78",
+      "source_reported_net_change": "-6.02",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/AAPL/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.123747+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.122647+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.227535+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "332.67",
+        "regular_market_time": "2026-12-14T16:00:01-05:00",
+        "difference_vs_nasdaq": "0.04",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    },
+    {
+      "symbol": "MSFT",
+      "share_class": "Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "428.1769",
+      "previous_close": "439.91",
+      "previous_trade_date": "2026-12-11",
+      "change": "-11.7331",
+      "return_pct": "-2.667159191652838080516469280",
+      "return_pct_2dp": "-2.67",
+      "source_reported_net_change": "-11.7331",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/MSFT/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.139744+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.129238+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.246944+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "428.19",
+        "regular_market_time": "2026-12-14T16:00:01-05:00",
+        "difference_vs_nasdaq": "0.0131",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    },
+    {
+      "symbol": "AMZN",
+      "share_class": "Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "253.27",
+      "previous_close": "252.39",
+      "previous_trade_date": "2026-12-11",
+      "change": "0.88",
+      "return_pct": "0.348666745909108918736875500",
+      "return_pct_2dp": "0.35",
+      "source_reported_net_change": "0.88",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/AMZN/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.133502+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.444886+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.224907+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "253.28",
+        "regular_market_time": "2026-12-14T16:00:01-05:00",
+        "difference_vs_nasdaq": "0.01",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    },
+    {
+      "symbol": "GOOGL",
+      "share_class": "Alphabet Class A",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "266.60",
+      "previous_close": "268.85",
+      "previous_trade_date": "2026-12-11",
+      "change": "-2.25",
+      "return_pct": "-0.8368978984563883206248837600",
+      "return_pct_2dp": "-0.84",
+      "source_reported_net_change": "-2.25",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.142171+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.396258+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.220494+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "266.59",
+        "regular_market_time": "2026-12-14T16:00:01-05:00",
+        "difference_vs_nasdaq": "-0.01",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    },
+    {
+      "symbol": "META",
+      "share_class": "Class A Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "659.07",
+      "previous_close": "687.34",
+      "previous_trade_date": "2026-12-11",
+      "change": "-28.27",
+      "return_pct": "-4.112957197311374283469607470",
+      "return_pct_2dp": "-4.11",
+      "source_reported_net_change": "-27.745",
+      "net_change_consistent": false,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/META/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.139566+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.174214+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.312646+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "659.14",
+        "regular_market_time": "2026-12-14T16:00:01-05:00",
+        "difference_vs_nasdaq": "0.07",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close. Nasdaq reported net change inconsistent with dated prior historical close; independently recomputed return only."
+    },
+    {
+      "symbol": "NVDA",
+      "share_class": "Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "123.55",
+      "previous_close": "127.53",
+      "previous_trade_date": "2026-12-11",
+      "change": "-3.98",
+      "return_pct": "-3.120834313494863953579549910",
+      "return_pct_2dp": "-3.12",
+      "source_reported_net_change": "-3.98",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.120352+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.149997+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.217797+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "123.62",
+        "regular_market_time": "2026-12-14T16:00:00-05:00",
+        "difference_vs_nasdaq": "0.07",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    },
+    {
+      "symbol": "TSLA",
+      "share_class": "Common Stock",
+      "trade_date": "2026-12-14",
+      "close": null,
+      "close_status": "unavailable: Yahoo daily close null; Nasdaq historical latest 12/11",
+      "fallback_status": "verified_dated_closed_market_last_sale_not_final_auction_close",
+      "dated_closed_market_last_sale": "362.43",
+      "previous_close": "349.17",
+      "previous_trade_date": "2026-12-11",
+      "change": "13.26",
+      "return_pct": "3.797577111435690351404759900",
+      "return_pct_2dp": "3.80",
+      "source_reported_net_change": "13.26",
+      "net_change_consistent": true,
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/TSLA/info?assetclass=stocks",
+        "retrieved_at": "2026-12-15T09:38:05.163949+08:00",
+        "http_status": 200
+      },
+      "previous_close_source": {
+        "url": "https://api.nasdaq.com/api/quote/TSLA/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-14&limit=10",
+        "retrieved_at": "2026-12-15T09:38:05.397632+08:00",
+        "http_status": 200
+      },
+      "exact_source_date": "Dec 14, 2026",
+      "market_status": "Closed",
+      "yahoo_crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1796860800&period2=1797379200&interval=1d&events=history",
+          "retrieved_at": "2026-12-15T09:37:51.215576+08:00",
+          "http_status": 200
+        },
+        "regular_market_price": "362.57",
+        "regular_market_time": "2026-12-14T16:00:00-05:00",
+        "difference_vs_nasdaq": "0.14",
+        "daily_close": null
+      },
+      "warning": "Yahoo regular-market last price differs from Nasdaq dated last sale; do not silently label either as verified final auction close."
+    }
+  ],
+  "resolution": "Seven 12/14 regular closes subsequently verified against Yahoo Finance dated At close on instrument pages; supersedes last-sale substitution. See mag7-close.json. META ex-dividend."
+}

@@ -1,37 +1,37 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-14",
-  "valid_for_trading_date": "2026-12-14",
-  "data_as_of": "2026-12-14",
+  "date": "2026-12-15",
+  "valid_for_trading_date": "2026-12-15",
+  "data_as_of": "2026-12-15",
   "stale": false,
-  "issue_no": 145,
+  "issue_no": 146,
   "scenario": {
     "id": "03",
     "slug": "high-level-speed-control",
     "label": "高位控速",
     "confidence": 1.0,
-    "reason": "水位仍在高區但較前一交易日回落1.2個百分點；台股價格反彈，應高位控速而非追價擴張。",
+    "reason": "方舟水位回到85.5%，但昨台股反彈未延續，今早現貨與近月期貨均下跌。配置空間改善，進場速度仍取決於價格是否止跌。",
     "source": "manual_override",
     "classifier_suggestion": "05"
   },
   "water": {
-    "level": 83.7,
-    "previous": 84.9,
-    "change": -1.2,
-    "direction": "falling",
-    "previous_trading_date": "2026-12-11",
-    "comparison_date": "2026-12-11",
+    "level": 85.5,
+    "previous": 83.7,
+    "change": 1.8,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-14",
+    "comparison_date": "2026-12-14",
     "comparison_is_provisional": false
   },
   "leader_policy": {
     "source": "morning_brief_editorial_policy",
-    "short_term_bias": "cautious_review",
+    "short_term_bias": "increase_exposure_allowed",
     "risk_posture": "balanced_cautious",
     "water_policy": {
-      "direction": "falling",
-      "change": -1.2,
-      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+      "direction": "rising",
+      "change": 1.8,
+      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
     },
     "scenario_context": {
       "id": "03",
@@ -39,12 +39,12 @@
       "confidence": 1.0
     },
     "policy_focus": [
-      "不追開高、不攤平弱勢；價值區等回測承接，升溫區只看個別價量，反彈不過壓力先減速。",
-      "美國11月PPI於台灣12/15 21:30公布；本週央行決策與AI財報密集，未落地前不追價、不重押。",
-      "12/14加權37,097.61 / +0.77%（10:16:00盤中）；臺指期37,181.00 / +1.80%（10:16:00盤中），為盤中快照、非收盤。",
-      "Reuters 12/11紐約收盤稿：科技賣壓暫緩與油價回落支持反彈，但AI融資與升息預期仍在，不能據此認定產業砍單。"
+      "先看加權能否守住早盤低點、反彈能否站回開盤價；若再破低，不因水位上升而搶反彈。",
+      "台北今晚21:30公布美國11月生產者物價指數。數據尚未揭曉，先留意美元與美債殖利率如何反應。",
+      "台北09:38，加權跌1.99%，12月臺指期跌2.38%；兩者均為盤中快照。",
+      "Cloudflare與未具名美國AI公司簽下七年、逾86億美元協議，其中79億美元用於CPU運算基礎設施。這是通用伺服器需求的具體例子，不是86億美元的當期營收，也不是台廠已獲單。"
     ],
-    "systemic_risk": "反彈非反轉｜水位回落先控速",
+    "systemic_risk": "現貨、期貨同步走弱",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
@@ -95,10 +95,10 @@
   },
   "editorial": {
     "state_label": "高位控速",
-    "summary": "水位仍在高區但較前一交易日回落1.2個百分點；台股價格反彈，應高位控速而非追價擴張。"
+    "summary": "方舟水位回到85.5%，但昨台股反彈未延續，今早現貨與近月期貨均下跌。配置空間改善，進場速度仍取決於價格是否止跌。"
   },
   "source": {
-    "issue_file": "data/issues/20261214.json",
-    "generated_at": "2026-12-14T10:27:11+08:00"
+    "issue_file": "data/issues/20261215.json",
+    "generated_at": "2026-12-15T09:45:48+08:00"
   }
 }
