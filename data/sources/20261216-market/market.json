@@ -1,0 +1,1036 @@
+{
+  "report": "Kelvin Morning Brief 2026-12-16",
+  "cutoff": "2026-12-16T09:54:00+08:00",
+  "cutoff_policy": "Strictly before 09:54:00: select 09:53 ending-minute bar, not forming 09:54 minute. Also preserve 09:54 ending bar as boundary alternative, never use 09:55 quote.",
+  "retrieved_at": "2026-12-16T01:56:55.223247+00:00",
+  "formulas": {
+    "change": "value-previous_close",
+    "change_pct": "(value/previous_close-1)*100",
+    "net": "long-short"
+  },
+  "taiwan": {
+    "taiex_intraday": {
+      "value": "34927.48",
+      "previous_close": "36102.06",
+      "change": "-1174.58",
+      "change_pct": "-3.253499",
+      "date": "2026-12-16",
+      "time": "09:53:00",
+      "timezone": "Asia/Taipei",
+      "kind": "completed ending-minute close",
+      "raw_row": {
+        "c": "34927.48",
+        "s": "2724",
+        "t": "1797385980000",
+        "ts": "095300"
+      },
+      "source": {
+        "url": "https://mis.twse.com.tw/stock/api/getChartOhlcStatis.jsp?ex=tse&ch=t00.tw&json=1",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:15.202444+00:00",
+        "bytes": 4317
+      },
+      "boundary_0954": {
+        "c": "34893.14",
+        "s": "2006",
+        "t": "1797386040000",
+        "ts": "095400"
+      }
+    },
+    "tx_front": {
+      "value": "34908.00",
+      "previous_close": "35984.00",
+      "change": "-1076.00",
+      "change_pct": "-2.990218",
+      "symbol": "TXFL6-F",
+      "name": "臺指期126",
+      "contract_month": "2026-12",
+      "date": "2026-12-16",
+      "time": "09:53:00",
+      "timezone": "Asia/Taipei",
+      "reference_kind": "prior regular-session settlement/reference, not prior last trade",
+      "fields": [
+        "T",
+        "O",
+        "H",
+        "L",
+        "C",
+        "V"
+      ],
+      "raw_row": [
+        "095300",
+        "34846.00",
+        "34911.00",
+        "34842.00",
+        "34908.00",
+        "88"
+      ],
+      "boundary_0954": [
+        "095400",
+        "34895.00",
+        "34915.00",
+        "34879.00",
+        "34905.00",
+        "50"
+      ],
+      "source": {
+        "url": "https://mis.taifex.com.tw/futures/api/getChartData1M",
+        "body": {
+          "SymbolID": "TXFL6-F"
+        },
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:15.021011+00:00",
+        "bytes": 5384
+      },
+      "session": {
+        "Status": "0",
+        "Sessions": [
+          {
+            "Start": "0845",
+            "End": "1330"
+          }
+        ]
+      }
+    },
+    "tx_next": {
+      "value": "35078.00",
+      "previous_close": "36141.00",
+      "change": "-1063.00",
+      "change_pct": "-2.941258",
+      "symbol": "TXFA7-F",
+      "name": "臺指期017",
+      "contract_month": "2027-01",
+      "date": "2026-12-16",
+      "time": "09:53:00",
+      "timezone": "Asia/Taipei",
+      "reference_kind": "prior regular-session settlement/reference, not prior last trade",
+      "fields": [
+        "T",
+        "O",
+        "H",
+        "L",
+        "C",
+        "V"
+      ],
+      "raw_row": [
+        "095300",
+        "35004.00",
+        "35082.00",
+        "35001.00",
+        "35078.00",
+        "117"
+      ],
+      "boundary_0954": [
+        "095400",
+        "35064.00",
+        "35089.00",
+        "35045.00",
+        "35071.00",
+        "69"
+      ],
+      "source": {
+        "url": "https://mis.taifex.com.tw/futures/api/getChartData1M",
+        "body": {
+          "SymbolID": "TXFA7-F"
+        },
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:15.017093+00:00",
+        "bytes": 5391
+      },
+      "session": {
+        "Status": "0",
+        "Sessions": [
+          {
+            "Start": "0845",
+            "End": "1345"
+          }
+        ]
+      }
+    },
+    "basis": "-19.48",
+    "settlement": {
+      "date": "2026-12-16",
+      "is_expiry_day": true,
+      "note": "12月契約今13:30停止交易；09:53仍是近月，不能因1月成交量較高就把1月稱近月。最後結算價不是此時市價，為收盤前30分鐘標的指數簡單平均。",
+      "rule_excerpt": "六月、九月、十二月中三個接續的季月契約在市場交易 新交割月份契約於到期月份契約最後交易日之次一營業日一般交易時段起開始交易 每日結算價 每日結算價原則上採當日一般交易時段收盤前1分鐘內所有交易之成交量加權平均價，若無成交價時，則依本公司「臺灣證券交易所股價指數期貨契約交易規則」訂定之 漲跌幅限制 各交易時段最大漲跌幅限制為前一一般交易時段每日結算價上下百分之十 最小升降單位 指數1點（相當於新臺幣200元） 最後交易日 各契約的最後交易日為各該契約交割月份第三個星期三 最後結算日 最後結算日同最後交易日 最後結算價 以最後結算日臺灣證券交易所當日交易時間收盤前三十分鐘內所提供標的指數之簡單算術平均價訂之。 其計算方式，由本公司另訂 之 交割方式 以現金交割，交易人於最後結算日依最後結算價之差額，以淨額進行現金之交付或收受 部位限制 交易人於任何時間持有本契約同一方之未沖銷部位總和，不得逾 本公司公告之限制標準 法人機構基於避險需求得向本公司申請放寬部位限制 綜合帳戶，除免主動揭露個別交易",
+      "source": {
+        "url": "https://www.taifex.com.tw/cht/2/tX",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:15.168566+00:00",
+        "bytes": 147976
+      },
+      "listed_contracts_source": {
+        "url": "https://mis.taifex.com.tw/futures/api/getQuoteList",
+        "body": {
+          "MarketType": "0",
+          "SymbolType": "F",
+          "KindID": "1",
+          "CID": "",
+          "ExpireMonth": ""
+        },
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.380150+00:00",
+        "bytes": 6229
+      },
+      "final_settlement": null
+    },
+    "previous_session": {
+      "value": "36102.06",
+      "previous_close": "37028.17",
+      "change": "-926.11",
+      "change_pct": "-2.501096",
+      "date": "2026-12-15",
+      "fields": [
+        "日期",
+        "成交股數",
+        "成交金額",
+        "成交筆數",
+        "發行量加權股價指數",
+        "漲跌點數"
+      ],
+      "raw_row": [
+        "115/12/15",
+        "9,531,846,684",
+        "628,025,862,366",
+        "4,457,510",
+        "36,102.06",
+        "-926.11"
+      ],
+      "prior_raw_row": [
+        "115/12/14",
+        "8,860,997,316",
+        "639,077,314,929",
+        "3,493,267",
+        "37,028.17",
+        "213.78"
+      ],
+      "source": {
+        "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261215&response=json",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.294507+00:00",
+        "bytes": 1451
+      }
+    },
+    "foreign_cash": {
+      "date": "2026-12-15",
+      "buy_twd": "257521092557",
+      "sell_twd": "266497867008",
+      "net_twd": "-8976774451",
+      "net_yi_twd": "-89.76774451",
+      "scope": "外資及陸資(不含外資自營商)",
+      "fields": [
+        "單位名稱",
+        "買進金額",
+        "賣出金額",
+        "買賣差額"
+      ],
+      "raw_row": [
+        "外資及陸資(不含外資自營商)",
+        "257,521,092,557",
+        "266,497,867,008",
+        "-8,976,774,451"
+      ],
+      "source": {
+        "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261215&type=day&response=json",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.293257+00:00",
+        "bytes": 1764
+      }
+    },
+    "foreign_futures": {
+      "date": "2026-12-15",
+      "open_interest_net": -93429,
+      "trading_volume_net": -1467,
+      "unit": "contracts",
+      "scope": "all listed TX months, not front month alone",
+      "raw_row": {
+        "Date": "20261215",
+        "ContractCode": "臺股期貨",
+        "Item": "外資及陸資",
+        "TradingVolume(Long)": "105845",
+        "TradingValue(Long)(Thousands)": "771429399",
+        "TradingVolume(Short)": "107312",
+        "TradingValue(Short)(Thousands)": "783228085",
+        "TradingVolume(Net)": "-1467",
+        "TradingValue(Net)(Thousands)": "-11798687",
+        "OpenInterest(Long)": "13557",
+        "ContractValueofOpenInterest(Long)(Thousands)": "97768763",
+        "OpenInterest(Short)": "106986",
+        "ContractValueofOpenInterest(Short)(Thousands)": "772977187",
+        "OpenInterest(Net)": "-93429",
+        "ContractValueofOpenInterest(Net)(Thousands)": "-675208424"
+      },
+      "source": {
+        "url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.371250+00:00",
+        "bytes": 34012
+      }
+    }
+  },
+  "us": [
+    {
+      "value": "8840.19",
+      "previous_close": "8886.08",
+      "change": "-45.89",
+      "change_pct": "-0.516426",
+      "symbol": "SOX",
+      "name": "PHLX Semiconductor Sector",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-0.52%",
+      "raw_row": {
+        "lastSalePrice": "8,840.19",
+        "netChange": "-45.89",
+        "percentageChange": "-0.52%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "",
+        "askPrice": "",
+        "bidSize": "",
+        "askSize": "",
+        "volume": "",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "8,886.08",
+        "volume": "--",
+        "open": "9,160.56",
+        "high": "9,385.28",
+        "low": "8,883.34"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/SOX/info?assetclass=index",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.370813+00:00",
+        "bytes": 738
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.975799+00:00",
+        "bytes": 374
+      }
+    },
+    {
+      "value": "23106.43",
+      "previous_close": "23308.75",
+      "change": "-202.32",
+      "change_pct": "-0.868000",
+      "symbol": "COMP",
+      "name": "NASDAQ Composite Index",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-0.87%",
+      "raw_row": {
+        "lastSalePrice": "23,106.43",
+        "netChange": "-202.32",
+        "percentageChange": "-0.87%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "",
+        "askPrice": "",
+        "bidSize": "",
+        "askSize": "",
+        "volume": "",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "23,308.75",
+        "volume": "--",
+        "open": "23,623.20",
+        "high": "23,914.22",
+        "low": "23,305.50"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/COMP/info?assetclass=index",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.357477+00:00",
+        "bytes": 741
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.802287+00:00",
+        "bytes": 379
+      }
+    },
+    {
+      "value": "25728.48",
+      "previous_close": "25951.63",
+      "change": "-223.15",
+      "change_pct": "-0.859869",
+      "symbol": "NDX",
+      "name": "NASDAQ-100",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-0.86%",
+      "raw_row": {
+        "lastSalePrice": "25,728.48",
+        "netChange": "-223.15",
+        "percentageChange": "-0.86%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "",
+        "askPrice": "",
+        "bidSize": "",
+        "askSize": "",
+        "volume": "",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "25,951.63",
+        "volume": "--",
+        "open": "26,348.99",
+        "high": "26,700.72",
+        "low": "25,947.61"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/NDX/info?assetclass=index",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.372758+00:00",
+        "bytes": 728
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.647331+00:00",
+        "bytes": 378
+      }
+    },
+    {
+      "value": "327.63",
+      "previous_close": "332.67",
+      "change": "-5.04",
+      "change_pct": "-1.515015",
+      "symbol": "AAPL",
+      "name": "Apple Inc. Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-1.52%",
+      "raw_row": {
+        "lastSalePrice": "$327.63",
+        "netChange": "-5.04",
+        "percentageChange": "-1.52%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "N/A",
+        "askPrice": "N/A",
+        "bidSize": "N/A",
+        "askSize": "N/A",
+        "volume": "38,620,156.796325",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$332.67",
+        "volume": "46,800,340",
+        "open": "$339.725",
+        "high": "$340.46",
+        "low": "$331.28"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/AAPL/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.398113+00:00",
+        "bytes": 1139
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.404382+00:00",
+        "bytes": 380
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.083846+00:00",
+          "bytes": 1734
+        },
+        "regularMarketPrice": 327.68,
+        "regularMarketTime": "2026-12-15T16:00:01-05:00",
+        "difference_nasdaq_minus_yahoo": "-0.05",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "422.31",
+      "previous_close": "428.19",
+      "change": "-5.88",
+      "change_pct": "-1.373222",
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "secondaryData",
+      "source_timestamp": "Closed at Dec 15, 2026 4:00 PM ET",
+      "market_status": "Global Trading Session",
+      "source_reported_pct": "-1.37%",
+      "raw_row": {
+        "lastSalePrice": "$422.31",
+        "netChange": "-5.88",
+        "percentageChange": "-1.37%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Closed at Dec 15, 2026 4:00 PM ET",
+        "isRealTime": false,
+        "bidPrice": "",
+        "askPrice": "",
+        "bidSize": "",
+        "askSize": "",
+        "volume": "",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$428.19",
+        "volume": "27,139,950",
+        "open": "$441.00",
+        "high": "$443.05",
+        "low": "$427.95"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/MSFT/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.426358+00:00",
+        "bytes": 1079
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.429836+00:00",
+        "bytes": 379
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.079567+00:00",
+          "bytes": 1711
+        },
+        "regularMarketPrice": 422.28,
+        "regularMarketTime": "2026-12-15T16:00:01-05:00",
+        "difference_nasdaq_minus_yahoo": "0.03",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "250.86",
+      "previous_close": "253.28",
+      "change": "-2.42",
+      "change_pct": "-0.955464",
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc. Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-0.96%",
+      "raw_row": {
+        "lastSalePrice": "$250.86",
+        "netChange": "-2.42",
+        "percentageChange": "-0.96%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "$249.90",
+        "askPrice": "$250.10",
+        "bidSize": "1000.0",
+        "askSize": "3.0",
+        "volume": "34,799,255.926379",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$253.28",
+        "volume": "38,399,690",
+        "open": "$253.02",
+        "high": "$256.49",
+        "low": "$250.69"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/AMZN/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.508607+00:00",
+        "bytes": 788
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.486040+00:00",
+        "bytes": 379
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.066003+00:00",
+          "bytes": 1760
+        },
+        "regularMarketPrice": 250.87,
+        "regularMarketTime": "2026-12-15T16:00:01-05:00",
+        "difference_nasdaq_minus_yahoo": "-0.01",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "262.40",
+      "previous_close": "266.59",
+      "change": "-4.19",
+      "change_pct": "-1.571702",
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. Class A Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-1.57%",
+      "raw_row": {
+        "lastSalePrice": "$262.40",
+        "netChange": "-4.19",
+        "percentageChange": "-1.57%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "$260.76",
+        "askPrice": "$260.95",
+        "bidSize": "57.0",
+        "askSize": "1.0",
+        "volume": "28,271,353.518225",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$266.59",
+        "volume": "33,533,640",
+        "open": "$270.00",
+        "high": "$275.28",
+        "low": "$266.57"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.513609+00:00",
+        "bytes": 800
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.518337+00:00",
+        "bytes": 380
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.068736+00:00",
+          "bytes": 1734
+        },
+        "regularMarketPrice": 262.57,
+        "regularMarketTime": "2026-12-15T16:00:01-05:00",
+        "difference_nasdaq_minus_yahoo": "-0.17",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "657.82",
+      "previous_close": "659.14",
+      "change": "-1.32",
+      "change_pct": "-0.200261",
+      "symbol": "META",
+      "name": "Meta Platforms, Inc. Class A Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-0.20%",
+      "raw_row": {
+        "lastSalePrice": "$657.82",
+        "netChange": "-1.32",
+        "percentageChange": "-0.20%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "N/A",
+        "askPrice": "N/A",
+        "bidSize": "N/A",
+        "askSize": "N/A",
+        "volume": "11,764,878.677282",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$659.14",
+        "volume": "16,390,650",
+        "open": "$687.555",
+        "high": "$692.65",
+        "low": "$657.19"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/META/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.523770+00:00",
+        "bytes": 797
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.524038+00:00",
+        "bytes": 380
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.060747+00:00",
+          "bytes": 1718
+        },
+        "regularMarketPrice": 657.72,
+        "regularMarketTime": "2026-12-15T16:00:01-05:00",
+        "difference_nasdaq_minus_yahoo": "0.10",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "119.13",
+      "previous_close": "123.62",
+      "change": "-4.49",
+      "change_pct": "-3.632098",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "-3.63%",
+      "raw_row": {
+        "lastSalePrice": "$119.13",
+        "netChange": "-4.49",
+        "percentageChange": "-3.63%",
+        "deltaIndicator": "down",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "N/A",
+        "askPrice": "N/A",
+        "bidSize": "N/A",
+        "askSize": "N/A",
+        "volume": "280,523,615.352310",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$123.62",
+        "volume": "213,387,700",
+        "open": "$127.31",
+        "high": "$129.67",
+        "low": "$123.54"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.573587+00:00",
+        "bytes": 780
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.575865+00:00",
+        "bytes": 380
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.066285+00:00",
+          "bytes": 1773
+        },
+        "regularMarketPrice": 119.22,
+        "regularMarketTime": "2026-12-15T16:00:00-05:00",
+        "difference_nasdaq_minus_yahoo": "-0.09",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "366.24",
+      "previous_close": "362.57",
+      "change": "3.67",
+      "change_pct": "1.012218",
+      "symbol": "TSLA",
+      "name": "Tesla, Inc. Common Stock",
+      "date": "2026-12-15",
+      "session": "regular",
+      "evidence_kind": "Nasdaq dated closed-market last sale; historical 12/15 row not yet available",
+      "selected_block": "primaryData",
+      "source_timestamp": "Dec 15, 2026",
+      "market_status": "Closed",
+      "source_reported_pct": "+1.01%",
+      "raw_row": {
+        "lastSalePrice": "$366.24",
+        "netChange": "+3.67",
+        "percentageChange": "+1.01%",
+        "deltaIndicator": "up",
+        "lastTradeTimestamp": "Dec 15, 2026",
+        "isRealTime": false,
+        "bidPrice": "N/A",
+        "askPrice": "N/A",
+        "bidSize": "N/A",
+        "askSize": "N/A",
+        "volume": "30,275,168.103409",
+        "currency": null
+      },
+      "previous_raw_row": {
+        "date": "12/14/2026",
+        "close": "$362.57",
+        "volume": "44,133,590",
+        "open": "$357.10",
+        "high": "$370.58",
+        "low": "$349.0303"
+      },
+      "source": {
+        "url": "https://api.nasdaq.com/api/quote/TSLA/info?assetclass=stocks",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.605659+00:00",
+        "bytes": 770
+      },
+      "previous_source": {
+        "url": "https://api.nasdaq.com/api/quote/TSLA/historical?assetclass=stocks&fromdate=2026-12-14&todate=2026-12-15&limit=10",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.585752+00:00",
+        "bytes": 381
+      },
+      "crosscheck": {
+        "source": {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1d&events=history",
+          "body": null,
+          "http": 200,
+          "retrieved_at": "2026-12-16T01:55:50.063764+00:00",
+          "bytes": 1727
+        },
+        "regularMarketPrice": 366.18,
+        "regularMarketTime": "2026-12-15T16:00:00-05:00",
+        "difference_nasdaq_minus_yahoo": "0.06",
+        "daily_close": null
+      }
+    },
+    {
+      "value": "25.40",
+      "previous_close": "24.61",
+      "change": "0.79",
+      "change_pct": "3.210077",
+      "symbol": "VIX",
+      "date": "2026-12-15",
+      "session": "regular daily",
+      "authority": "secondary distributor Yahoo; NOT official exchange/index-owner verification",
+      "official_verified": false,
+      "raw_row": {
+        "date": "2026-12-15",
+        "close": 25.399999618530273,
+        "open": 23.739999771118164,
+        "high": 25.56999969482422,
+        "low": 22.81999969482422,
+        "timestamp": 1797321600
+      },
+      "previous_raw_row": {
+        "date": "2026-12-14",
+        "close": 24.610000610351562,
+        "open": 22.549999237060547,
+        "high": 25.299999237060547,
+        "low": 21.969999313354492,
+        "timestamp": 1797235200
+      },
+      "rounding": "IEEE float daily values normalized to source priceHint=2 before arithmetic",
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d&events=history",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:50.061780+00:00",
+        "bytes": 1722
+      },
+      "official_previous_row": {
+        "DATE": "12/14/2026",
+        "OPEN": "22.550000",
+        "HIGH": "25.300000",
+        "LOW": "21.970000",
+        "CLOSE": "24.610000"
+      },
+      "official_previous_source": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.725646+00:00",
+        "bytes": 475930
+      }
+    },
+    {
+      "value": "6893.46",
+      "previous_close": "6984.58",
+      "change": "-91.12",
+      "change_pct": "-1.304588",
+      "symbol": "SPX",
+      "date": "2026-12-15",
+      "session": "regular daily",
+      "authority": "secondary distributor Yahoo; NOT official exchange/index-owner verification",
+      "official_verified": false,
+      "raw_row": {
+        "date": "2026-12-15",
+        "close": 6893.4599609375,
+        "open": 7019.080078125,
+        "high": 7025.14013671875,
+        "low": 6893.31982421875,
+        "timestamp": 1797345000
+      },
+      "previous_raw_row": {
+        "date": "2026-12-14",
+        "close": 6984.580078125,
+        "open": 7081.4599609375,
+        "high": 7126.60009765625,
+        "low": 6983.68994140625,
+        "timestamp": 1797258600
+      },
+      "rounding": "IEEE float daily values normalized to source priceHint=2 before arithmetic",
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:50.055108+00:00",
+        "bytes": 1723
+      },
+      "official_previous_row": {
+        "DATE": "12/14/2026",
+        "SPX": "6984.580000"
+      },
+      "official_previous_source": {
+        "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:54:56.802610+00:00",
+        "bytes": 294183
+      }
+    },
+    {
+      "value": "47713.51",
+      "previous_close": "48499.55",
+      "change": "-786.04",
+      "change_pct": "-1.620716",
+      "symbol": "DJIA",
+      "date": "2026-12-15",
+      "session": "regular daily",
+      "authority": "secondary distributor Yahoo; NOT official exchange/index-owner verification",
+      "official_verified": false,
+      "raw_row": {
+        "date": "2026-12-15",
+        "close": 47713.51171875,
+        "open": 48584.19921875,
+        "high": 48714.05078125,
+        "low": 47706.921875,
+        "timestamp": 1797345000
+      },
+      "previous_raw_row": {
+        "date": "2026-12-14",
+        "close": 48499.55078125,
+        "open": 49018.9609375,
+        "high": 49144.1796875,
+        "low": 48495.05859375,
+        "timestamp": 1797258600
+      },
+      "rounding": "IEEE float daily values normalized to source priceHint=2 before arithmetic",
+      "source": {
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=5d&interval=1d&events=history",
+        "body": null,
+        "http": 200,
+        "retrieved_at": "2026-12-16T01:55:50.068396+00:00",
+        "bytes": 1723
+      }
+    }
+  ],
+  "missing": [
+    {
+      "instrument": "VIX",
+      "field": "2026-12-15 official-source close",
+      "reason": "Cboe daily CSV only through 12/14; delayed API HTTP403; Nasdaq symbol unsupported. Secondary Yahoo daily provided separately, not promoted to official."
+    },
+    {
+      "instrument": "SPX",
+      "field": "2026-12-15 official-source close",
+      "reason": "Cboe daily CSV only through 12/14; delayed API HTTP403; Nasdaq symbol unsupported. Secondary Yahoo daily provided separately, not promoted to official."
+    },
+    {
+      "instrument": "DJIA",
+      "field": "2026-12-15 official-source close",
+      "reason": "Cboe daily CSV only through 12/14; delayed API HTTP403; Nasdaq symbol unsupported. Secondary Yahoo daily provided separately, not promoted to official."
+    }
+  ],
+  "warnings": [
+    "AAPL: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "MSFT: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "AMZN: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "GOOGL: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "META: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "NVDA: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "TSLA: Nasdaq and Yahoo regularMarketPrice differ; retain official Nasdaq dated last-sale, not independently proven final auction close.",
+    "NVDA Nasdaq 52-week range low is above dated last-sale; auxiliary 52-week fields are inconsistent and excluded from analysis. Seven-stock data are dated closed-market last sales, not independently confirmed final auction closes."
+  ]
+}

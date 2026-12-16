@@ -1,27 +1,27 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-15",
-  "valid_for_trading_date": "2026-12-15",
-  "data_as_of": "2026-12-15",
+  "date": "2026-12-16",
+  "valid_for_trading_date": "2026-12-16",
+  "data_as_of": "2026-12-16",
   "stale": false,
-  "issue_no": 146,
+  "issue_no": 147,
   "scenario": {
     "id": "03",
     "slug": "high-level-speed-control",
     "label": "高位控速",
     "confidence": 1.0,
-    "reason": "方舟水位回到85.5%，但昨台股反彈未延續，今早現貨與近月期貨均下跌。配置空間改善，進場速度仍取決於價格是否止跌。",
+    "reason": "方舟水位維持高檔並小升，但加權在昨日下跌後再跌逾3%，12月臺指期也走弱。配置空間未縮，結算日仍須放慢進場速度。",
     "source": "manual_override",
-    "classifier_suggestion": "05"
+    "classifier_suggestion": "03"
   },
   "water": {
-    "level": 85.5,
-    "previous": 83.7,
-    "change": 1.8,
+    "level": 86.2,
+    "previous": 85.5,
+    "change": 0.7,
     "direction": "rising",
-    "previous_trading_date": "2026-12-14",
-    "comparison_date": "2026-12-14",
+    "previous_trading_date": "2026-12-15",
+    "comparison_date": "2026-12-15",
     "comparison_is_provisional": false
   },
   "leader_policy": {
@@ -30,7 +30,7 @@
     "risk_posture": "balanced_cautious",
     "water_policy": {
       "direction": "rising",
-      "change": 1.8,
+      "change": 0.7,
       "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
     },
     "scenario_context": {
@@ -39,12 +39,12 @@
       "confidence": 1.0
     },
     "policy_focus": [
-      "先看加權能否守住早盤低點、反彈能否站回開盤價；若再破低，不因水位上升而搶反彈。",
-      "台北今晚21:30公布美國11月生產者物價指數。數據尚未揭曉，先留意美元與美債殖利率如何反應。",
-      "台北09:38，加權跌1.99%，12月臺指期跌2.38%；兩者均為盤中快照。",
-      "Cloudflare與未具名美國AI公司簽下七年、逾86億美元協議，其中79億美元用於CPU運算基礎設施。這是通用伺服器需求的具體例子，不是86億美元的當期營收，也不是台廠已獲單。"
+      "先看加權能否站回35,000點；若僅期貨反彈、現貨仍在整數關卡下，不把結算行情當作止跌。",
+      "12月臺指期今天13:30停止交易；美國工業生產於台北今晚22:15公布。",
+      "台北09:53，加權34,927點、跌3.25%；12月臺指期34,908點、跌2.99%。",
+      "美國11月最終需求生產者物價月減0.1%，但服務價格月增0.5%。商品價格下滑，並不表示所有成本都在下降。"
     ],
-    "systemic_risk": "現貨、期貨同步走弱",
+    "systemic_risk": "台股續挫，結算日留意波動",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
@@ -95,10 +95,10 @@
   },
   "editorial": {
     "state_label": "高位控速",
-    "summary": "方舟水位回到85.5%，但昨台股反彈未延續，今早現貨與近月期貨均下跌。配置空間改善，進場速度仍取決於價格是否止跌。"
+    "summary": "方舟水位維持高檔並小升，但加權在昨日下跌後再跌逾3%，12月臺指期也走弱。配置空間未縮，結算日仍須放慢進場速度。"
   },
   "source": {
-    "issue_file": "data/issues/20261215.json",
-    "generated_at": "2026-12-15T09:45:48+08:00"
+    "issue_file": "data/issues/20261216.json",
+    "generated_at": "2026-12-16T09:59:27+08:00"
   }
 }

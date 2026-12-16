@@ -1,0 +1,408 @@
+{
+  "cutoff": "2026-12-16T09:54:00+08:00",
+  "retrieval_note": "擷取開始時已09:54:37；只採截止前事件／資料日。Farside未提供發布時間，不能證明表格在09:54:00的精確版本。",
+  "status": "verified_with_explicit_gaps",
+  "flows": [
+    {
+      "asset": "BTC",
+      "date": "2026-12-11",
+      "unit": "USD million",
+      "columns": {
+        "IBIT": -75.8,
+        "FBTC": -121.4,
+        "BITB": 0,
+        "ARKB": 0,
+        "BTCO": 0,
+        "EZBC": 0,
+        "BRRR": 0,
+        "HODL": 0,
+        "BTCW": 0,
+        "MSBT": 0,
+        "GBTC": 0,
+        "BTC": 0
+      },
+      "source_total": -197.2,
+      "computed_sum": -197.2,
+      "sum_verified": true,
+      "url": "https://farside.co.uk/btc/",
+      "evidence_type": "Farside原表／ETF淨申贖資金流，非價格變動",
+      "latest_complete_row": true,
+      "later_incomplete_rows": [
+        {
+          "date": "2026-12-14",
+          "reported_partial_total": -289,
+          "missing": [
+            "ARKB"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "reported_partial_total": -110.1,
+          "missing": [
+            "IBIT",
+            "ARKB",
+            "BRRR"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "date": "2026-12-14",
+      "unit": "USD million",
+      "columns": {
+        "ETHA": 0,
+        "ETHB": -9.6,
+        "FETH": -12.2,
+        "ETHW": 0,
+        "TETH": -0.5,
+        "ETHV": -1,
+        "QETH": 0,
+        "EZET": 0,
+        "MSSE": 0,
+        "ETHE": -9.5,
+        "ETH": -13.7
+      },
+      "source_total": -46.5,
+      "computed_sum": -46.5,
+      "sum_verified": true,
+      "url": "https://farside.co.uk/eth/",
+      "evidence_type": "Farside原表／ETF淨申贖資金流，非價格變動",
+      "latest_complete_row": true,
+      "later_incomplete_rows": [
+        {
+          "date": "2026-12-15",
+          "reported_partial_total": 0,
+          "missing": [
+            "ETHA",
+            "ETHB"
+          ],
+          "note": "不可寫成零淨流量"
+        }
+      ]
+    },
+    {
+      "asset": "Global_gold_ETFs",
+      "data_period": "2026-11",
+      "period_end": "2026-11-30",
+      "published_date": "2026-12-08",
+      "net_flow_usd_billion": -1.6,
+      "holdings_change_tonnes": -21,
+      "holdings_tonnes": 4254,
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "evidence_type": "WGC原文",
+      "evidence_excerpt": "Global physically-backed gold ETFs saw modest outflows of US$1.6bn in November ... holdings were down 21t to 4,254t.",
+      "note": "已核月度實流；網站另有12/14更新的週圖，本值不可冒充最新週流。"
+    },
+    {
+      "asset": "US_long_term_funds_combined",
+      "period_end": "2026-12-02",
+      "period_days": 8,
+      "published_date": "2026-12-09",
+      "unit": "USD million",
+      "equity": 9604,
+      "domestic_equity": 7001,
+      "world_equity": 2604,
+      "hybrid": -3465,
+      "bond": -10230,
+      "commodity": 75,
+      "source_total": -4015,
+      "component_sum": -4016,
+      "url": "https://www.ici.org/research/stats/combined_flows",
+      "evidence_type": "ICI原始週度估算：共同基金淨新現金流＋ETF淨發行",
+      "note": "官方最新可讀報告；分項加總與總數差1百萬，ICI註明四捨五入。並非12/15日流，也非美國公債單獨流量；共同基金單獨股票流出不可冒充含ETF股票總流出。"
+    }
+  ],
+  "prices": [
+    {
+      "asset": "US2Y",
+      "value": 4.689,
+      "unit": "percent",
+      "change": -4.66,
+      "change_type": "yield_change_bp",
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": true,
+      "note": ""
+    },
+    {
+      "asset": "US10Y",
+      "value": 4.837,
+      "unit": "percent",
+      "change": -2.18,
+      "change_type": "yield_change_bp",
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": true,
+      "note": ""
+    },
+    {
+      "asset": "EURUSD",
+      "value": 1.0766,
+      "unit": "USD/EUR",
+      "change": 0.04,
+      "change_type": "percent",
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": true,
+      "note": ""
+    },
+    {
+      "asset": "USDJPY",
+      "value": 161.775,
+      "unit": "JPY/USD",
+      "change": null,
+      "change_type": null,
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": true,
+      "note": ""
+    },
+    {
+      "asset": "Gold_spot",
+      "value": 3695.36,
+      "unit": "USD/troy_oz",
+      "change": null,
+      "change_type": null,
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": true,
+      "note": "現貨黃金原文寫跌0.28%，但另一Reuters早盤/評論版本稱漲；未核對基準，故不採漲跌幅。"
+    },
+    {
+      "asset": "Brent",
+      "value": 83.17,
+      "unit": "USD/barrel",
+      "change": -1.9,
+      "change_type": "percent",
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": false,
+      "note": ""
+    },
+    {
+      "asset": "WTI",
+      "value": 76.08,
+      "unit": "USD/barrel",
+      "change": -1.9,
+      "change_type": "percent",
+      "data_date": "2026-12-15",
+      "source_updated_at": "2026-12-15T18:47:00-05:00",
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "evidence_type": "Reuters授權轉載全文",
+      "snapshot_not_exact_close": false,
+      "note": ""
+    },
+    {
+      "asset": "DJI",
+      "value": 47713.51,
+      "change_pct_reported": -1.62,
+      "change_points": -786.04,
+      "prior_close_derived": 48499.55,
+      "change_pct_recomputed": -1.62,
+      "data_date": "2026-12-15",
+      "session": "美股正常交易收盤",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+      "evidence_type": "Reuters原文，並經18:47 EST跨資產稿交叉核對"
+    },
+    {
+      "asset": "SPX",
+      "value": 6893.46,
+      "change_pct_reported": -1.3,
+      "change_points": -91.12,
+      "prior_close_derived": 6984.58,
+      "change_pct_recomputed": -1.3,
+      "data_date": "2026-12-15",
+      "session": "美股正常交易收盤",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+      "evidence_type": "Reuters原文，並經18:47 EST跨資產稿交叉核對"
+    },
+    {
+      "asset": "IXIC",
+      "value": 23106.43,
+      "change_pct_reported": -0.87,
+      "change_points": -202.32,
+      "prior_close_derived": 23308.75,
+      "change_pct_recomputed": -0.87,
+      "data_date": "2026-12-15",
+      "session": "美股正常交易收盤",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+      "evidence_type": "Reuters原文，並經18:47 EST跨資產稿交叉核對"
+    },
+    {
+      "asset": "BTC-USD",
+      "venue": "Coinbase Exchange",
+      "value": 44545.5,
+      "unit": "USD",
+      "bar_start_utc": "2026-12-16T01:53:00+00:00",
+      "bar_end_utc": "2026-12-16T01:54:00+00:00",
+      "bar_kind": "最後完整一分鐘收盤，非全市場即時價",
+      "minute_volume_native": 4.23089601,
+      "ohlcv_raw": [
+        1797385980,
+        44501.12,
+        44545.5,
+        44537.62,
+        44545.5,
+        4.23089601
+      ],
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-16T01:50:00Z&end=2026-12-16T01:54:00Z",
+      "prior_24h_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-15T01:52:00Z&end=2026-12-15T01:54:00Z",
+      "prior_24h_ohlcv_raw": [
+        1797299580,
+        45548.15,
+        45604.08,
+        45595.45,
+        45551.83,
+        1.58865847
+      ],
+      "return_24h_pct_derived": -2.2092,
+      "evidence_type": "交易所原始JSON",
+      "note": "成交量僅Coinbase該分鐘，不是全球24h成交量、也不是資金淨流。01:54分鐘未納入。"
+    },
+    {
+      "asset": "ETH-USD",
+      "venue": "Coinbase Exchange",
+      "value": 1386.29,
+      "unit": "USD",
+      "bar_start_utc": "2026-12-16T01:53:00+00:00",
+      "bar_end_utc": "2026-12-16T01:54:00+00:00",
+      "bar_kind": "最後完整一分鐘收盤，非全市場即時價",
+      "minute_volume_native": 82.33500671,
+      "ohlcv_raw": [
+        1797385980,
+        1385.3,
+        1386.74,
+        1386.53,
+        1386.29,
+        82.33500671
+      ],
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=60&start=2026-12-16T01:50:00Z&end=2026-12-16T01:54:00Z",
+      "prior_24h_url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=60&start=2026-12-15T01:52:00Z&end=2026-12-15T01:54:00Z",
+      "prior_24h_ohlcv_raw": [
+        1797299580,
+        1388.59,
+        1390.84,
+        1390.38,
+        1388.87,
+        44.34766207
+      ],
+      "return_24h_pct_derived": -0.1858,
+      "evidence_type": "交易所原始JSON",
+      "note": "成交量僅Coinbase該分鐘，不是全球24h成交量、也不是資金淨流。01:54分鐘未納入。"
+    }
+  ],
+  "events": [
+    {
+      "title": "美國11月PPI：總體月減但排除食品能源及貿易服務仍月增",
+      "published_at": "2026-12-15T08:30:00-05:00",
+      "data_period": "2026-11",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "evidence_type": "官方原始發布全文",
+      "facts": {
+        "final_demand_mom_pct": -0.1,
+        "final_demand_yoy_pct": 5.7,
+        "ex_food_energy_trade_mom_pct": 0.4,
+        "ex_food_energy_trade_yoy_pct": 4.9,
+        "goods_mom_pct": -1.4,
+        "services_mom_pct": 0.5
+      },
+      "evidence_excerpt": "The Producer Price Index for final demand fell 0.1 percent in November ... increased 5.7 percent for the 12 months ... less foods, energy, and trade services rose 0.4 percent ... advanced 4.9 percent."
+    },
+    {
+      "title": "Oracle FY27 Q2已公布；強勁營收與負自由現金流並存",
+      "event_date": "2026-12-14",
+      "period_end": "2026-11-30",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "evidence_type": "公司IR原始公告全文",
+      "facts": {
+        "revenue_usd_billion": 22.1,
+        "revenue_yoy_pct": 38,
+        "cloud_revenue_usd_billion": 14.3,
+        "cloud_yoy_pct": 80,
+        "iaas_revenue_usd_billion": 10,
+        "iaas_yoy_pct": 146,
+        "rpo_usd_billion": 638,
+        "new_signed_cloud_contracts_usd_billion": 42,
+        "operating_cash_flow_usd_billion": 6.4,
+        "free_cash_flow_usd_billion": -24.4,
+        "fy27_capex_guidance_usd_billion": [
+          90,
+          95
+        ]
+      },
+      "evidence_excerpt": "Free cash flow for the quarter was negative $24.4 billion ... reaffirms ... capital expenditures guidance of $90 to $95 billion",
+      "note": "12/14較早事件，非12/15新財報。已簽合約、RPO、當季營收、資本支出指引各自不同，不混作現金流入。"
+    },
+    {
+      "title": "Williams：明年可能適合進一步緊縮",
+      "event_date": "2026-12-15",
+      "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+      "evidence_type": "紐約聯準銀行原文",
+      "evidence_excerpt": "some further tightening of the stance of policy will likely be appropriate next year",
+      "facts": {
+        "prior_week_rate_hike_bp": 25,
+        "current_target_range_pct": [
+          4,
+          4.25
+        ]
+      },
+      "note": "本人觀點而非新FOMC決議；官網演說回顧前週升息，該次FOMC獨立公告提取遇429。"
+    }
+  ],
+  "gaps": [
+    "美元與美國公債單獨淨資金流未取得；已取得ICI股票/債券基金估算，但資料截至12/2，不能替代隔夜日流。",
+    "Farside兩次擷取一致，但無精確更新時刻。",
+    "未採用僅搜索片段的加密價格、爆倉、情緒指數。",
+    "Nvidia中國出貨/Tesla歐洲核准在Reuters收盤稿出現，但本輪未核原始公告，暫不列官方已核事件。",
+    "WGC最新週度圖表API回401 Unauthorized，未繞過登入；只採12/8公布之11月月流。API：https://fsapi-secure.gold.org/api/v12/charts/etfv2/revised/flows-chart2?break-cache=14Dec26"
+  ],
+  "market_volume": {
+    "date": "2026-12-15",
+    "us_exchanges_billion_shares": 19.27,
+    "prior_20_session_average_billion_shares": 19.78,
+    "ratio_derived": 0.9742,
+    "nyse_decliners_to_advancers": 3.2,
+    "nasdaq_decliners_to_advancers": 1.83,
+    "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+    "note": "成交量與廣度不是淨資金流。Reuters只提供相對更新時間，收盤值另有截止前絕對時間稿核對。"
+  },
+  "dollar_index": {
+    "date": "2026-12-15",
+    "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+    "evidence_excerpt": "It topped 106 earlier in the day ... last ... trading near 105.",
+    "exact_last": null,
+    "note": "末值只提供約數，且不同版本105.88/近105不一致；不給假精確DXY收盤。"
+  },
+  "updated_at_utc": "2026-12-16T01:57:00.236957+00:00",
+  "boundaries": {
+    "price_vs_flow": "美元匯價、債券殖利率、黃金報價、股票指數、成交量、漲跌家數都不是淨資金流。",
+    "freshness": "加密價格採台北09:53–09:54完整分鐘；其他市場為12/15收盤或Reuters18:47 EST稿內報價，不冒稱09:54同步報價。",
+    "cutoff_limit": "本輪首個系統時間是09:54:37，歷史交易所K線可嚴格截至09:54；無版本時間的動態Farside頁不能證明09:54:00時已存在。",
+    "publication": "僅研究檔，未發布、未commit、未修改skills。"
+  },
+  "evidence_excerpts": [
+    {
+      "url": "https://www.marketscreener.com/news/stocks-fall-with-energy-shares-us-treasury-yields-dip-ce7850dfdd80f72c",
+      "updated_at": "2026-12-15T18:47:00-05:00",
+      "text": "The 2-year Treasury note yield fell 4.66 basis points to 4.689%. The yield on benchmark US 10-year notes dipped 2.18 basis points to 4.837%. ... The yen ... last trading at 161.775 ... Brent ... settle at $83.17 ... WTI ... settle at $76.08. Spot gold fell 0.28% to $3,695.36 an ounce."
+    },
+    {
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+      "data_date": "2026-12-15",
+      "text": "The Dow ... fell 786.04 points, or 1.62%, to 47,713.51 ... S&P 500 ... lost 91.12 points, or 1.30%, to 6,893.46 ... Nasdaq Composite ... gave up 202.32 points, or 0.87%, to 23,106.43. Volume on US exchanges was 19.27 billion shares, compared with the 19.78 billion average ... last 20 trading days."
+    }
+  ]
+}
