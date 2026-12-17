@@ -1,0 +1,281 @@
+{
+  "brief": "Kelvin Morning Brief",
+  "cutoff_taipei": "2026-12-17T09:33:00+08:00",
+  "cutoff_utc": "2026-12-17T01:33:00Z",
+  "retrieval_started_utc": "2026-12-17T01:33:31Z",
+  "compiled_at_utc": "2026-12-17T01:35:13.118509+00:00",
+  "asof_policy": "Static dated sources before cutoff usable; live Farside pages fetched after cutoff lack publication timestamp and are not certified point-in-time archive. Older WGC monthly data explicitly background. No post-cutoff policy result included.",
+  "prices": [
+    {
+      "asset": "DXY",
+      "value": 106.59,
+      "change_pct": 0.72,
+      "previous_value": null,
+      "previous_status": "Source did not state exact previous observation; not back-calculated from rounded percentage",
+      "unit": "index",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "observation_type": "wire-version snapshot, not official close nor 09:33 Taipei live price"
+    },
+    {
+      "asset": "XAUUSD",
+      "value": 3655.59,
+      "change_pct": -1.35,
+      "previous_value": null,
+      "previous_status": "Source did not state exact previous observation; not back-calculated from rounded percentage",
+      "unit": "USD/oz",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "observation_type": "wire-version snapshot, not official close nor 09:33 Taipei live price"
+    },
+    {
+      "asset": "BTCUSD",
+      "value": 43722.15,
+      "change_pct": -3.2,
+      "previous_value": null,
+      "previous_status": "Source did not state exact previous observation; not back-calculated from rounded percentage",
+      "unit": "USD",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.swissinfo.ch/eng/us-stocks-snap-two-days-of-declines-on-ai-optimism%3a-markets-wrap/92549032",
+      "observation_type": "wire-version snapshot, not official close nor 09:33 Taipei live price"
+    },
+    {
+      "asset": "ETHUSD",
+      "value": 1350.27,
+      "change_pct": -3.5,
+      "previous_value": null,
+      "previous_status": "Source did not state exact previous observation; not back-calculated from rounded percentage",
+      "unit": "USD",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.swissinfo.ch/eng/us-stocks-snap-two-days-of-declines-on-ai-optimism%3a-markets-wrap/92549032",
+      "observation_type": "wire-version snapshot, not official close nor 09:33 Taipei live price"
+    },
+    {
+      "asset": "UST2Y",
+      "value": 4.71,
+      "previous_value": 4.67,
+      "previous_date": "2026-12-15",
+      "change_bp": 4.0,
+      "unit": "percent",
+      "data_date": "2026-12-16",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+      "observation_type": "official Treasury par yield curve, not tradable bond close",
+      "actual_flow": null
+    },
+    {
+      "asset": "UST10Y",
+      "value": 4.9,
+      "previous_value": 4.84,
+      "previous_date": "2026-12-15",
+      "change_bp": 6.0,
+      "unit": "percent",
+      "data_date": "2026-12-16",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+      "observation_type": "official Treasury par yield curve, not tradable bond close",
+      "actual_flow": null
+    },
+    {
+      "asset": "DJIA",
+      "value": 47916.42,
+      "previous_value": 47713.51,
+      "previous_date": "2026-12-15",
+      "previous_status": "derived by subtracting source point change",
+      "change_points": 202.91,
+      "change_pct": 0.43,
+      "unit": "index",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "observation_type": "Reuters reported US cash close"
+    },
+    {
+      "asset": "SP500",
+      "value": 6974.08,
+      "previous_value": 6893.46,
+      "previous_date": "2026-12-15",
+      "previous_status": "derived by subtracting source point change",
+      "change_points": 80.62,
+      "change_pct": 1.17,
+      "unit": "index",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "observation_type": "Reuters reported US cash close"
+    },
+    {
+      "asset": "NASDAQ_COMPOSITE",
+      "value": 23448.5,
+      "previous_value": 23106.43,
+      "previous_date": "2026-12-15",
+      "previous_status": "derived by subtracting source point change",
+      "change_points": 342.07,
+      "change_pct": 1.48,
+      "unit": "index",
+      "data_date": "2026-12-16",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "observation_type": "Reuters reported US cash close"
+    }
+  ],
+  "flows": [
+    {
+      "asset": "BTC_US_spot_ETF",
+      "date": "2026-12-16",
+      "unit": "USD million",
+      "value": null,
+      "status": "INCOMPLETE_AND_CONFLICTING_CACHE; withhold aggregate headline",
+      "observed_versions": [
+        {
+          "reported_partial_total": -160.8,
+          "fund_values": {
+            "IBIT": null,
+            "FBTC": -137.9,
+            "BITB": 0,
+            "ARKB": null,
+            "BTCO": 0,
+            "EZBC": 0,
+            "BRRR": null,
+            "HODL": null,
+            "BTCW": null,
+            "MSBT": 0,
+            "GBTC": -22.9,
+            "BTC": 0
+          }
+        },
+        {
+          "reported_partial_total": -22.9,
+          "difference": "FBTC blank rather than -137.9"
+        }
+      ],
+      "previous_date": "2026-12-15",
+      "previous_reported_total": -250.8,
+      "previous_caveat": "ARKB is dash; not a certified full final total",
+      "source_url": "https://farside.co.uk/btc/",
+      "cutoff_certified": false
+    },
+    {
+      "asset": "ETH_US_spot_ETF",
+      "date": "2026-12-16",
+      "unit": "USD million",
+      "value": -12.0,
+      "status": "PARTIAL only; ETHA ETHB ETHV missing, not final daily outflow",
+      "fund_values": {
+        "ETHA": null,
+        "ETHB": null,
+        "FETH": 0,
+        "ETHW": 0,
+        "TETH": 0,
+        "ETHV": null,
+        "QETH": 0,
+        "EZET": 0,
+        "MSSE": 0,
+        "ETHE": -10.8,
+        "ETH": -1.2
+      },
+      "fund_sum_verified": true,
+      "previous_date": "2026-12-15",
+      "previous_value": 14.0,
+      "previous_status": "all displayed fund columns numeric",
+      "source_url": "https://farside.co.uk/eth/",
+      "cutoff_certified": false
+    },
+    {
+      "asset": "GLOBAL_PHYSICAL_GOLD_ETF",
+      "date": "2026-11-30",
+      "period": "November 2026 monthly",
+      "value": -1.6,
+      "unit": "USD billion",
+      "holdings_tonnes": 4254,
+      "holdings_change_tonnes": -21,
+      "aum_usd_billion": 502,
+      "previous_period": "October 2026",
+      "previous_value": 2.7,
+      "previous_holdings_tonnes": 4275,
+      "published_date": "2026-12-08",
+      "source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "previous_source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+      "status": "verified monthly background, NOT overnight flow",
+      "weekly_status": "Page says data as of 2026-12-11 but numerical weekly series not retrieved; no weekly claim"
+    },
+    {
+      "asset": "DOLLAR_TREASURY_EQUITY",
+      "value": null,
+      "status": "No comparable actual net-flow data verified in limited research; price/yield moves and turnover are not net capital flow"
+    }
+  ],
+  "news": [
+    {
+      "title": "Micron and Apple expand US-made modem memory partnership",
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/",
+      "source_date": "2026-12-16",
+      "source_time": null,
+      "evidence": "official company release; pre-cutoff Reuters wire independently discusses agreement",
+      "facts": [
+        "Approximately USD8.5 billion in direct financial commitments providing for purchases of memory from Manassas Virginia fab",
+        "Memory for Apple in-house 5G cellular modems; 1-alpha LPDDR5X",
+        "Production expected from 2028 through beyond 2030",
+        "Micron plans more than USD1 billion capacity expansion at Manassas"
+      ],
+      "interpretation_boundary": "Commitments/planned future production, not current-quarter recognized revenue or already completed investment"
+    },
+    {
+      "title": "US technology rebound coexists with stronger dollar and higher yields",
+      "source_url": "https://www.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523",
+      "source_timestamp": "2026-12-16T17:53:00-05:00",
+      "facts": [
+        "S&P technology +2.5%; semiconductor index +6% per Reuters",
+        "US cash indexes positive while spot gold lower"
+      ],
+      "interpretation_boundary": "Price action does not prove inflow or a confirmed market bottom"
+    }
+  ],
+  "calendar": [
+    {
+      "event": "BoE policy decision",
+      "date": "2026-12-17",
+      "previous_policy_rate_percent": 4,
+      "time_taipei": null,
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "status": "official date and prevailing rate verified; decision pending cutoff; exact hour not verified from this page"
+    },
+    {
+      "event": "ECB monetary policy meeting second day and press conference",
+      "date": "2026-12-17",
+      "time_taipei": null,
+      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "status": "official date verified; no decision available by cutoff"
+    },
+    {
+      "event": "BoJ monetary policy meeting",
+      "date": "2026-12-17/2026-12-18",
+      "time_taipei": null,
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "status": "official dates verified; no fixed decision time stated"
+    },
+    {
+      "event": "US November import/export price indexes",
+      "date": "2026-12-17",
+      "time_source": "08:30 America/New_York",
+      "time_taipei": "2026-12-17T21:30:00+08:00",
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "status": "scheduled, not yet released"
+    },
+    {
+      "event": "Micron FY2027 Q1 earnings conference call",
+      "date": "2026-12-17",
+      "time_source": "16:30 America/New_York",
+      "time_taipei": "2026-12-18T05:30:00+08:00",
+      "source_url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx",
+      "status": "official scheduled future call, not completed overnight results"
+    }
+  ],
+  "limitations": [
+    "Reuters direct extraction HTTP401; verified full authorized MarketScreener syndication instead.",
+    "Treasury legacy URLs 404; actual official CSV recovered. Treasury CMT differs in methodology/time from Reuters secondary-market 2Y 4.711% (+1.96bp), 10Y 4.891% (+5.2bp); do not mix series.",
+    "SP500 other Reuters indexed report says 6974.07 vs checked body 6974.08; use rounded 6974 or +1.17% if avoiding 0.01 discrepancy.",
+    "Farside BTC same URL returned contradictory partial versions; never treat dash as zero or publish final -160.8m/-22.9m. ETH retry hit HTTP429.",
+    "Exact prior DXY, gold, BTC and ETH prices not verified; null retained.",
+    "No WGC overnight flow available; November monthly outflow is historical context.",
+    "No exact official SOX close verified; +6% wire move only.",
+    "No directly verified Trump-Xi official chip-export policy decision, so media sentiment is not policy enactment.",
+    "Event list is selected not exhaustive; no verified Nike, Taiwan CBC or jobless claims official calendar entry collected in this bounded pass.",
+    "WorldMonitor was not used as flow evidence. No repository, publishing or skill changes."
+  ]
+}

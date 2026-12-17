@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-17",
+  "valid_for_trading_date": "2026-12-17",
+  "data_as_of": "2026-12-17",
+  "stale": false,
+  "issue_no": 148,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "水位仍有80.2%，但單日下滑6.0個百分點。台股跟隨美國晶片股急彈，前一天上市外資只小幅買超；今天先控速，再看承接能否擴大。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 80.2,
+    "previous": 86.2,
+    "change": -6.0,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-16",
+    "comparison_date": "2026-12-16",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "cautious_review",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "falling",
+      "change": -6.0,
+      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "盯住38,000點：若台積電與中信金都能守住早盤漲幅，反彈才不只靠晶片。",
+      "今天台灣央行開會；今晚21:30公布美國進出口價格，明晨05:30聽美光法說。",
+      "台北09:32，加權38,108.39點、漲3.37%；1月臺指期38,182點、漲3.44%。",
+      "蘋果與美光宣布約85億美元的直接資金承諾，將在美國製造自研5G數據機使用的記憶體，預計2028年投產。這是長約，不是台灣記憶體廠本季的新增營收。"
+    ],
+    "systemic_risk": "台股急彈，配置空間收窄",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "水位仍有80.2%，但單日下滑6.0個百分點。台股跟隨美國晶片股急彈，前一天上市外資只小幅買超；今天先控速，再看承接能否擴大。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261217.json",
+    "generated_at": "2026-12-17T09:36:03+08:00"
+  }
+}

@@ -1,37 +1,37 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-16",
-  "valid_for_trading_date": "2026-12-16",
-  "data_as_of": "2026-12-16",
+  "date": "2026-12-17",
+  "valid_for_trading_date": "2026-12-17",
+  "data_as_of": "2026-12-17",
   "stale": false,
-  "issue_no": 147,
+  "issue_no": 148,
   "scenario": {
     "id": "03",
     "slug": "high-level-speed-control",
     "label": "高位控速",
     "confidence": 1.0,
-    "reason": "方舟水位維持高檔並小升，但加權在昨日下跌後再跌逾3%，12月臺指期也走弱。配置空間未縮，結算日仍須放慢進場速度。",
+    "reason": "水位仍有80.2%，但單日下滑6.0個百分點。台股跟隨美國晶片股急彈，前一天上市外資只小幅買超；今天先控速，再看承接能否擴大。",
     "source": "manual_override",
-    "classifier_suggestion": "03"
+    "classifier_suggestion": "06"
   },
   "water": {
-    "level": 86.2,
-    "previous": 85.5,
-    "change": 0.7,
-    "direction": "rising",
-    "previous_trading_date": "2026-12-15",
-    "comparison_date": "2026-12-15",
+    "level": 80.2,
+    "previous": 86.2,
+    "change": -6.0,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-16",
+    "comparison_date": "2026-12-16",
     "comparison_is_provisional": false
   },
   "leader_policy": {
     "source": "morning_brief_editorial_policy",
-    "short_term_bias": "increase_exposure_allowed",
+    "short_term_bias": "cautious_review",
     "risk_posture": "balanced_cautious",
     "water_policy": {
-      "direction": "rising",
-      "change": 0.7,
-      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
+      "direction": "falling",
+      "change": -6.0,
+      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
     },
     "scenario_context": {
       "id": "03",
@@ -39,12 +39,12 @@
       "confidence": 1.0
     },
     "policy_focus": [
-      "先看加權能否站回35,000點；若僅期貨反彈、現貨仍在整數關卡下，不把結算行情當作止跌。",
-      "12月臺指期今天13:30停止交易；美國工業生產於台北今晚22:15公布。",
-      "台北09:53，加權34,927點、跌3.25%；12月臺指期34,908點、跌2.99%。",
-      "美國11月最終需求生產者物價月減0.1%，但服務價格月增0.5%。商品價格下滑，並不表示所有成本都在下降。"
+      "盯住38,000點：若台積電與中信金都能守住早盤漲幅，反彈才不只靠晶片。",
+      "今天台灣央行開會；今晚21:30公布美國進出口價格，明晨05:30聽美光法說。",
+      "台北09:32，加權38,108.39點、漲3.37%；1月臺指期38,182點、漲3.44%。",
+      "蘋果與美光宣布約85億美元的直接資金承諾，將在美國製造自研5G數據機使用的記憶體，預計2028年投產。這是長約，不是台灣記憶體廠本季的新增營收。"
     ],
-    "systemic_risk": "台股續挫，結算日留意波動",
+    "systemic_risk": "台股急彈，配置空間收窄",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
@@ -95,10 +95,10 @@
   },
   "editorial": {
     "state_label": "高位控速",
-    "summary": "方舟水位維持高檔並小升，但加權在昨日下跌後再跌逾3%，12月臺指期也走弱。配置空間未縮，結算日仍須放慢進場速度。"
+    "summary": "水位仍有80.2%，但單日下滑6.0個百分點。台股跟隨美國晶片股急彈，前一天上市外資只小幅買超；今天先控速，再看承接能否擴大。"
   },
   "source": {
-    "issue_file": "data/issues/20261216.json",
-    "generated_at": "2026-12-16T02:00:21+00:00"
+    "issue_file": "data/issues/20261217.json",
+    "generated_at": "2026-12-17T09:36:03+08:00"
   }
 }
