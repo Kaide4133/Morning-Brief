@@ -1,0 +1,394 @@
+{
+  "window": {
+    "start": "2026-12-17T13:30:00+08:00",
+    "cutoff": "2026-12-18T10:10:00+08:00",
+    "retrieved_at": "2026-12-18T02:13:11.306926+00:00",
+    "note": "事後數分鐘抓取；僅採截止前已完成日線。ETF網頁缺更新時間，不能證明10:10時全部可見。"
+  },
+  "news": [
+    {
+      "title": "ECB升息25基點",
+      "evidence_class": "official",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "published_date": "2026-12-17",
+      "scheduled_release_local": "2026-12-17T21:15:00+08:00",
+      "time_source": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "facts": {
+        "deposit_rate_pct": 2.75,
+        "main_refinancing_pct": 2.9,
+        "marginal_lending_pct": 3.15,
+        "change_bp": 25,
+        "effective_date": "2026-12-23",
+        "headline_inflation_projection_pct": {
+          "2026": 3.1,
+          "2027": 3.1,
+          "2028": 2.3,
+          "2029": 2.0
+        }
+      },
+      "inference": "全球融資條件未全面轉鬆，高估值科技股折現壓力仍在。",
+      "uncertainty": "不預先承諾利率路徑；非已確認停止升息。"
+    },
+    {
+      "title": "英央行5比4維持4%",
+      "evidence_class": "official",
+      "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-16",
+      "facts": {
+        "bank_rate_pct": 4.0,
+        "hold_votes": 5,
+        "hike_votes": 4,
+        "hike_voters_proposal_pct": 4.25,
+        "guidance": "a further increase as soon as February is possible"
+      },
+      "inference": "與ECB政策分歧，並非全球同步寬鬆訊號。",
+      "uncertainty": "原文只驗證日期，精確公布時刻未由官方頁核實。"
+    },
+    {
+      "title": "美國初領失業金降至18.1萬、續領上升",
+      "evidence_class": "official",
+      "source": "https://www.dol.gov/ui/data.pdf",
+      "published_at": "2026-12-17T08:30:00-05:00",
+      "published_taipei": "2026-12-17T21:30:00+08:00",
+      "facts": {
+        "initial_claims": {
+          "period_end": "2026-12-12",
+          "value": 181000,
+          "previous_period_end": "2026-12-05",
+          "previous_revised": 195000,
+          "previous_original": 193000
+        },
+        "continuing_claims": {
+          "period_end": "2026-12-05",
+          "value": 1683000,
+          "previous_period_end": "2026-11-28",
+          "previous_revised": 1653000
+        }
+      },
+      "inference": "初領偏強、續領上升為混合訊號，不宜單憑初領推斷勞動市場全面加速。",
+      "uncertainty": "初值可修訂。"
+    }
+  ],
+  "scheduled_events": [
+    {
+      "event": "日本央行政策決議",
+      "date": "2026-12-18",
+      "exact_local_time": null,
+      "source": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "official_time_text": "undecided",
+      "status": "截止前待公布",
+      "warning": "不得將媒體暫定11:00台北當成官方固定公布時間。"
+    },
+    {
+      "event": "美國Q3國際交易與國際投資部位",
+      "exact_local_time": "2026-12-18T21:30:00+08:00",
+      "source_time": "2026-12-18T08:30:00-05:00",
+      "sources": [
+        "https://www.bea.gov/news/schedule/",
+        "https://www.bea.gov/sites/default/files/2026-09/ita-iip226.pdf"
+      ],
+      "status": "待公布",
+      "warning": "11月PCE在12/23，不是12/18。"
+    }
+  ],
+  "cross_assets": [
+    {
+      "asset": "BTC-USD",
+      "evidence_class": "official_exchange_API",
+      "source": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-16T00:00:00Z&end=2026-12-18T00:00:00Z",
+      "columns": [
+        "start_unix_UTC",
+        "low",
+        "high",
+        "open",
+        "close",
+        "volume_base_asset"
+      ],
+      "raw_rows": [
+        [
+          1797465600,
+          43810.55,
+          46444.44,
+          43982.3,
+          44770.85,
+          15762.32288625
+        ],
+        [
+          1797379200,
+          42450,
+          45191.69,
+          44237.8,
+          43982.33,
+          20862.8411866
+        ]
+      ],
+      "dates_UTC": [
+        "2026-12-17",
+        "2026-12-16"
+      ],
+      "current_bar_end_taipei": "2026-12-18T08:00:00+08:00",
+      "close_change_pct": 1.7928,
+      "volume_change_pct": -24.4479,
+      "note": "UTC完整日線，僅Coinbase單所量，非全球成交量；不與美東16:00媒體報價混比。18日未完成日線已剔除。"
+    },
+    {
+      "asset": "ETH-USD",
+      "evidence_class": "official_exchange_API",
+      "source": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-12-16T00:00:00Z&end=2026-12-18T00:00:00Z",
+      "columns": [
+        "start_unix_UTC",
+        "low",
+        "high",
+        "open",
+        "close",
+        "volume_base_asset"
+      ],
+      "raw_rows": [
+        [
+          1797465600,
+          1353.88,
+          1506.6,
+          1359.04,
+          1435.58,
+          175557.85753263
+        ],
+        [
+          1797379200,
+          1302.68,
+          1412.82,
+          1379.03,
+          1358.7,
+          220397.67468945
+        ]
+      ],
+      "dates_UTC": [
+        "2026-12-17",
+        "2026-12-16"
+      ],
+      "current_bar_end_taipei": "2026-12-18T08:00:00+08:00",
+      "close_change_pct": 5.6583,
+      "volume_change_pct": -20.345,
+      "note": "UTC完整日線，僅Coinbase單所量，非全球成交量；不與美東16:00媒體報價混比。18日未完成日線已剔除。"
+    },
+    {
+      "asset": "US10Y",
+      "evidence_class": "official",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "unit": "percent par yield",
+      "raw_rows": [
+        {
+          "date": "2026-12-17",
+          "10Y": 4.99,
+          "2Y": 4.81
+        },
+        {
+          "date": "2026-12-16",
+          "10Y": 4.9,
+          "2Y": 4.71
+        }
+      ],
+      "change_bp": 9.0,
+      "volume": null,
+      "note": "財政部每日平價殖利率，不是特定券最後成交殖利率。"
+    },
+    {
+      "asset": "DXY",
+      "evidence_class": "secondary_approximate",
+      "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "source_published": "2026-12-17T22:18:00Z",
+      "observation_end": "2026-12-17T16:00:00-05:00",
+      "value": 106.04,
+      "reported_change_pct": -0.51,
+      "previous_comparable_close": null,
+      "volume": null,
+      "warning": "官方精確收盤未核實，勿反算前收冒稱原始值。"
+    },
+    {
+      "asset": "Gold COMEX December front month",
+      "evidence_class": "Dow_Jones_authorized_syndication",
+      "source": "https://www.morningstar.com/news/dow-jones/202612177397/comex-gold-settles-267-higher-at-371430-data-talk",
+      "source_published": "2026-12-17T18:52:00Z",
+      "trade_date": "2026-12-17",
+      "settlement_USD_per_oz": 3714.3,
+      "reported_change_USD": 96.5,
+      "reported_change_pct": 2.67,
+      "previous_raw_settlement": null,
+      "previous_implied_settlement": 3617.8,
+      "volume": null,
+      "warning": "12月近月期貨，不是現貨或主力2月合約。前結算僅算術推回，非獨立核對原始行。"
+    },
+    {
+      "asset": "Gold spot",
+      "evidence_class": "secondary_approximate",
+      "source": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17",
+      "source_published": "2026-12-17T22:18:00Z",
+      "observation_end": "2026-12-17T16:00:00-05:00",
+      "USD_per_oz": 3702,
+      "reported_change_pct": 1.1,
+      "volume": null,
+      "previous_raw_value": null
+    }
+  ],
+  "etf_flows": [
+    {
+      "asset": "BTC",
+      "source": "https://farside.co.uk/btc/",
+      "evidence_class": "specialist_aggregator_NOT_issuer_official",
+      "unit": "USD million",
+      "columns": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "TBIT",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
+      ],
+      "rows": [
+        {
+          "date": "2026-12-16",
+          "values": [
+            -120.8,
+            -137.9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -22.9,
+            0
+          ],
+          "sum_checked": -281.6,
+          "complete": true
+        },
+        {
+          "date": "2026-12-17",
+          "values": [
+            null,
+            -33,
+            -7.5,
+            0,
+            0,
+            0,
+            null,
+            null,
+            0,
+            2.6,
+            -62.1,
+            47
+          ],
+          "published_partial_total": -53,
+          "known_columns_sum_checked": -53.0,
+          "complete": false,
+          "missing": [
+            "IBIT",
+            "BRRR",
+            "HODL"
+          ],
+          "confirmed_daily_total": null
+        }
+      ],
+      "warning": "12/17為不完整已回報小計，不得寫成全日確定淨流向；null不是0。"
+    },
+    {
+      "asset": "ETH",
+      "source": "https://farside.co.uk/eth/",
+      "evidence_class": "specialist_aggregator_NOT_issuer_official",
+      "unit": "USD million",
+      "columns": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ],
+      "rows": [
+        {
+          "date": "2026-12-16",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -10.8,
+            -1.2
+          ],
+          "sum_checked": -12.0,
+          "complete": true
+        },
+        {
+          "date": "2026-12-17",
+          "values": [
+            null,
+            null,
+            0,
+            0,
+            0.1,
+            null,
+            null,
+            0,
+            0.6,
+            0,
+            0
+          ],
+          "published_partial_total": 0.7,
+          "known_columns_sum_checked": 0.7,
+          "complete": false,
+          "missing": [
+            "ETHA",
+            "ETHB",
+            "ETHV",
+            "QETH"
+          ],
+          "confirmed_daily_total": null
+        }
+      ],
+      "warning": "12/17為不完整已回報小計，不得寫成全日確定淨流向；null不是0。",
+      "cache_conflict": {
+        "other_url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+        "date": "2026-12-17",
+        "other_values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0,
+          0
+        ],
+        "other_partial_total": 0,
+        "resolution": "兩版均不完整，不混表。最後完整共識日12/16為-12.0百萬美元。"
+      }
+    }
+  ],
+  "gaps": [
+    "DXY與黃金未取得官方交易所同日價格／量表，僅保留清楚標示之媒體數值。",
+    "美元現貨指數、現貨黃金與10年期殖利率沒有可直接等同全市場資金流的集中成交量。",
+    "未核實美元／黃金／國債ETF申贖流量；不得以價格、成交量或殖利率反推淨流入。"
+  ],
+  "summary_zh": "ECB升息、英央行暫停但保留升息可能；美初領下降且續領增加。10Y官方日值4.90%升至4.99%。Coinbase BTC/ETH完整UTC日線價漲量縮，不能推論資金流入。12/17兩類ETF流量都不完整；最後完整12/16 BTC -281.6、ETH -12.0百萬美元。BOJ今日待決議但官方時間未定；BEA 21:30台北。"
+}

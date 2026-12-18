@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-18",
+  "valid_for_trading_date": "2026-12-18",
+  "data_as_of": "2026-12-18",
+  "stale": false,
+  "issue_no": 149,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "指數仍漲逾600點，但未守住39,000點；方舟水位由80.2%降至73.4%，配置空間收窄。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 73.4,
+    "previous": 80.2,
+    "change": -6.8,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-17",
+    "comparison_date": "2026-12-17",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "cautious_review",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "falling",
+      "change": -6.8,
+      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看台積電能否收復開盤價2,155元，再看指數回到39,000點後能否站穩。",
+      "若指數跌破早低38,698.98點，且廣達、緯穎也跌回開盤價下方，先降低追價風險。",
+      "台北10:13，加權指數報38,876.20點，漲608.97點（1.59%），較早盤高點回落532.84點。",
+      "台灣央行自今天起將重貼現率由2%調高至2.125%。自然人第2戶購屋貸款取消成數上限，仍不得有寬限期；實際可貸額度仍看銀行授信。"
+    ],
+    "systemic_risk": "美股波動降溫，美國長債殖利率卻接近5%。台股早盤漲幅收斂，留意權值股賣壓。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "指數仍漲逾600點，但未守住39,000點；方舟水位由80.2%降至73.4%，配置空間收窄。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261218.json",
+    "generated_at": "2026-12-18T10:20:44+08:00"
+  }
+}
