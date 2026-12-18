@@ -194,6 +194,12 @@
             <dt>錢往哪裡</dt>
             <dd>{{ capital_flow.reader.flow }}</dd>
           </div>
+          {%- if foreign_flow_reader %}
+          <div class="capital-flow-line">
+            <dt>外資期現貨</dt>
+            <dd>{{ foreign_flow_reader | e }}</dd>
+          </div>
+          {%- endif %}
           <div class="capital-flow-line">
             <dt>代表什麼</dt>
             <dd>{{ capital_flow.reader.meaning }}</dd>

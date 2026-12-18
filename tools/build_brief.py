@@ -8,6 +8,7 @@ import copy
 import csv
 import io
 import json
+import os
 import re
 import shutil
 import sys
@@ -16,6 +17,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+import foreign_flow
 from water_market import build_water_comparison
 from indicators import NAMES, load_store, latest_by_date, timestamp
 
@@ -410,7 +412,7 @@ def build_env() -> Environment:
 def render_brief(ctx: dict) -> str:
     env = build_env()
     tpl = env.get_template("morning-brief.html.j2")
-    return tpl.render(**ctx)
+    return tpl.render(**dict(ctx, foreign_flow_reader=foreign_flow.reader(ctx)))
 
 
 def validate_no_legacy_scenario_terms(html: str, *, output_name: str) -> None:
@@ -890,6 +892,10 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         path = files[-1]
 
+    issue = load_json(path)
+    if foreign_flow.required(issue) and not issue.get("capital_flow", {}).get("foreign_flow"):
+        if issue["date"] == datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat() and not os.environ.get("CI"):
+            foreign_flow.prepare(path)
     build_one(path)
     build_site_pages()
     return 0
