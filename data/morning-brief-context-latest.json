@@ -1,27 +1,27 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-18",
-  "valid_for_trading_date": "2026-12-18",
-  "data_as_of": "2026-12-18",
+  "date": "2026-12-21",
+  "valid_for_trading_date": "2026-12-21",
+  "data_as_of": "2026-12-21",
   "stale": false,
-  "issue_no": 149,
+  "issue_no": 150,
   "scenario": {
     "id": "03",
     "slug": "high-level-speed-control",
     "label": "高位控速",
     "confidence": 1.0,
-    "reason": "指數仍漲逾600點，但未守住39,000點；方舟水位由80.2%降至73.4%，配置空間收窄。",
+    "reason": "台股越過上週五高點，但方舟水位再降3.0個百分點。已有漲幅不代表可承擔更多風險。",
     "source": "manual_override",
     "classifier_suggestion": "06"
   },
   "water": {
-    "level": 73.4,
-    "previous": 80.2,
-    "change": -6.8,
+    "level": 70.4,
+    "previous": 73.4,
+    "change": -3.0,
     "direction": "falling",
-    "previous_trading_date": "2026-12-17",
-    "comparison_date": "2026-12-17",
+    "previous_trading_date": "2026-12-18",
+    "comparison_date": "2026-12-18",
     "comparison_is_provisional": false
   },
   "leader_policy": {
@@ -30,7 +30,7 @@
     "risk_posture": "balanced_cautious",
     "water_policy": {
       "direction": "falling",
-      "change": -6.8,
+      "change": -3.0,
       "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
     },
     "scenario_context": {
@@ -39,12 +39,12 @@
       "confidence": 1.0
     },
     "policy_focus": [
-      "先看台積電能否收復開盤價2,155元，再看指數回到39,000點後能否站穩。",
-      "若指數跌破早低38,698.98點，且廣達、緯穎也跌回開盤價下方，先降低追價風險。",
-      "台北10:13，加權指數報38,876.20點，漲608.97點（1.59%），較早盤高點回落532.84點。",
-      "台灣央行自今天起將重貼現率由2%調高至2.125%。自然人第2戶購屋貸款取消成數上限，仍不得有寬限期；實際可貸額度仍看銀行授信。"
+      "先看39,409點能否由壓力轉成支撐，再看台積電、廣達能否守住各自的開盤價。",
+      "若指數跌回39,409點下方，且台積電跌破2,160元，先停手；若連39,000點也失守，優先降低過熱部位。",
+      "台北10:18，加權指數報39,507.12點，上漲1,069.74點（2.78%），高出上週五高點98.08點。",
+      "美國新增出口管制實體清單，涉及台灣10家公司及2名個人。經濟部表示將查核出口資料並訪查，列名不等於已認定違反台灣法規。"
     ],
-    "systemic_risk": "美股波動降溫，美國長債殖利率卻接近5%。台股早盤漲幅收斂，留意權值股賣壓。",
+    "systemic_risk": "外資買進現貨，同時增加期貨淨空單。若台股重演上週五衝高回落，留意權值股賣壓。",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
@@ -95,10 +95,10 @@
   },
   "editorial": {
     "state_label": "高位控速",
-    "summary": "指數仍漲逾600點，但未守住39,000點；方舟水位由80.2%降至73.4%，配置空間收窄。"
+    "summary": "台股越過上週五高點，但方舟水位再降3.0個百分點。已有漲幅不代表可承擔更多風險。"
   },
   "source": {
-    "issue_file": "data/issues/20261218.json",
-    "generated_at": "2026-12-18T10:20:44+08:00"
+    "issue_file": "data/issues/20261221.json",
+    "generated_at": "2026-12-21T10:27:46+08:00"
   }
 }

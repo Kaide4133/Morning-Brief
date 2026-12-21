@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-21",
+  "valid_for_trading_date": "2026-12-21",
+  "data_as_of": "2026-12-21",
+  "stale": false,
+  "issue_no": 150,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "台股越過上週五高點，但方舟水位再降3.0個百分點。已有漲幅不代表可承擔更多風險。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 70.4,
+    "previous": 73.4,
+    "change": -3.0,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-18",
+    "comparison_date": "2026-12-18",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "cautious_review",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "falling",
+      "change": -3.0,
+      "interpretation": "水位下降，優先檢查調節與控速；佈局需小額且有回測/承接確認。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看39,409點能否由壓力轉成支撐，再看台積電、廣達能否守住各自的開盤價。",
+      "若指數跌回39,409點下方，且台積電跌破2,160元，先停手；若連39,000點也失守，優先降低過熱部位。",
+      "台北10:18，加權指數報39,507.12點，上漲1,069.74點（2.78%），高出上週五高點98.08點。",
+      "美國新增出口管制實體清單，涉及台灣10家公司及2名個人。經濟部表示將查核出口資料並訪查，列名不等於已認定違反台灣法規。"
+    ],
+    "systemic_risk": "外資買進現貨，同時增加期貨淨空單。若台股重演上週五衝高回落，留意權值股賣壓。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "台股越過上週五高點，但方舟水位再降3.0個百分點。已有漲幅不代表可承擔更多風險。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261221.json",
+    "generated_at": "2026-12-21T10:27:46+08:00"
+  }
+}

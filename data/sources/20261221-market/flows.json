@@ -1,0 +1,297 @@
+{
+  "cutoff": "2026-12-21T10:17:00+08:00",
+  "retrieved_at": "2026-12-21T10:19:42.489307+08:00",
+  "crypto": {
+    "BTC": {
+      "pair": "BTCUSDT",
+      "source": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1797819360000&limit=1",
+      "minute_open_taipei": "2026-12-21T10:16:00+08:00",
+      "close_usdt": "46187.83000000",
+      "minute_base_volume": "10.56217000",
+      "minute_quote_volume_usdt": "487638.89272320",
+      "volume_24h_through_taipei_10_00_base": "16124.15166000",
+      "volume_24h_through_taipei_10_00_usdt": "749286490.52637950",
+      "previous_24h_volume_usdt": "625807128.11093960",
+      "price_10_00_usdt": "46093.78000000",
+      "price_24h_before_10_00_usdt": "47002.31000000",
+      "hourly_source": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&endTime=1797818399999&limit=48"
+    },
+    "ETH": {
+      "pair": "ETHUSDT",
+      "source": "https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=1m&startTime=1797819360000&limit=1",
+      "minute_open_taipei": "2026-12-21T10:16:00+08:00",
+      "close_usdt": "1520.41000000",
+      "minute_base_volume": "81.23770000",
+      "minute_quote_volume_usdt": "123419.14540800",
+      "volume_24h_through_taipei_10_00_base": "240749.76690000",
+      "volume_24h_through_taipei_10_00_usdt": "371493379.21231200",
+      "previous_24h_volume_usdt": "373035362.95795400",
+      "price_10_00_usdt": "1519.28000000",
+      "price_24h_before_10_00_usdt": "1562.98000000",
+      "hourly_source": "https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=1h&endTime=1797818399999&limit=48"
+    },
+    "ETH_BTC_1016_derived": "0.03291797861038286492350907155",
+    "BTC_ETH_1016_derived": "30.37853605277523825810143317"
+  },
+  "macro": {
+    "dxy": {
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1m",
+      "bar_time_taipei": "2026-12-21T10:09:40+08:00",
+      "minute_close": 106.2770004272461,
+      "symbol": "DX-Y.NYB",
+      "name": "ICE US Dollar Index - Index - C",
+      "unit": "index",
+      "note": "Yahoo Finance minute bars; not official settlement"
+    },
+    "gold": {
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=5d&interval=1m",
+      "bar_time_taipei": "2026-12-21T10:09:39+08:00",
+      "minute_close": 3679.39990234375,
+      "symbol": "GC=F",
+      "name": "Gold Feb 27",
+      "unit": "USD/troy ounce futures",
+      "note": "Yahoo Finance minute bars; not official settlement"
+    },
+    "treasuries": {
+      "date": "2026-12-18",
+      "ten_year_percent": "4.98",
+      "two_year_percent": "4.81",
+      "ten_minus_two_bp": "17.00",
+      "source": "https://etfdb.com/fixed-income-content-hub/treasury-yields-snapshot-december-18-2026/",
+      "crosscheck_10y_tradeweb_ftse": {
+        "percent": "4.978",
+        "daily_change_bp": "+0.6",
+        "observation": "15:00 ET",
+        "source": "https://www.morningstar.com/news/dow-jones/202612186635/10-year-treasury-yield-rises-to-4978-this-week-data-talk"
+      },
+      "note": "Different yield sources/methods may give different daily changes; official Treasury API not verified."
+    },
+    "gold_spot_prior": {
+      "date": "2026-12-18",
+      "time": "17:30 ET",
+      "usd_oz": "3657.85",
+      "session_change_percent": "-1.00",
+      "source": "https://corgano.com/evening-market-recap-2026-12-18/",
+      "note": "Secondary site, spot proxy; not COMEX futures settlement."
+    }
+  },
+  "etf": {
+    "BTC": {
+      "source": "https://farside.co.uk/btc/",
+      "unit": "USD million",
+      "rows": [
+        {
+          "date": "2026-12-14",
+          "fund_flows_usd_m": {
+            "IBIT": "-153.9",
+            "FBTC": "-115.4",
+            "BITB": "-3.3",
+            "TBIT": "-4.2",
+            "BTCO": "0",
+            "EZBC": "0",
+            "BRRR": "0",
+            "HODL": "0",
+            "BTCW": "0",
+            "MSBT": "-5.6",
+            "GBTC": "-48.0",
+            "BTC": "37.2"
+          },
+          "reported_total_usd_m": "-293.2",
+          "column_sum_usd_m": "-293.2",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-15",
+          "fund_flows_usd_m": {
+            "IBIT": "-140.7",
+            "FBTC": "-111.4",
+            "BITB": "0",
+            "TBIT": "0",
+            "BTCO": "0",
+            "EZBC": "0",
+            "BRRR": "0",
+            "HODL": "1.3",
+            "BTCW": "0",
+            "MSBT": "0",
+            "GBTC": "0",
+            "BTC": "0"
+          },
+          "reported_total_usd_m": "-250.8",
+          "column_sum_usd_m": "-250.8",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-16",
+          "fund_flows_usd_m": {
+            "IBIT": "-120.8",
+            "FBTC": "-137.9",
+            "BITB": "0",
+            "TBIT": "0",
+            "BTCO": "0",
+            "EZBC": "0",
+            "BRRR": "0",
+            "HODL": "0",
+            "BTCW": "0",
+            "MSBT": "0",
+            "GBTC": "-22.9",
+            "BTC": "0"
+          },
+          "reported_total_usd_m": "-281.6",
+          "column_sum_usd_m": "-281.6",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-17",
+          "fund_flows_usd_m": {
+            "IBIT": "-36.4",
+            "FBTC": "-33.0",
+            "BITB": "-7.5",
+            "TBIT": "0",
+            "BTCO": "0",
+            "EZBC": "0",
+            "BRRR": "0",
+            "HODL": "0",
+            "BTCW": "0",
+            "MSBT": "2.6",
+            "GBTC": "-62.1",
+            "BTC": "47.0"
+          },
+          "reported_total_usd_m": "-89.4",
+          "column_sum_usd_m": "-89.4",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-18",
+          "fund_flows_usd_m": {
+            "IBIT": "18.6",
+            "FBTC": "3.0",
+            "BITB": "0",
+            "TBIT": "0",
+            "BTCO": "0",
+            "EZBC": "0",
+            "BRRR": "2.3",
+            "HODL": "1.9",
+            "BTCW": "-13.2",
+            "MSBT": "0",
+            "GBTC": "0",
+            "BTC": "0"
+          },
+          "reported_total_usd_m": "12.6",
+          "column_sum_usd_m": "12.6",
+          "reconciles": true
+        }
+      ],
+      "week_total_usd_m": "-902.4",
+      "method": "Current Farside table, web extraction; daily sums checked against displayed column values."
+    },
+    "ETH": {
+      "source": "https://farside.co.uk/eth/",
+      "unit": "USD million",
+      "rows": [
+        {
+          "date": "2026-12-14",
+          "fund_flows_usd_m": {
+            "ETHA": "0",
+            "ETHB": "-9.6",
+            "FETH": "-12.2",
+            "ETHW": "0",
+            "TETH": "-0.5",
+            "ETHV": "-1.0",
+            "QETH": "0",
+            "EZET": "0",
+            "MSSE": "0",
+            "ETHE": "-9.5",
+            "ETH": "-13.7"
+          },
+          "reported_total_usd_m": "-46.5",
+          "column_sum_usd_m": "-46.5",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-15",
+          "fund_flows_usd_m": {
+            "ETHA": "14.0",
+            "ETHB": "0",
+            "FETH": "0",
+            "ETHW": "0",
+            "TETH": "0",
+            "ETHV": "0",
+            "QETH": "0",
+            "EZET": "0",
+            "MSSE": "0",
+            "ETHE": "0",
+            "ETH": "0"
+          },
+          "reported_total_usd_m": "14.0",
+          "column_sum_usd_m": "14.0",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-16",
+          "fund_flows_usd_m": {
+            "ETHA": "0",
+            "ETHB": "0",
+            "FETH": "0",
+            "ETHW": "0",
+            "TETH": "0",
+            "ETHV": "0",
+            "QETH": "0",
+            "EZET": "0",
+            "MSSE": "0",
+            "ETHE": "-10.8",
+            "ETH": "-1.2"
+          },
+          "reported_total_usd_m": "-12.0",
+          "column_sum_usd_m": "-12.0",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-17",
+          "fund_flows_usd_m": {
+            "ETHA": "48.5",
+            "ETHB": "0",
+            "FETH": "0",
+            "ETHW": "0",
+            "TETH": "0.1",
+            "ETHV": "0",
+            "QETH": "0",
+            "EZET": "0",
+            "MSSE": "0.6",
+            "ETHE": "0",
+            "ETH": "0"
+          },
+          "reported_total_usd_m": "49.2",
+          "column_sum_usd_m": "49.2",
+          "reconciles": true
+        },
+        {
+          "date": "2026-12-18",
+          "fund_flows_usd_m": {
+            "ETHA": "37.9",
+            "ETHB": "0",
+            "FETH": "-4.5",
+            "ETHW": "0",
+            "TETH": "0",
+            "ETHV": "0",
+            "QETH": "0",
+            "EZET": "0",
+            "MSSE": "0",
+            "ETHE": "9.6",
+            "ETH": "0"
+          },
+          "reported_total_usd_m": "43.0",
+          "column_sum_usd_m": "43.0",
+          "reconciles": true
+        }
+      ],
+      "week_total_usd_m": "47.7",
+      "method": "Current Farside table, web extraction; daily sums checked against displayed column values."
+    }
+  },
+  "limitations": [
+    "Farside 表於擷取當時所見，歷史列的發布時間無法證明早於10:17；數字可能被追溯修訂。",
+    "BTC/ETH 為 Binance 單一交易所 USDT 交易對；非全球總量；24小時成交量截止10:00而非10:17。",
+    "美國財政部公債利率 API 未核得；不可把^TNX 12/17資料冒充12/18。",
+    "Farside 原站直連程式解析失敗；改由 web_extract 擷取目前表格並逐欄核算。Yahoo 金、美元最後資料時間並非10:16完整分鐘，為來源回傳的較早時間，不與幣價同步。"
+  ]
+}
