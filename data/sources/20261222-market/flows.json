@@ -1,0 +1,714 @@
+{
+  "us_etfs": [
+    {
+      "symbol": "SPY",
+      "previous_date": "2026-12-18",
+      "date": "2026-12-21",
+      "previous_close": 727.39,
+      "close": 731.48,
+      "price_change_pct": 0.5622843316515302,
+      "previous_volume_shares": 101620700,
+      "volume_shares": 49000745,
+      "volume_change_pct": -51.78074447430494,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=1d",
+      "regularMarketTime_utc": "2026-12-21T21:00:00+00:00",
+      "method": "Prior close from daily chart; Dec21 close and volume from regularMarketPrice/regularMarketVolume; daily close null, meta timestamp confirms regular session end."
+    },
+    {
+      "symbol": "GLD",
+      "previous_date": "2026-12-18",
+      "date": "2026-12-21",
+      "previous_close": 333.99,
+      "close": 331.29,
+      "price_change_pct": -0.808407437348424,
+      "previous_volume_shares": 9587600,
+      "volume_shares": 7208828,
+      "volume_change_pct": -24.810922441486916,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=5d&interval=1d",
+      "regularMarketTime_utc": "2026-12-21T21:00:00+00:00",
+      "method": "Prior close from daily chart; Dec21 close and volume from regularMarketPrice/regularMarketVolume; daily close null, meta timestamp confirms regular session end."
+    },
+    {
+      "symbol": "TLT",
+      "previous_date": "2026-12-18",
+      "date": "2026-12-21",
+      "previous_close": 80.34,
+      "close": 79.98,
+      "price_change_pct": -0.44809559372666063,
+      "previous_volume_shares": 31401400,
+      "volume_shares": 30065686,
+      "volume_change_pct": -4.253676587668065,
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=5d&interval=1d",
+      "regularMarketTime_utc": "2026-12-21T21:00:00+00:00",
+      "method": "Prior close from daily chart; Dec21 close and volume from regularMarketPrice/regularMarketVolume; daily close null, meta timestamp confirms regular session end."
+    }
+  ],
+  "farside": {
+    "units": "USD million",
+    "BTC": {
+      "2026-12-17": {
+        "complete": true,
+        "total": -89.4,
+        "raw_cells": [
+          -36.4,
+          -33,
+          -7.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2.6,
+          -62.1,
+          47
+        ]
+      },
+      "2026-12-18": {
+        "complete": true,
+        "total": 12.6,
+        "raw_cells": [
+          18.6,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2.3,
+          1.9,
+          -13.2,
+          0,
+          0,
+          0
+        ]
+      },
+      "2026-12-21": {
+        "complete": false,
+        "partial_total": 9.7
+      }
+    },
+    "ETH": {
+      "2026-12-17": {
+        "complete": true,
+        "total": 49.2,
+        "raw_cells": [
+          48.5,
+          0,
+          0,
+          0,
+          0.1,
+          0,
+          0,
+          0,
+          0.6,
+          0,
+          0
+        ]
+      },
+      "2026-12-18": {
+        "complete": true,
+        "total": 43,
+        "raw_cells": [
+          37.9,
+          0,
+          -4.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9.6,
+          0
+        ]
+      },
+      "2026-12-21": {
+        "complete": false,
+        "partial_total": 6.2
+      }
+    },
+    "urls": [
+      "https://farside.co.uk/btc/",
+      "https://farside.co.uk/eth/"
+    ],
+    "note": "Dec21 has dash/missing issuers, not a complete flow day."
+  },
+  "gold_holdings": {
+    "source_url": "https://api.spdrgoldshares.com/api/v1/historical-archive?product=gld&exchange=NYSE&lang=en",
+    "latest_date": "18-Dec-2026",
+    "prior_date": "17-Dec-2026",
+    "latest_tonnes": 1039.2,
+    "prior_tonnes": 1024.96,
+    "change_tonnes": 14.24000000000001,
+    "latest_ounces": 33411475.79,
+    "note": "Official GLD archive latest is Dec18, not Dec21. Holdings change is not a dollar flow. Official Dec18 share volume differs from Yahoo."
+  },
+  "treasury_yields": {
+    "official_fred_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2,DGS10,DGS30&cosd=2026-12-17&coed=2026-12-21",
+    "official_latest_rows": [
+      {
+        "observation_date": "2026-12-15",
+        "DGS2": "",
+        "DGS10": "4.84",
+        "DGS30": "5.24"
+      },
+      {
+        "observation_date": "2026-12-16",
+        "DGS2": "",
+        "DGS10": "4.90",
+        "DGS30": "5.30"
+      },
+      {
+        "observation_date": "2026-12-17",
+        "DGS2": "4.81",
+        "DGS10": "4.99",
+        "DGS30": "5.38"
+      },
+      {
+        "observation_date": "2026-12-18",
+        "DGS2": "4.81",
+        "DGS10": "4.98",
+        "DGS30": "5.37"
+      }
+    ],
+    "yahoo_comparison": [
+      {
+        "symbol": "^FVX",
+        "previous_yield_percent": 4.817999839782715,
+        "yield_percent": 4.854000091552734,
+        "change_basis_points": 3.600025177001953,
+        "date": "2026-12-21",
+        "previous_date": "2026-12-18",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/^FVX?period1=1797465600&period2=1797984000&interval=1d",
+        "note": "Yahoo index closes; not Treasury daily par yields; daily timestamps are session anchors."
+      },
+      {
+        "symbol": "^TNX",
+        "previous_yield_percent": 4.979000091552734,
+        "yield_percent": 5.009999752044678,
+        "change_basis_points": 3.099966049194336,
+        "date": "2026-12-21",
+        "previous_date": "2026-12-18",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/^TNX?period1=1797465600&period2=1797984000&interval=1d",
+        "note": "Yahoo index closes; not Treasury daily par yields; daily timestamps are session anchors."
+      },
+      {
+        "symbol": "^TYX",
+        "previous_yield_percent": 5.372000217437744,
+        "yield_percent": 5.39900016784668,
+        "change_basis_points": 2.6999950408935547,
+        "date": "2026-12-21",
+        "previous_date": "2026-12-18",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/^TYX?period1=1797465600&period2=1797984000&interval=1d",
+        "note": "Yahoo index closes; not Treasury daily par yields; daily timestamps are session anchors."
+      }
+    ]
+  },
+  "crypto": {
+    "venue": "Coinbase Exchange USD spot",
+    "hourly_cutoff_utc": "2026-12-22T01:00:00Z",
+    "rows": [
+      {
+        "asset": "BTC",
+        "price_usd": 44972.17,
+        "start_price_usd": 45958.34,
+        "return_24h_pct": -2.145791166521671,
+        "volume_24h_base_units": 11601.28654239,
+        "volume_note": "Coinbase exchange only, base BTC or ETH, sum of 24 complete 1h bars, not global USD volume",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-21T01:00:00Z&end=2026-12-22T01:00:00Z",
+        "raw_bars": [
+          [
+            1797814800,
+            45730.9,
+            46099.56,
+            45958.34,
+            46060.66,
+            326.27786939
+          ],
+          [
+            1797818400,
+            45497.79,
+            46186.46,
+            46060.65,
+            45599.71,
+            716.39357688
+          ],
+          [
+            1797822000,
+            45482.55,
+            45781.56,
+            45600.02,
+            45542.79,
+            284.78556662
+          ],
+          [
+            1797825600,
+            45372.4,
+            45688.79,
+            45541.79,
+            45646.52,
+            419.32216886
+          ],
+          [
+            1797829200,
+            45491.24,
+            45780.56,
+            45646.53,
+            45731.37,
+            222.77314827
+          ],
+          [
+            1797832800,
+            45631.52,
+            46017.94,
+            45731.37,
+            45824.74,
+            233.52059068
+          ],
+          [
+            1797836400,
+            45770.86,
+            46045.95,
+            45823.4,
+            45938.1,
+            152.11853747
+          ],
+          [
+            1797840000,
+            45225,
+            45940.99,
+            45938.11,
+            45259.46,
+            416.7204066
+          ],
+          [
+            1797843600,
+            45258.79,
+            45436.86,
+            45259.51,
+            45292.25,
+            344.60769879
+          ],
+          [
+            1797847200,
+            45054.4,
+            45327.24,
+            45292.26,
+            45078.41,
+            379.55382394
+          ],
+          [
+            1797850800,
+            44867.39,
+            45237.52,
+            45078.4,
+            45119.86,
+            426.98077857
+          ],
+          [
+            1797854400,
+            44924.45,
+            45133.38,
+            45119.85,
+            45019.83,
+            324.07532001
+          ],
+          [
+            1797858000,
+            44884.59,
+            45147.34,
+            45019.83,
+            45121.23,
+            565.95510119
+          ],
+          [
+            1797861600,
+            44604.86,
+            45331.12,
+            45121.22,
+            45007.89,
+            1308.62049048
+          ],
+          [
+            1797865200,
+            44895.4,
+            45251.74,
+            45012.91,
+            45133.22,
+            795.42374724
+          ],
+          [
+            1797868800,
+            44908.7,
+            45429.25,
+            45133.58,
+            45184.85,
+            791.72809546
+          ],
+          [
+            1797872400,
+            44773.07,
+            45216.77,
+            45184.86,
+            44814.43,
+            613.08300826
+          ],
+          [
+            1797876000,
+            44701.62,
+            44869.86,
+            44814.43,
+            44777.08,
+            399.77229012
+          ],
+          [
+            1797879600,
+            44650,
+            44849.99,
+            44777.08,
+            44764.09,
+            485.08047912
+          ],
+          [
+            1797883200,
+            44424.52,
+            44791.89,
+            44764.09,
+            44637.84,
+            790.72521657
+          ],
+          [
+            1797886800,
+            44616.68,
+            44902.86,
+            44652.61,
+            44871.74,
+            489.37894948
+          ],
+          [
+            1797890400,
+            44861,
+            45152,
+            44871.74,
+            45073.14,
+            516.4385354
+          ],
+          [
+            1797894000,
+            44802.4,
+            45072.22,
+            45072.22,
+            44995.99,
+            342.31078898
+          ],
+          [
+            1797897600,
+            44904.41,
+            45122.43,
+            44995.98,
+            44972.17,
+            255.64035401
+          ]
+        ]
+      },
+      {
+        "asset": "ETH",
+        "price_usd": 1483.14,
+        "start_price_usd": 1522.32,
+        "return_24h_pct": -2.5737032949708194,
+        "volume_24h_base_units": 134488.64878689,
+        "volume_note": "Coinbase exchange only, base BTC or ETH, sum of 24 complete 1h bars, not global USD volume",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2026-12-21T01:00:00Z&end=2026-12-22T01:00:00Z",
+        "raw_bars": [
+          [
+            1797814800,
+            1510.18,
+            1523.73,
+            1522.32,
+            1518.27,
+            4910.88115334
+          ],
+          [
+            1797818400,
+            1492,
+            1520.7,
+            1518.06,
+            1497.34,
+            10173.52673225
+          ],
+          [
+            1797822000,
+            1495.11,
+            1511.44,
+            1497.22,
+            1503.55,
+            3781.94251936
+          ],
+          [
+            1797825600,
+            1500.34,
+            1509.97,
+            1503.3,
+            1508.86,
+            1887.51966924
+          ],
+          [
+            1797829200,
+            1503.71,
+            1514.96,
+            1508.76,
+            1512.84,
+            3474.61966918
+          ],
+          [
+            1797832800,
+            1508.78,
+            1525.12,
+            1512.81,
+            1517.38,
+            3309.41473937
+          ],
+          [
+            1797836400,
+            1516.39,
+            1523.54,
+            1517.65,
+            1522.81,
+            1971.57943772
+          ],
+          [
+            1797840000,
+            1487.6,
+            1523.09,
+            1522.72,
+            1488.99,
+            11106.05459495
+          ],
+          [
+            1797843600,
+            1488.54,
+            1498.48,
+            1489.2,
+            1495.81,
+            6514.10009503
+          ],
+          [
+            1797847200,
+            1488.2,
+            1497.35,
+            1495.87,
+            1490.93,
+            2535.686643
+          ],
+          [
+            1797850800,
+            1481.52,
+            1497.18,
+            1490.89,
+            1495.46,
+            10024.88103709
+          ],
+          [
+            1797854400,
+            1485.61,
+            1496,
+            1495.34,
+            1485.84,
+            4111.41832792
+          ],
+          [
+            1797858000,
+            1478.2,
+            1491.94,
+            1486.15,
+            1490.24,
+            8077.12883663
+          ],
+          [
+            1797861600,
+            1467.96,
+            1494,
+            1490.56,
+            1477.76,
+            11257.22909438
+          ],
+          [
+            1797865200,
+            1472.82,
+            1483.55,
+            1477.68,
+            1479.92,
+            7127.96366554
+          ],
+          [
+            1797868800,
+            1475.3,
+            1487.66,
+            1480.11,
+            1482.74,
+            6616.04570034
+          ],
+          [
+            1797872400,
+            1474.42,
+            1485.46,
+            1482.91,
+            1477.9,
+            5466.08767469
+          ],
+          [
+            1797876000,
+            1473,
+            1481.85,
+            1477.83,
+            1473.1,
+            3373.03895072
+          ],
+          [
+            1797879600,
+            1471.08,
+            1479.88,
+            1473.27,
+            1477.03,
+            3232.19366042
+          ],
+          [
+            1797883200,
+            1457,
+            1477.5,
+            1476.8,
+            1469.57,
+            10847.90448376
+          ],
+          [
+            1797886800,
+            1468.28,
+            1477.67,
+            1469.72,
+            1475.48,
+            4106.59775553
+          ],
+          [
+            1797890400,
+            1474.8,
+            1494.04,
+            1475.56,
+            1483.05,
+            4984.25021002
+          ],
+          [
+            1797894000,
+            1477,
+            1487.54,
+            1482.8,
+            1485.79,
+            3417.85447915
+          ],
+          [
+            1797897600,
+            1480.94,
+            1488.89,
+            1485.32,
+            1483.14,
+            2180.72965726
+          ]
+        ]
+      }
+    ],
+    "daily_rows": [
+      {
+        "asset": "btc",
+        "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-18T00:00:00Z&end=2026-12-22T00:00:00Z",
+        "raw_rows": [
+          {
+            "start_utc": "2026-12-21T00:00:00+00:00",
+            "close_usd": 44995.99,
+            "volume_base_units": 11682.122507
+          },
+          {
+            "start_utc": "2026-12-18T00:00:00+00:00",
+            "close_usd": 45696.65,
+            "volume_base_units": 13569.0496407
+          }
+        ]
+      },
+      {
+        "asset": "eth",
+        "source_url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-12-18T00:00:00Z&end=2026-12-22T00:00:00Z",
+        "raw_rows": [
+          {
+            "start_utc": "2026-12-21T00:00:00+00:00",
+            "close_usd": 1485.79,
+            "volume_base_units": 135788.67905748
+          },
+          {
+            "start_utc": "2026-12-18T00:00:00+00:00",
+            "close_usd": 1514.88,
+            "volume_base_units": 164790.93284816
+          }
+        ]
+      }
+    ],
+    "eth_btc_ratio": 0.0329790623845814,
+    "btc_eth_ratio": 30.322268969888206
+  },
+  "derivatives": {
+    "funding_snapshot": [
+      {
+        "symbol": "BTCUSDT",
+        "markPrice": "44929.08401449",
+        "indexPrice": "44937.89173913",
+        "estimatedSettlePrice": "44973.04653370",
+        "lastFundingRate": "0.00001794",
+        "interestRate": "0.00010000",
+        "nextFundingTime": 1797926400000,
+        "time": 1797902124002
+      },
+      {
+        "symbol": "ETHUSDT",
+        "markPrice": "1481.47662791",
+        "indexPrice": "1482.05325581",
+        "estimatedSettlePrice": "1483.64711835",
+        "lastFundingRate": "-0.00000269",
+        "interestRate": "0.00010000",
+        "nextFundingTime": 1797926400000,
+        "time": 1797902124002
+      }
+    ],
+    "source_url": "https://fapi.binance.com/fapi/v1/premiumIndex",
+    "open_interest": [
+      {
+        "instrument": "btc_oi",
+        "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
+        "http_status": 200,
+        "content_type": "application/json",
+        "raw_path": "/Users/kaide/.hermes/cache/scratch/dec22flow_btc_oi.raw",
+        "retrieved_at_utc": "2026-12-22T01:16:04.870308+00:00",
+        "data": {
+          "symbol": "BTCUSDT",
+          "openInterest": "116890.065",
+          "time": 1797902163237
+        }
+      },
+      {
+        "instrument": "eth_oi",
+        "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=ETHUSDT",
+        "http_status": 200,
+        "content_type": "application/json",
+        "raw_path": "/Users/kaide/.hermes/cache/scratch/dec22flow_eth_oi.raw",
+        "retrieved_at_utc": "2026-12-22T01:16:04.871873+00:00",
+        "data": {
+          "symbol": "ETHUSDT",
+          "openInterest": "2769400.021",
+          "time": 1797902160508
+        }
+      }
+    ],
+    "note": "Binance USD-M only; lastFundingRate is source snapshot field, not projected annualized rate. OI snapshots are asynchronously timestamped and no OI change inferred."
+  },
+  "dxy": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1797465600&period2=1797984000&interval=1d",
+    "ts": 1797901501,
+    "value": 106.195
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-22",
+  "valid_for_trading_date": "2026-12-22",
+  "data_as_of": "2026-12-22",
+  "stale": false,
+  "issue_no": 151,
+  "scenario": {
+    "id": "04",
+    "slug": "rotation-switching",
+    "label": "輪動換手",
+    "confidence": 1.0,
+    "reason": "台積電走弱，廣達與緯創小漲，智易和中磊漲近一成。方舟水位下降1.6個百分點，強勢股集中在少數族群。",
+    "source": "manual_override",
+    "classifier_suggestion": "05"
+  },
+  "water": {
+    "level": 68.8,
+    "previous": 70.4,
+    "change": -1.6,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-21",
+    "comparison_date": "2026-12-21",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "defensive_hold_review",
+    "risk_posture": "selective",
+    "water_policy": {
+      "direction": "falling",
+      "change": -1.6,
+      "interpretation": "目前不允許新增曝險；維持防禦檢查，等待水位、價格與情境重新確認。"
+    },
+    "scenario_context": {
+      "id": "04",
+      "label": "輪動換手",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看台積電能否收復開盤價2,165元，再看指數能否站回39,409點。若只有少數網通股上漲，不追高。",
+      "若指數再跌破39,000點，台積電也跌破早盤低點2,155元，先降低過熱部位，保留現金。",
+      "台北09:16，加權指數報39,230.71點，下跌289.98點（0.73%），早盤最低38,999.05點。",
+      "美國眾議院通過《Overwatch Act》，參議院先前已通過，下一步送交總統。法案涉及先進晶片出口的國會審查，不能當成新的出貨禁令已經生效。"
+    ],
+    "systemic_risk": "外資連兩個交易日買超上市現貨，臺指期淨空單也連兩日增加。若台積電續弱，留意指數再測早盤低點。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "selective",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "rotate_after_confirmation",
+    "trim": {
+      "allowed": true,
+      "mode": "rotate_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "rotate_after_confirmation",
+      "conditions": [
+        "wait_for_relative_strength_confirmation"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_confirmation",
+      "conditions": [
+        "rotation_confirms",
+        "no_new_low"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "輪動換手",
+    "summary": "台積電走弱，廣達與緯創小漲，智易和中磊漲近一成。方舟水位下降1.6個百分點，強勢股集中在少數族群。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261222.json",
+    "generated_at": "2026-12-22T09:24:27+08:00"
+  }
+}
