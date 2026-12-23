@@ -1,0 +1,98 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-23",
+  "valid_for_trading_date": "2026-12-23",
+  "data_as_of": "2026-12-23",
+  "stale": false,
+  "issue_no": 152,
+  "scenario": {
+    "id": "06",
+    "slug": "risk-contraction",
+    "label": "風險收縮",
+    "confidence": 1.0,
+    "reason": "指數跌破昨日低點與38,000點，台積電、聯發科同步走弱，方舟水位再降1.1個百分點。",
+    "source": "manual_override",
+    "classifier_suggestion": "06"
+  },
+  "water": {
+    "level": 67.7,
+    "previous": 68.8,
+    "change": -1.1,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-22",
+    "comparison_date": "2026-12-22",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "reduce_risk_review",
+    "risk_posture": "risk_off",
+    "water_policy": {
+      "direction": "falling",
+      "change": -1.1,
+      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+    },
+    "scenario_context": {
+      "id": "06",
+      "label": "風險收縮",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看指數能否站回38,000點，再看台積電能否收復開盤價2,125元。若只見金融股撐盤，不急著擴大部位。",
+      "若反彈未能站回38,000點，隨後又跌破37,830.77點，優先調節過熱部位，保留現金。",
+      "台北09:42，加權指數報37,852.55點，跌814.94點（2.11%），距早盤低點37,830.77點僅約22點。",
+      "路透報導，美國國會通過先進晶片出口限制法案。對台灣供應鏈而言，先看法案是否生效，再看受限晶片型號及出貨地區。不能把立法進度直接換算成台積電或伺服器廠的訂單損失。"
+    ],
+    "systemic_risk": "外資昨天賣超台股，台幣走貶。今天若大型電子股繼續破底，金融股單獨走強很難穩住指數。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "risk_off",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "reduce_exposure",
+    "trim": {
+      "allowed": true,
+      "mode": "reduce_exposure",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "disabled",
+      "conditions": [
+        "risk_off_no_new_exposure"
+      ]
+    },
+    "rebuy": {
+      "allowed": false,
+      "mode": "disabled_until_stabilized",
+      "conditions": [
+        "risk_bias_improves",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "風險收縮",
+    "summary": "指數跌破昨日低點與38,000點，台積電、聯發科同步走弱，方舟水位再降1.1個百分點。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261223.json",
+    "generated_at": "2026-12-23T09:50:15+08:00"
+  }
+}

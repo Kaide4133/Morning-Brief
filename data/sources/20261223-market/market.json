@@ -1,0 +1,558 @@
+{
+  "rows": [
+    {
+      "symbol": "TAIEX",
+      "value": "37860.99",
+      "prior": "38667.49",
+      "change": "-806.50",
+      "change_pct": "-2.085731450373427393399468130",
+      "as_of": "2026-12-23T09:42:15+08:00",
+      "prior_date": "2026-12-22",
+      "source_url": "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw&json=1&delay=0",
+      "retrieved_at": "2026-12-23T09:43:04.379354+08:00",
+      "source_row": {
+        "@": "t00.tw",
+        "pid": "2.tse.tw|508",
+        "^": "20261223",
+        "key": "tse_t00.tw_20261223",
+        "#": "2.tse.tw|508",
+        "c": "t00",
+        "d": "20261223",
+        "%": "09:42:15",
+        "ch": "t00.tw",
+        "tlong": "1797990135000",
+        "h": "38658.49",
+        "i": "tidx.tw",
+        "it": "t",
+        "l": "37830.77",
+        "m": "3653751",
+        "n": "發行量加權股價指數",
+        "o": "38658.49",
+        "r": "868201",
+        "ex": "tse",
+        "t": "09:42:15",
+        "y": "38667.49",
+        "z": "37860.99"
+      },
+      "status": "official MIS latest quote"
+    },
+    {
+      "symbol": "TXFA7-F",
+      "value": "38109.00",
+      "prior": "38926.00",
+      "change": "-817.00",
+      "change_pct": "-2.098854236243127986435801260",
+      "contract": "2027-01",
+      "exchange_name": "臺指期017",
+      "as_of": "2026-12-23T09:42:09+08:00",
+      "prior_date": "2026-12-22",
+      "prior_kind": "official CRefPrice; not asserted as previous last trade",
+      "source_url": "https://mis.taifex.com.tw/futures/api/getQuoteList",
+      "request_body": {
+        "MarketType": "0",
+        "SymbolType": "F",
+        "KindID": "1",
+        "CID": "",
+        "ExpireMonth": ""
+      },
+      "retrieved_at": "2026-12-23T09:42:18.173806+08:00",
+      "source_row": {
+        "CAmpRate": "2.65",
+        "CAskPrice1": "38110.00",
+        "CAskSize1": "2",
+        "CBestAskPrice": "38110.00",
+        "CBestAskSize": "2",
+        "CBestBidPrice": "38100.00",
+        "CBestBidSize": "1",
+        "CBidPrice1": "38100.00",
+        "CBidSize1": "1",
+        "CCeilPrice": "42818.00",
+        "CDate": "20261223",
+        "CDiff": "-817.00",
+        "CDiffRate": "-2.10",
+        "CFloorPrice": "35034.00",
+        "CHighPrice": "39094.00",
+        "CLastPrice": "38109.00",
+        "CLowPrice": "38063.00",
+        "COpenPrice": "38926.00",
+        "CRefPrice": "38926.00",
+        "CTestPrice": "38760.00",
+        "CTestTime": "084455",
+        "CTestVolume": "137",
+        "CTime": "094209",
+        "CTotalVolume": "20818",
+        "DispCName": "臺指期017",
+        "DispEName": "TX017",
+        "OpenInterest": "",
+        "SettlementPrice": "",
+        "SpotID": "",
+        "Status": "",
+        "SymbolID": "TXFA7-F",
+        "dispCName": "臺指期017",
+        "dispEName": "TX017",
+        "openInterest": "",
+        "settlementPrice": "",
+        "spotID": "",
+        "status": "",
+        "symbolID": "TXFA7-F"
+      },
+      "status": "official MIS regular-session latest quote"
+    },
+    {
+      "symbol": "^SOX",
+      "value": "9662.635",
+      "prior": "10125.62",
+      "change": "-462.985",
+      "change_pct": "-4.572411368390281286479247690",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T17:15:59-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.088449+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          10125.6201171875,
+          9662.634765625
+        ],
+        "regularMarketPrice": 9662.635,
+        "regularMarketTime": 1797977759,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "^NDX",
+      "value": "27528.256",
+      "prior": "27897.92",
+      "change": "-369.664",
+      "change_pct": "-1.325059359264059829550016630",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T17:15:59-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.094731+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          27897.919921875,
+          27528.255859375
+        ],
+        "regularMarketPrice": 27528.256,
+        "regularMarketTime": 1797977759,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "^IXIC",
+      "value": "24745.98",
+      "prior": "25017.28",
+      "change": "-271.30",
+      "change_pct": "-1.084450427864260223333631790",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T17:15:59-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.083551+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          25017.279296875,
+          24745.98046875
+        ],
+        "regularMarketPrice": 24745.98,
+        "regularMarketTime": 1797977759,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "^GSPC",
+      "value": "7318.07",
+      "prior": "7349.16",
+      "change": "-31.09",
+      "change_pct": "-0.4230415448840411693309167300",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:36:55-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "retrieved_at": "2026-12-23T09:42:48.087920+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          7349.16015625,
+          7318.06982421875
+        ],
+        "regularMarketPrice": 7318.07,
+        "regularMarketTime": 1797975415,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "^DJI",
+      "value": "49781.23",
+      "prior": "49799.83",
+      "change": "-18.60",
+      "change_pct": "-0.0373495250887402627679652700",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:37:04-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "retrieved_at": "2026-12-23T09:42:48.088226+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          49799.828125,
+          49781.23046875
+        ],
+        "regularMarketPrice": 49781.23,
+        "regularMarketTime": 1797975424,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "^VIX",
+      "value": "17.35",
+      "prior": "17.00",
+      "change": "0.35",
+      "change_pct": "2.058823529411764705882352900",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:15:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "retrieved_at": "2026-12-23T09:42:48.101043+08:00",
+      "status": "Yahoo daily close; official latest history lags or unavailable",
+      "source_fields": {
+        "timestamps": [
+          1797840000,
+          1797926400
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          17.0,
+          17.350000381469727
+        ],
+        "regularMarketPrice": 17.35,
+        "regularMarketTime": 1797974101,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "value": "341.54",
+      "prior": "342.01",
+      "change": "-0.47",
+      "change_pct": "-0.1374228823718604719160258500",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.128352+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          342.010009765625,
+          null
+        ],
+        "regularMarketPrice": 341.54,
+        "regularMarketTime": 1797973201,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "value": "458.91",
+      "prior": "458.76",
+      "change": "0.15",
+      "change_pct": "0.032696834946377190687941400",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.111432+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          458.760009765625,
+          null
+        ],
+        "regularMarketPrice": 458.91,
+        "regularMarketTime": 1797973201,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "value": "272.83",
+      "prior": "269.62",
+      "change": "3.21",
+      "change_pct": "1.190564498182627401528076600",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.094472+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          269.6199951171875,
+          null
+        ],
+        "regularMarketPrice": 272.83,
+        "regularMarketTime": 1797973201,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "value": "289.92",
+      "prior": "290.16",
+      "change": "-0.24",
+      "change_pct": "-0.0827129859387923904052936300",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.100602+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          290.1600036621094,
+          null
+        ],
+        "regularMarketPrice": 289.92,
+        "regularMarketTime": 1797973201,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "META",
+      "value": "732.04",
+      "prior": "722.49",
+      "change": "9.55",
+      "change_pct": "1.321817603011806391783969300",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:01-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.101245+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          722.489990234375,
+          null
+        ],
+        "regularMarketPrice": 732.04,
+        "regularMarketTime": 1797973201,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "value": "134.93",
+      "prior": "141.44",
+      "change": "-6.51",
+      "change_pct": "-4.602658371040723981900452490",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:00-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.113651+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          141.44000244140625,
+          null
+        ],
+        "regularMarketPrice": 134.93,
+        "regularMarketTime": 1797973200,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "value": "392.16",
+      "prior": "391.54",
+      "change": "0.62",
+      "change_pct": "0.158349083107728456862644900",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:00-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/TSLA/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.100836+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          391.5400085449219,
+          null
+        ],
+        "regularMarketPrice": 392.16,
+        "regularMarketTime": 1797973200,
+        "priceHint": 2
+      }
+    },
+    {
+      "symbol": "TSM",
+      "value": "347.09",
+      "prior": "358.04",
+      "change": "-10.95",
+      "change_pct": "-3.058317506423863255502178530",
+      "as_of": "2026-12-22",
+      "timezone": "America/New_York",
+      "regular_market_timestamp": "2026-12-22T16:00:02-05:00",
+      "prior_date": "2026-12-21",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?period1=1797829200&period2=1798002000&interval=1d&events=history",
+      "prior_source_url": "https://api.nasdaq.com/api/quote/TSM/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-22&limit=10",
+      "retrieved_at": "2026-12-23T09:42:48.119177+08:00",
+      "status": "Yahoo regularMarketPrice dated at regular close; daily close null; official close not independently confirmed",
+      "source_fields": {
+        "timestamps": [
+          1797863400,
+          1797949800
+        ],
+        "date_labels": [
+          "2026-12-21",
+          "2026-12-22"
+        ],
+        "daily_close": [
+          358.0400085449219,
+          null
+        ],
+        "regularMarketPrice": 347.09,
+        "regularMarketTime": 1797973202,
+        "priceHint": 2
+      }
+    }
+  ],
+  "night": {
+    "date": "2026-12-23",
+    "url": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryType=2&marketCode=1&commodity_id=TX&queryDate=2026%2F12%2F23&MarketCode=1&commodity_idt=TX",
+    "contract": "TX 202701",
+    "last": 38592,
+    "change": -334,
+    "source_row": "202701 38867 38896 38053 38592 ▼-334 ▼-0.86% 32342 - - 38594 38609 47604 33839 "
+  }
+}

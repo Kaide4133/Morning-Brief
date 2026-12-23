@@ -1,0 +1,195 @@
+{
+  "crypto": {
+    "BTC": {
+      "close": 47430.1,
+      "previous": 44972.17,
+      "pct": 5.47,
+      "volume": 17800.40430568,
+      "previous_volume": 11601.28654239,
+      "volume_pct": 53.43
+    },
+    "ETH": {
+      "close": 1526.54,
+      "previous": 1483.14,
+      "pct": 2.93,
+      "volume": 165922.49143957,
+      "previous_volume": 134488.64878689,
+      "volume_pct": 23.37
+    }
+  },
+  "etf": {
+    "GLD": [
+      "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1d&interval=1m",
+      "2026-12-22T16:00:00-05:00",
+      329.68,
+      331.29,
+      "2026-12-22T16:00:00-05:00",
+      329.67999267578125,
+      6348310
+    ],
+    "TLT": [
+      "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=1d&interval=1m",
+      "2026-12-22T16:00:01-05:00",
+      79.88,
+      79.98,
+      "2026-12-22T16:00:00-05:00",
+      79.87999725341797,
+      22130315
+    ],
+    "SPY": [
+      "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1d&interval=1m",
+      "2026-12-22T16:00:00-05:00",
+      728.7,
+      731.48,
+      "2026-12-22T16:00:00-05:00",
+      728.7000122070312,
+      41289498
+    ],
+    "UUP": [
+      "https://query1.finance.yahoo.com/v8/finance/chart/UUP?range=1d&interval=1m",
+      "2026-12-22T16:00:00-05:00",
+      29.68,
+      29.69,
+      "2026-12-22T16:00:00-05:00",
+      29.68000030517578,
+      1555957
+    ]
+  },
+  "flows": {
+    "BTC": {
+      "url": "https://farside.co.uk/btc/",
+      "latest_complete_date": "2026-12-21",
+      "unit": "USD million",
+      "fund_columns": {
+        "IBIT": -102,
+        "FBTC": -100.8,
+        "BITB": 1,
+        "TBIT": -23.5,
+        "BTCO": 0,
+        "EZBC": 0,
+        "BRRR": 0,
+        "HODL": 0,
+        "BTCW": 0,
+        "MSBT": 0,
+        "GBTC": 0,
+        "BTC": 8.7
+      },
+      "reported_total": -216.6,
+      "computed_total": -216.6,
+      "sum_verified": true,
+      "newer_incomplete_date": "2026-12-22",
+      "newer_missing_funds": [
+        "IBIT",
+        "BRRR",
+        "HODL"
+      ],
+      "newer_partial_total_not_final": -85.6
+    },
+    "ETH": {
+      "url": "https://farside.co.uk/eth/",
+      "latest_complete_date": "2026-12-21",
+      "unit": "USD million",
+      "fund_columns": {
+        "ETHA": 14.6,
+        "ETHB": 0,
+        "FETH": 5.8,
+        "ETHW": 0,
+        "TETH": 0,
+        "ETHV": 0,
+        "QETH": 0,
+        "EZET": 0,
+        "MSSE": 0,
+        "ETHE": 0,
+        "ETH": 6.2
+      },
+      "reported_total": 26.6,
+      "computed_total": 26.6,
+      "sum_verified": true,
+      "newer_incomplete_date": "2026-12-22",
+      "newer_missing_funds": [
+        "ETHA",
+        "ETHB",
+        "ETHV"
+      ],
+      "newer_partial_total_not_final": 0.0
+    },
+    "gold": {
+      "instrument": "GLD",
+      "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?product=gld&exchange=NYSE&lang=en",
+      "landing_url": "https://www.spdrgoldshares.com/usa/gld/",
+      "method": "Official historical XLSX parsed with zipfile/XML; sheet2 headers verified.",
+      "date": "2026-12-21",
+      "holdings_tonnes": 1037.78,
+      "prior_date": "2026-12-18",
+      "prior_holdings_tonnes": 1039.2,
+      "holdings_change_tonnes": -1.42,
+      "flow_definition": "Physical holdings change, not USD fund cash flow or gold-price return.",
+      "newer_date_unavailable": "2026-12-22"
+    }
+  },
+  "treasury": {
+    "source_class": "Reuters via Fidelity",
+    "url": "https://www.fidelity.com/news/article/us-markets/202612221440RTRSNEWSCOMBINED_L6N47X0XO_1",
+    "source_timestamp": "2026-12-22T14:40:00-05:00",
+    "observation": "US afternoon trading snapshot; NOT official daily closing curve; individual quote clocks unspecified",
+    "unit": "percent",
+    "2Y": 4.839,
+    "10Y": 5.009,
+    "30Y": 5.409,
+    "flow_warning": "Yields are prices/rates, NOT measured capital flows.",
+    "official_curve_omitted": true
+  },
+  "dxy": {
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d",
+    "rows": [
+      {
+        "t": "2026-12-17T00:00:00-05:00",
+        "open": 106.55000305175781,
+        "high": 106.56999969482422,
+        "low": 106.01000213623047,
+        "close": 106.05000305175781,
+        "volume": 0
+      },
+      {
+        "t": "2026-12-18T00:00:00-05:00",
+        "open": 106.05000305175781,
+        "high": 106.47000122070312,
+        "low": 105.80999755859375,
+        "close": 106.29000091552734,
+        "volume": 0
+      },
+      {
+        "t": "2026-12-20T00:00:00-05:00",
+        "open": null,
+        "high": null,
+        "low": null,
+        "close": null,
+        "volume": null
+      },
+      {
+        "t": "2026-12-21T00:00:00-05:00",
+        "open": 106.43000030517578,
+        "high": 106.43000030517578,
+        "low": 106.05000305175781,
+        "close": 106.16000366210938,
+        "volume": 0
+      },
+      {
+        "t": "2026-12-22T00:00:00-05:00",
+        "open": 106.12899780273438,
+        "high": 106.18000030517578,
+        "low": 106.09600067138672,
+        "close": null,
+        "volume": 0
+      },
+      {
+        "t": "2026-12-22T20:33:01-05:00",
+        "open": 106.12899780273438,
+        "high": 106.18000030517578,
+        "low": 106.09600067138672,
+        "close": 106.14299774169922,
+        "volume": 0
+      }
+    ]
+  }
+}
