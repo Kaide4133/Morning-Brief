@@ -1,60 +1,61 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-23",
-  "valid_for_trading_date": "2026-12-23",
-  "data_as_of": "2026-12-23",
+  "date": "2026-12-24",
+  "valid_for_trading_date": "2026-12-24",
+  "data_as_of": "2026-12-24",
   "stale": false,
-  "issue_no": 152,
+  "issue_no": 153,
   "scenario": {
-    "id": "06",
-    "slug": "risk-contraction",
-    "label": "風險收縮",
+    "id": "01",
+    "slug": "trend-expansion",
+    "label": "趨勢擴張",
     "confidence": 1.0,
-    "reason": "指數跌破昨日低點與38,000點，台積電、聯發科同步走弱，方舟水位再降1.1個百分點。",
+    "reason": "方舟水位上升，費半反彈，產業價值區30檔中有21檔上漲。指數還要站穩38,000點，才能確認反彈延續。",
     "source": "manual_override",
-    "classifier_suggestion": "06"
+    "classifier_suggestion": "01"
   },
   "water": {
-    "level": 67.7,
-    "previous": 68.8,
-    "change": -1.1,
-    "direction": "falling",
-    "previous_trading_date": "2026-12-22",
-    "comparison_date": "2026-12-22",
+    "level": 68.9,
+    "previous": 67.7,
+    "change": 1.2,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-23",
+    "comparison_date": "2026-12-23",
     "comparison_is_provisional": false
   },
   "leader_policy": {
     "source": "morning_brief_editorial_policy",
-    "short_term_bias": "reduce_risk_review",
-    "risk_posture": "risk_off",
+    "short_term_bias": "increase_exposure_allowed",
+    "risk_posture": "constructive",
     "water_policy": {
-      "direction": "falling",
-      "change": -1.1,
-      "interpretation": "目前情境要求風險收縮，暫停新增曝險；先檢查過熱、非護城河與槓桿風險。"
+      "direction": "rising",
+      "change": 1.2,
+      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
     },
     "scenario_context": {
-      "id": "06",
-      "label": "風險收縮",
+      "id": "01",
+      "label": "趨勢擴張",
       "confidence": 1.0
     },
     "policy_focus": [
-      "先看指數能否站回38,000點，再看台積電能否收復開盤價2,125元。若只見金融股撐盤，不急著擴大部位。",
-      "若反彈未能站回38,000點，隨後又跌破37,830.77點，優先調節過熱部位，保留現金。",
-      "台北09:42，加權指數報37,852.55點，跌814.94點（2.11%），距早盤低點37,830.77點僅約22點。",
-      "路透報導，美國國會通過先進晶片出口限制法案。對台灣供應鏈而言，先看法案是否生效，再看受限晶片型號及出貨地區。不能把立法進度直接換算成台積電或伺服器廠的訂單損失。"
+      "先看加權指數能否站穩38,000點，再看廣達能否收復開盤價291.5元。兩者都做到，才考慮分批增加布局。",
+      "若指數跌破早盤低點37,460.48點，暫停增加部位，優先檢視過熱標的。",
+      "台北10:12，加權指數報37,860.97點，漲589.84點（1.58%），收復昨天跌幅的42%。",
+      "美國11月個人消費支出物價指數（PCE）年增3.8%，排除食品與能源後年增3.4%。核心物價月增0.2%，後續觀察長債殖利率與科技股的反應。"
     ],
-    "systemic_risk": "外資昨天賣超台股，台幣走貶。今天若大型電子股繼續破底，金融股單獨走強很難穩住指數。",
+    "systemic_risk": "美國10年期公債殖利率仍高於5%。若大型電子股回落，留意早盤低點能否守住。",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
-    "risk_bias": "risk_off",
-    "allow_add": false,
+    "risk_bias": "constructive",
+    "allow_add": true,
     "allow_trim": true,
-    "deploy_mode": "reduce_exposure",
+    "deploy_mode": "selective_add",
+    "max_initial_deploy_pct": 0.4,
     "trim": {
       "allowed": true,
-      "mode": "reduce_exposure",
+      "mode": "selective_trim",
       "max_overshoot_pct": 0.25,
       "priority": [
         "positive_return_overheated_branch",
@@ -64,18 +65,21 @@
       ]
     },
     "deploy": {
-      "allowed": false,
-      "mode": "disabled",
+      "allowed": true,
+      "mode": "selective_add",
+      "max_initial_deploy_pct": 0.4,
       "conditions": [
-        "risk_off_no_new_exposure"
+        "core_or_high_quality_only",
+        "no_chase",
+        "position_size_limited"
       ]
     },
     "rebuy": {
-      "allowed": false,
-      "mode": "disabled_until_stabilized",
+      "allowed": true,
+      "mode": "wait_for_pullback",
       "conditions": [
-        "risk_bias_improves",
-        "water_stabilizes"
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
       ]
     },
     "trim_priority": [
@@ -88,11 +92,11 @@
     "source": "morning_brief_classifier"
   },
   "editorial": {
-    "state_label": "風險收縮",
-    "summary": "指數跌破昨日低點與38,000點，台積電、聯發科同步走弱，方舟水位再降1.1個百分點。"
+    "state_label": "趨勢擴張",
+    "summary": "方舟水位上升，費半反彈，產業價值區30檔中有21檔上漲。指數還要站穩38,000點，才能確認反彈延續。"
   },
   "source": {
-    "issue_file": "data/issues/20261223.json",
-    "generated_at": "2026-12-23T09:52:55+08:00"
+    "issue_file": "data/issues/20261224.json",
+    "generated_at": "2026-12-24T10:21:17+08:00"
   }
 }

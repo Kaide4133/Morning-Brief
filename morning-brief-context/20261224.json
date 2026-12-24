@@ -1,0 +1,102 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-24",
+  "valid_for_trading_date": "2026-12-24",
+  "data_as_of": "2026-12-24",
+  "stale": false,
+  "issue_no": 153,
+  "scenario": {
+    "id": "01",
+    "slug": "trend-expansion",
+    "label": "趨勢擴張",
+    "confidence": 1.0,
+    "reason": "方舟水位上升，費半反彈，產業價值區30檔中有21檔上漲。指數還要站穩38,000點，才能確認反彈延續。",
+    "source": "manual_override",
+    "classifier_suggestion": "01"
+  },
+  "water": {
+    "level": 68.9,
+    "previous": 67.7,
+    "change": 1.2,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-23",
+    "comparison_date": "2026-12-23",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "increase_exposure_allowed",
+    "risk_posture": "constructive",
+    "water_policy": {
+      "direction": "rising",
+      "change": 1.2,
+      "interpretation": "水位上升，允許依個股訊號小額佈局；仍禁止追價。"
+    },
+    "scenario_context": {
+      "id": "01",
+      "label": "趨勢擴張",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看加權指數能否站穩38,000點，再看廣達能否收復開盤價291.5元。兩者都做到，才考慮分批增加布局。",
+      "若指數跌破早盤低點37,460.48點，暫停增加部位，優先檢視過熱標的。",
+      "台北10:12，加權指數報37,860.97點，漲589.84點（1.58%），收復昨天跌幅的42%。",
+      "美國11月個人消費支出物價指數（PCE）年增3.8%，排除食品與能源後年增3.4%。核心物價月增0.2%，後續觀察長債殖利率與科技股的反應。"
+    ],
+    "systemic_risk": "美國10年期公債殖利率仍高於5%。若大型電子股回落，留意早盤低點能否守住。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "constructive",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "selective_add",
+    "max_initial_deploy_pct": 0.4,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "selective_add",
+      "max_initial_deploy_pct": 0.4,
+      "conditions": [
+        "core_or_high_quality_only",
+        "no_chase",
+        "position_size_limited"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "趨勢擴張",
+    "summary": "方舟水位上升，費半反彈，產業價值區30檔中有21檔上漲。指數還要站穩38,000點，才能確認反彈延續。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261224.json",
+    "generated_at": "2026-12-24T10:21:17+08:00"
+  }
+}

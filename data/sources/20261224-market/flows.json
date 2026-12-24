@@ -1,0 +1,169 @@
+{
+  "cutoff": "2026-12-24T10:10:00+08:00",
+  "retrieved_at_utc": "2026-12-24T02:13:00.799036+00:00",
+  "summary_zh": "12/23美債官方殖利率2年4.86%、10年5.03%、30年5.42%，這是利率而非資金流。BTC與ETH ETF最後完整日均為12/22，分別淨流出77.3與32.5百萬美元；12/23仍缺基金資料，不可當完整總額。WGC可核11月淨流出16億美元，非隔夜流量；最新週表日期12/18但數值API未授權。隔夜BEA公布11月PCE及Q3 GDP第三估值。",
+  "treasury": {
+    "url": "https://home.treasury.gov/api/rates/daily_treasury_yield_curve/current.json",
+    "evidence": "official JSON retrieved HTTP 200",
+    "unit": "percent",
+    "primary": {
+      "schema_version": 1,
+      "render_mode": "rate_type",
+      "source": "s3://daily-interest-rates-intake-prod",
+      "complete": true,
+      "rate_type": "par_yield_curve",
+      "legacy_type": "daily_treasury_yield_curve",
+      "slug": "par-yield-curve",
+      "title": "Daily Treasury Par Yield Curve CMT Rates",
+      "published_at": "2026-12-23T20:46:45.855Z",
+      "effective_date": "2026-12-23",
+      "current": {
+        "Date": "12/23/2026",
+        "1 Mo": "4.35",
+        "1.5 Month": "4.42",
+        "2 Mo": "4.46",
+        "3 Mo": "4.46",
+        "4 Mo": "4.57",
+        "6 Mo": "4.66",
+        "1 Yr": "4.75",
+        "2 Yr": "4.86",
+        "3 Yr": "4.86",
+        "5 Yr": "4.87",
+        "7 Yr": "4.93",
+        "10 Yr": "5.03",
+        "20 Yr": "5.45",
+        "30 Yr": "5.42"
+      },
+      "source_files": [
+        "interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+        "interest-rates/current-month/par-yield-curve/xml/current-month.xml",
+        "interest-rates/current-month/par-yield-curve/view-xml/current-month.xml"
+      ]
+    },
+    "warning": "Yields are prices/rates, not actual fund-flow evidence."
+  },
+  "etf_flows": [
+    {
+      "asset": "BTC",
+      "url": "https://farside.co.uk/btc/",
+      "source": "Farside Investors fund-flow aggregator, not issuer filing",
+      "unit": "USD million",
+      "last_full_date": "2026-12-22",
+      "funds": {
+        "IBIT": 8.3,
+        "FBTC": -4.0,
+        "BITB": -45.0,
+        "TBIT": -30.5,
+        "BTCO": 0.0,
+        "EZBC": -13.3,
+        "BRRR": 0.0,
+        "HODL": 0.0,
+        "BTCW": 0.0,
+        "MSBT": 7.2,
+        "GBTC": 0.0,
+        "BTC": 0.0
+      },
+      "reported_total": -77.3,
+      "calculated_total": -77.3,
+      "latest_partial": {
+        "date": "2026-12-23",
+        "missing": [
+          "IBIT",
+          "BRRR"
+        ],
+        "displayed_partial_total": -38.9,
+        "warning": "Do not report as final net daily flow."
+      }
+    },
+    {
+      "asset": "ETH",
+      "url": "https://farside.co.uk/eth/",
+      "source": "Farside Investors fund-flow aggregator, not issuer filing",
+      "unit": "USD million",
+      "last_full_date": "2026-12-22",
+      "funds": {
+        "ETHA": -32.5,
+        "ETHB": 0.0,
+        "FETH": 0.0,
+        "ETHW": 0.0,
+        "TETH": 0.0,
+        "ETHV": 0.0,
+        "QETH": 0.0,
+        "EZET": 0.0,
+        "MSSE": 0.0,
+        "ETHE": 0.0,
+        "ETH": 0.0
+      },
+      "reported_total": -32.5,
+      "calculated_total": -32.5,
+      "latest_partial": {
+        "date": "2026-12-23",
+        "missing": [
+          "ETHA",
+          "ETHB"
+        ],
+        "displayed_partial_total": 0.0,
+        "warning": "Missing is not zero; do not report as final net daily flow."
+      }
+    }
+  ],
+  "wgc": {
+    "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+    "evidence": "official article body retrieved HTTP 200",
+    "published_date": "2026-12-08",
+    "flow_period": "2026-11",
+    "as_of": "2026-11-30",
+    "net_flow_usd_bn": -1.6,
+    "holdings_change_tonnes": -21,
+    "holdings_tonnes": 4254,
+    "aum_usd_bn": 502,
+    "regional_flow_usd_million": {
+      "North America": -1100,
+      "Europe": -709,
+      "Asia": -5.7,
+      "Other": 255
+    },
+    "rounding_warning": "Regional values are rounded independently in source; do not force equality with rounded global aggregate.",
+    "weekly_table_as_of": "2026-12-18",
+    "weekly_values_status": "Omitted: chart API HTTP 401 unauthorized",
+    "weekly_api_url": "https://fsapi-secure.gold.org/api/v12/charts/etfv2/revised/flows-chart2?break-cache=21Dec26",
+    "warning": "Monthly evidence is lagged, not an overnight flow measure."
+  },
+  "overnight_news": [
+    {
+      "title": "BEA：11月PCE年增3.8%，核心年增3.4%",
+      "source": "US Bureau of Economic Analysis",
+      "evidence_class": "official/original body verified",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "published_at_taipei": "2026-12-23T21:30:00+08:00",
+      "facts": [
+        "11月PCE物價指數月增0.1%、年增3.8%。",
+        "核心PCE月增0.2%、年增3.4%。",
+        "實質PCE月增0.3%，個人儲蓄率4.2%。"
+      ],
+      "primary_excerpt": "From the preceding month, the PCE price index for November increased 0.1 percent . Excluding food and energy, the PCE price index increased 0.2 percent. From the same month one year ago, the PCE price index for November increased 3.8 percent . Excluding food and energy, the PCE price index increased 3.4 percent from one year ago.",
+      "interpretation_boundary": "No consensus surprise or Fed-policy conclusion inferred from release alone."
+    },
+    {
+      "title": "BEA：Q3實質GDP第三估值年化成長4.3%，持平前估",
+      "source": "US Bureau of Economic Analysis",
+      "evidence_class": "official/original body verified",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "published_at_taipei": "2026-12-23T21:30:00+08:00",
+      "facts": [
+        "Q3實質GDP季增年率4.3%，與第二估值相同；Q2為2.2%。",
+        "民間國內最終銷售成長5.5%，下修0.3個百分點。"
+      ],
+      "primary_excerpt": "Real GDP increased at the same rate as in the second estimate. Upward revisions to investment and exports were offset by a downward revision to consumer spending.",
+      "interpretation_boundary": "No consensus surprise or Fed-policy conclusion inferred from release alone."
+    }
+  ],
+  "issues": [
+    "Original Treasury TextView URL returned 404; official current.json worked.",
+    "Reuters direct body returned HTTP 401; excluded Reuters claims from confirmed overnight news.",
+    "WGC weekly numeric API requires authorization; no weekly numeric values invented.",
+    "Farside 12/23 rows incomplete; use 12/22 last full rows."
+  ]
+}

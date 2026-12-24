@@ -1,0 +1,175 @@
+{
+  "regular": [
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=1m",
+      "symbol": "AAPL",
+      "regularMarketPrice": 342.43,
+      "regularMarketVolume": 24339573,
+      "chartPreviousClose": 341.54,
+      "time": "2026-12-23T16:00:01-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        342.42999267578125
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=1m",
+      "symbol": "MSFT",
+      "regularMarketPrice": 460.21,
+      "regularMarketVolume": 12419035,
+      "chartPreviousClose": 458.91,
+      "time": "2026-12-23T16:00:01-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        460.2099914550781
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=1m",
+      "symbol": "AMZN",
+      "regularMarketPrice": 273.24,
+      "regularMarketVolume": 22760861,
+      "chartPreviousClose": 272.83,
+      "time": "2026-12-23T16:00:01-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        273.239990234375
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=1d&interval=1m",
+      "symbol": "GOOGL",
+      "regularMarketPrice": 289.42,
+      "regularMarketVolume": 17970158,
+      "chartPreviousClose": 289.92,
+      "time": "2026-12-23T16:00:00-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        289.4200134277344
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?range=1d&interval=1m",
+      "symbol": "META",
+      "regularMarketPrice": 730.22,
+      "regularMarketVolume": 8088818,
+      "chartPreviousClose": 732.04,
+      "time": "2026-12-23T16:00:01-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        730.219970703125
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=1m",
+      "symbol": "NVDA",
+      "regularMarketPrice": 140.81,
+      "regularMarketVolume": 196558036,
+      "chartPreviousClose": 134.93,
+      "time": "2026-12-23T16:00:00-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        140.80999755859375
+      ]
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=1d&interval=1m",
+      "symbol": "TSLA",
+      "regularMarketPrice": 394.02,
+      "regularMarketVolume": 20768537,
+      "chartPreviousClose": 392.16,
+      "time": "2026-12-23T16:00:00-05:00",
+      "last": [
+        "2026-12-23T16:00:00-05:00",
+        394.0199890136719
+      ]
+    }
+  ],
+  "prior": [
+    [
+      "AAPL",
+      "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        341.5400085449219,
+        null
+      ]
+    ],
+    [
+      "MSFT",
+      "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        458.9100036621094,
+        null
+      ]
+    ],
+    [
+      "AMZN",
+      "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        272.8299865722656,
+        null
+      ]
+    ],
+    [
+      "GOOGL",
+      "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        289.9200134277344,
+        null
+      ]
+    ],
+    [
+      "META",
+      "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        732.0399780273438,
+        null
+      ]
+    ],
+    [
+      "NVDA",
+      "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        134.92999267578125,
+        null
+      ]
+    ],
+    [
+      "TSLA",
+      "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1797915600&period2=1798088400&interval=1d&events=history",
+      [
+        1797949800,
+        1798036200
+      ],
+      [
+        392.1600036621094,
+        null
+      ]
+    ]
+  ],
+  "definition": "New York regular session 16:00 bar. Dated Nasdaq last-sale differences preserved in market.json."
+}
