@@ -1,0 +1,418 @@
+{
+  "cutoff": "2026-12-28T09:38:00+08:00",
+  "flows": [
+    {
+      "asset": "BTC",
+      "metric": "US spot ETF net subscription/redemption flow; Farside aggregation, not issuer-direct confirmation",
+      "source_url": "https://farside.co.uk/btc/",
+      "source_date": "2026-12-24 observation; page publication timestamp unavailable",
+      "rows": [
+        {
+          "date": "2026-12-21",
+          "fund_values_usd_m": [
+            -102.0,
+            -100.8,
+            1.0,
+            -23.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.7
+          ],
+          "total_usd_m": -216.6,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-22",
+          "fund_values_usd_m": [
+            8.3,
+            -4.0,
+            -45.0,
+            -30.5,
+            0.0,
+            -13.3,
+            0.0,
+            0.0,
+            0.0,
+            7.2,
+            0.0,
+            0.0
+          ],
+          "total_usd_m": -77.3,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-23",
+          "fund_values_usd_m": [
+            58.7,
+            5.1,
+            3.3,
+            -8.6,
+            -4.7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -39.2,
+            5.2
+          ],
+          "total_usd_m": 19.8,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-24",
+          "fund_values_usd_m": [
+            135.7,
+            140.8,
+            5.2,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_usd_m": 281.7,
+          "sum_verified": true
+        }
+      ],
+      "week_total_usd_m": 7.6,
+      "evidence_class": "original aggregator table",
+      "latest_net_flow_usd_m": 281.7,
+      "fund_columns": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "TBIT",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
+      ],
+      "uncertainty": "Farside現行表已開啟、逐日加總核對；搜尋摘要曾停12/18而拒用。不是12/28隔夜新申贖，未逐一核發行商creation/redemption檔。",
+      "reader_copy": "BTC 12/24淨流入2.817億美元，但12/21–24四日合計僅760萬美元；主要回補前兩日贖回，不能寫整週強力吸金。"
+    },
+    {
+      "asset": "ETH",
+      "metric": "US spot ETF net subscription/redemption flow; Farside aggregation, not issuer-direct confirmation",
+      "source_url": "https://farside.co.uk/eth/",
+      "source_date": "2026-12-24 observation; page publication timestamp unavailable",
+      "rows": [
+        {
+          "date": "2026-12-21",
+          "fund_values_usd_m": [
+            14.6,
+            0.0,
+            5.8,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.2
+          ],
+          "total_usd_m": 26.6,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-22",
+          "fund_values_usd_m": [
+            -32.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_usd_m": -32.5,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-23",
+          "fund_values_usd_m": [
+            -13.7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_usd_m": -13.7,
+          "sum_verified": true
+        },
+        {
+          "date": "2026-12-24",
+          "fund_values_usd_m": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            36.4
+          ],
+          "total_usd_m": 36.4,
+          "sum_verified": true
+        }
+      ],
+      "week_total_usd_m": 16.8,
+      "evidence_class": "original aggregator table",
+      "latest_net_flow_usd_m": 36.4,
+      "fund_columns": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ],
+      "uncertainty": "Farside現行表已開啟、逐日加總核對；搜尋摘要曾停12/18而拒用。不是12/28隔夜新申贖，未逐一核發行商creation/redemption檔。",
+      "reader_copy": "ETH 12/24淨流入3,640萬美元，全部來自Grayscale ETH；12/21–24合計1,680萬美元，必須與BTC分開。"
+    },
+    {
+      "asset": "Gold",
+      "source_url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+      "source_date": "2026-12-21",
+      "observation_date": "2026-12-18 unless otherwise stated",
+      "evidence_class": "official WGC; older background",
+      "net_flow_usd_m": null,
+      "fact": "已讀周報文字：美國投資人帶動全球黃金ETF流入。未取得最新週可驗算金額。",
+      "reader_copy": "黃金ETF資料落後，最新週金額未核；不能由金價漲跌推定資金流向。"
+    },
+    {
+      "asset": "Gold",
+      "source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "source_date": "2026-12-08",
+      "observation_date": "2026-11-30",
+      "net_flow_usd_bn": -1.6,
+      "evidence_class": "official WGC; monthly old background only",
+      "fact": "11月實物黃金ETF淨流出16億美元，不是12/28即時流量；AUM變動不等於申贖。"
+    },
+    {
+      "asset": "USD",
+      "source_url": null,
+      "source_date": null,
+      "net_flow": null,
+      "status": "unavailable",
+      "reader_copy": "沒有同窗整體美元實際淨流入資料；美元指數、季度BOP不能替代。"
+    },
+    {
+      "asset": "US Treasuries",
+      "source_url": null,
+      "source_date": null,
+      "net_flow": null,
+      "status": "unavailable",
+      "reader_copy": "沒有最新週美債淨申購／外資淨購買核實值；殖利率、廣義債券基金不是美債流量。"
+    },
+    {
+      "asset": "Equities",
+      "source_url": null,
+      "source_date": null,
+      "net_flow": null,
+      "status": "unavailable",
+      "reader_copy": "未核到截至12/23全市場股票基金流量；只檢索到12/18刊載的12/16舊週資料摘要，不刊新數字。"
+    }
+  ],
+  "news": [
+    {
+      "id": "trump_chip",
+      "title": "川普不簽但讓晶片出口管制法案前進，不是否決或鬆綁",
+      "source_url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "source_date": "2026-12-27",
+      "original_display_time": "Dec 27, 2026, 4:26 PM; original display does not explicitly expose timezone",
+      "secondary_timestamp": "2026-12-27T16:26:13-05:00",
+      "secondary_timestamp_url": "https://www.forth.news/lists/trumpts/CiSwe8NDQcPBiXSWBaR5Q",
+      "evidence_class": "directly verified original text; timezone/seconds from secondary mirror",
+      "fact": "原貼文已開啟，川普表示不簽Export Controls Modernization Act of 2026，仍讓法案前進，稱傷害美中關係。",
+      "reader_copy": "週末科技政策焦點是晶片出口管制：川普原貼文表示「不簽、但讓法案前進」。這不是否決，更不是對中限制鬆綁；台股AI鏈先看價格是否承接政策壓力。",
+      "taiwan_mapping_inference": "台積電、先進封裝、AI伺服器、設備短線風險溢酬，實際營收影響待執行範圍。",
+      "uncertainty": "未核正式生效日；原文政治主張不是獨立證實的地緣事實或訂單。",
+      "corroborating_url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+    },
+    {
+      "id": "china_probe",
+      "title": "中國完成兩項美國貿易壁壘調查，結果尚未公布",
+      "source_url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "source_date": "2026-12-27",
+      "published_at": null,
+      "evidence_class": "Reuters partial body checked; facts visible",
+      "fact": "中國商務部稱調查完成，最終結論將適時公布。",
+      "reader_copy": "中國完成對美兩項貿易壁壘調查，但尚未公布結果；目前是反制不確定性，不是新關稅已生效。",
+      "taiwan_mapping_inference": "電子出口、設備與綠能供應鏈短線政策敏感度。",
+      "uncertainty": "尚未取得商務部原始公告及精確時刻，不推導新增稅率。"
+    },
+    {
+      "id": "iran_talks",
+      "title": "Reuters：美方先前提出直接對話，伊朗尚未回覆",
+      "source_url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
+      "readable_url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official",
+      "source_date": "2026-12-28",
+      "published_at": "2026-12-28T04:30:00+08:00",
+      "updated_at": "2026-12-28T05:16:00+08:00",
+      "event_time": "earlier in December; about three weeks before report",
+      "evidence_class": "Reuters authorized syndication body checked, Iranian official attribution",
+      "fact": "伊朗官員稱Vance較早提出直接談判，伊朗未回覆；白宮等未立即回應。",
+      "reader_copy": "美伊對話消息是數週前的邀請，伊朗尚未回覆；不是今日停火或已排定會談，油價與航運風險不能先解除。",
+      "taiwan_mapping_inference": "航空燃油、石化、航運保費與交期；不是貨櫃航運單向利多。",
+      "uncertainty": "美方未確認，沒有確定談判時程。"
+    },
+    {
+      "id": "asia_prices",
+      "title": "亞洲早盤科技期貨承壓，僅為價格快照",
+      "source_url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "readable_url": "https://www.miamiherald.com/news/business/article318752242.html",
+      "source_date": "2026-12-28 Asia / Dec 27 US",
+      "published_display": "December 27, 2026 8:09 PM",
+      "updated_display": "December 27, 2026 8:30 PM (search indexed version)",
+      "evidence_class": "Reuters syndication body checked; precise timezone metadata unavailable",
+      "fact": "內文快照Nasdaq期貨-0.56%、S&P期貨-0.3%、DXY 106.11。",
+      "reader_copy": "亞洲早盤科技期貨承壓是價格訊號，不是美股新收盤，更不是實際淨贖回。",
+      "taiwan_mapping_inference": "科技權值仍要看開盤後價格承接，不僅憑新聞判定反轉。",
+      "uncertainty": "若時刻為美東則台北09:09初刊、09:30更新；metadata抓取逾時。精確報價交主代理行情核對。",
+      "publish_numbers": false
+    }
+  ],
+  "calendar": [
+    {
+      "title": "商品貿易差額、零售／批發庫存",
+      "event_local": "2026-12-28T08:30:00-05:00",
+      "event_taipei": "2026-12-28T21:30:00+08:00",
+      "source_url": "https://schwabnetwork.beehiiv.com/p/week-ahead-d7ff8204868417aa",
+      "source_date": "2026-12-27",
+      "evidence_class": "broker calendar body checked",
+      "taiwan_mapping_inference": "出口需求與庫存，不是台股直接接單數。",
+      "uncertainty": "未另核各統計機構原始日曆；發布時間可能調整。"
+    },
+    {
+      "title": "Dallas Fed製造業調查",
+      "event_local": "2026-12-28T09:30:00-06:00",
+      "event_taipei": "2026-12-28T23:30:00+08:00",
+      "source_url": "https://www.dallasfed.org/research/surveys/tmos",
+      "source_date": null,
+      "evidence_class": "official/original",
+      "taiwan_mapping_inference": "新訂單、價格與製造需求。",
+      "uncertainty": "直接HTTP核2026段落與9:30 CT；官方不保證精確同秒上線。"
+    },
+    {
+      "title": "Case-Shiller、FHFA房價",
+      "event_local": "2026-12-29T09:00:00-05:00",
+      "event_taipei": "2026-12-29T22:00:00+08:00",
+      "source_url": "https://schwabnetwork.beehiiv.com/p/week-ahead-d7ff8204868417aa",
+      "source_date": "2026-12-27",
+      "evidence_class": "broker calendar body checked",
+      "taiwan_mapping_inference": "通膨與利率預期。",
+      "uncertainty": "未另核各統計機構原始日曆；發布時間可能調整。"
+    },
+    {
+      "title": "Chicago PMI",
+      "event_local": "2026-12-30T09:45:00-05:00",
+      "event_taipei": "2026-12-30T22:45:00+08:00",
+      "source_url": "https://schwabnetwork.beehiiv.com/p/week-ahead-d7ff8204868417aa",
+      "source_date": "2026-12-27",
+      "evidence_class": "broker calendar body checked",
+      "taiwan_mapping_inference": "製造景氣與庫存。",
+      "uncertainty": "未另核各統計機構原始日曆；發布時間可能調整。"
+    },
+    {
+      "title": "FOMC 12/8–9會議紀錄",
+      "event_local": "2026-12-30T14:00:00-05:00",
+      "event_taipei": "2026-12-31T03:00:00+08:00",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "source_date": "page footer June 24 2025; December 2026 section verified",
+      "evidence_class": "official/original",
+      "taiwan_mapping_inference": "美元、長端利率與台股高估值科技、金融再定價。",
+      "uncertainty": "會議紀錄不是新利率決議，已核年份2026。"
+    },
+    {
+      "title": "初領失業救濟金",
+      "event_local": "2026-12-31T08:30:00-05:00",
+      "event_taipei": "2026-12-31T21:30:00+08:00",
+      "source_url": "https://schwabnetwork.beehiiv.com/p/week-ahead-d7ff8204868417aa",
+      "source_date": "2026-12-27",
+      "evidence_class": "broker calendar body checked",
+      "taiwan_mapping_inference": "就業與利率路徑。",
+      "uncertainty": "未另核各統計機構原始日曆；發布時間可能調整。"
+    },
+    {
+      "title": "CES 2027展場開幕",
+      "event_local": "2027-01-06T10:00:00-08:00",
+      "event_taipei": "2027-01-07T02:00:00+08:00",
+      "source_url": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+      "source_date": null,
+      "evidence_class": "official/original",
+      "taiwan_mapping_inference": "AI PC、邊緣運算、車電題材；新品不等於訂單。",
+      "uncertainty": "美西1/6–1/9展期、1/4–1/5媒體日；另以CES官方About頁確認2027年份。"
+    },
+    {
+      "title": "台積電12月營收",
+      "event_local": "2027-01-08T13:30:00+08:00",
+      "event_taipei": "2027-01-08T13:30:00+08:00",
+      "source_url": "https://investor.tsmc.com/english/financial-calendar",
+      "source_date": null,
+      "evidence_class": "official/original",
+      "taiwan_mapping_inference": "以真實月營收驗證AI與代工需求。",
+      "uncertainty": "IR日曆可調整。"
+    },
+    {
+      "title": "台積電2026Q4法說",
+      "event_local": "2027-01-14T14:00:00+08:00",
+      "event_taipei": "2027-01-14T14:00:00+08:00",
+      "source_url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+      "source_date": null,
+      "evidence_class": "official/original",
+      "taiwan_mapping_inference": "2027資本支出、先進製程／封裝、毛利指引與設備鏈。",
+      "uncertainty": "1/4–1/13緘默期，未發言不等於需求轉弱。"
+    }
+  ],
+  "reader_ready": {
+    "flows": "ETF未支持「全面大舉回流」：BTC 12/24淨流入2.817億美元，但12/21–24只淨流入760萬美元；ETH同日3,640萬、四日1,680萬美元。黃金資料落後，美元、美債、股票同窗實際淨流量缺值；價格與殖利率不能代替流量。",
+    "news": "台股先看K線承接晶片出口管制的不確定性。川普已在原貼文表明不簽、但讓法案前進，不是限制鬆綁。中國貿易調查結果尚未公布，美伊對話也只有先前邀請，不能把風險直接判定解除。",
+    "calendar": "台北時間12/28 23:30 Dallas Fed製造業、12/31 03:00 FOMC會議紀錄；科技需求再看CES 1/6–9（美西）、台積電1/8 13:30月營收、1/14 14:00法說。",
+    "ranked_risks": [
+      "晶片管制細則與中國反制",
+      "FOMC紀錄帶動美元／長端利率重定價",
+      "中東航運風險未因談判邀請解除",
+      "年末低流動性、數據落後；單日ETF申購不證明中期反轉"
+    ]
+  },
+  "retrieved_at": "2026-12-28T09:44:40.735418+08:00",
+  "worldmonitor": {
+    "news_cached_at": "2026-12-28T01:31:35.131Z",
+    "capital_flows_cached_at": "2026-12-18T08:02:41.891Z",
+    "source_url": "https://worldmonitor.app/",
+    "finding": "新聞只作發現，以下用原文；capital_flows美國BOP／美台BIS只到2026Q2，台灣BOP缺值，2025持倉市值不是隔夜流量。排除即時判讀。"
+  }
+}

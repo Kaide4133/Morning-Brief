@@ -1,0 +1,608 @@
+{
+  "daily": {
+    "tw_index": {
+      "close": 37269.09,
+      "previous_close": 38040.02,
+      "change": -770.93,
+      "change_pct": -2.03,
+      "change_pct_unrounded": "-2.026628797776657320369442500",
+      "symbol": "TAIEX",
+      "value": "37269.09",
+      "data_as_of": "2026-12-28",
+      "timestamp": "2026-12-28T09:38:00+08:00",
+      "quote_type": "completed one-minute close",
+      "reference_date": "2026-12-24",
+      "source_ids": [
+        "twse-minute",
+        "twse-quote",
+        "twse-dec"
+      ],
+      "source_url": "https://mis.twse.com.tw/stock/api/getChartOhlcStatis.jsp?ex=tse&ch=t00.tw"
+    },
+    "futures": {
+      "close": 37379.0,
+      "previous_close": 38287.0,
+      "change": -908.0,
+      "change_pct": -2.37,
+      "change_pct_unrounded": "-2.371562149032308616501684640",
+      "contract": "TXFA7-F / 202701",
+      "name": "臺指期017",
+      "data_as_of": "2026-12-28",
+      "timestamp": "2026-12-28T09:38:00+08:00",
+      "quote_type": "completed one-minute close",
+      "reference_type": "2026-12-24 front-month settlement (NOT last close)",
+      "reference": 38287.0,
+      "previous_session_last_trade": 38306,
+      "source_ids": [
+        "taifex-list",
+        "taifex-minute",
+        "taifex-daily"
+      ],
+      "source_url": "https://mis.taifex.com.tw/futures/api/getChartData1M"
+    },
+    "basis": {
+      "value": 109.91,
+      "unit": "index points",
+      "timestamp": "2026-12-28T09:38:00+08:00",
+      "derived": true,
+      "formula": "37379 - 37269.09"
+    },
+    "foreign_oi": {
+      "data_as_of": "2026-12-24",
+      "max_complete_api_date": "2026-12-24",
+      "long": 6071,
+      "short": 105555,
+      "net": -99484,
+      "value": "-99,484口",
+      "previous_date": "2026-12-23",
+      "previous_long": 6379,
+      "previous_short": 104982,
+      "previous_net": -98603,
+      "net_change": -881,
+      "short_change": 573,
+      "long_change": -308,
+      "daily_trading_long": 50158,
+      "daily_trading_short": 51625,
+      "daily_trading_net": -1467,
+      "source_ids": [
+        "taifex-oi",
+        "taifex-oi-prior"
+      ],
+      "source_url": "https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate",
+      "scope": "TX all expiries, foreign/mainland institutional OI; not just front month"
+    },
+    "foreign_cash": {
+      "data_as_of": "2026-12-24",
+      "net_twd": 25299859370,
+      "source_id": "twse-flows",
+      "source_url": "https://www.twse.com.tw/fund/BFI82U?response=json&dayDate=20261224&type=day"
+    },
+    "sox": {
+      "close": 9743.25,
+      "previous_close": 9831.26,
+      "change": -88.01,
+      "change_pct": -0.9,
+      "change_pct_unrounded": "-0.8952057009986512410413314300",
+      "ticker": "SOX",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-SOX",
+      "source_url": "https://api.nasdaq.com/api/quote/SOX/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "9,743.25",
+          "volume": "--",
+          "open": "9,789.19",
+          "high": "9,875.96",
+          "low": "9,678.94"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "9,831.26",
+          "volume": "--",
+          "open": "9,559.72",
+          "high": "9,857.63",
+          "low": "9,499.32"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "9,662.64",
+          "volume": "--",
+          "open": "9,623.36",
+          "high": "9,685.11",
+          "low": "9,494.75"
+        }
+      ]
+    },
+    "ndx": {
+      "close": 28003.51,
+      "previous_close": 27865.04,
+      "change": 138.47,
+      "change_pct": 0.5,
+      "change_pct_unrounded": "0.496930921326508054537154800",
+      "ticker": "NDX",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-NDX",
+      "source_url": "https://api.nasdaq.com/api/quote/NDX/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "28,003.51",
+          "volume": "--",
+          "open": "27,945.75",
+          "high": "28,118.45",
+          "low": "27,938.34"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "27,865.04",
+          "volume": "--",
+          "open": "27,488.59",
+          "high": "27,879.91",
+          "low": "27,413.82"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "27,528.26",
+          "volume": "--",
+          "open": "27,504.84",
+          "high": "27,551.22",
+          "low": "27,290.38"
+        }
+      ]
+    },
+    "nasdaq": {
+      "close": 25187.15,
+      "previous_close": 25028.96,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "change_pct_unrounded": "0.632027858928217552786851700",
+      "ticker": "COMP",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-COMP",
+      "source_url": "https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "25,187.15",
+          "volume": "--",
+          "open": "25,111.05",
+          "high": "25,258.41",
+          "low": "25,108.72"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "25,028.96",
+          "volume": "--",
+          "open": "24,721.83",
+          "high": "25,039.29",
+          "low": "24,659.30"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "24,745.98",
+          "volume": "--",
+          "open": "24,737.41",
+          "high": "24,793.60",
+          "low": "24,559.45"
+        }
+      ]
+    },
+    "vix": {
+      "close": 14.82,
+      "previous_close": 15.68,
+      "change": -0.86,
+      "change_pct": -5.48,
+      "change_pct_unrounded": "-5.484693877551020408163265310",
+      "data_as_of": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "vix",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "history": [
+        {
+          "DATE": "12/22/2026",
+          "OPEN": "17.500000",
+          "HIGH": "18.220000",
+          "LOW": "17.080000",
+          "CLOSE": "17.350000"
+        },
+        {
+          "DATE": "12/23/2026",
+          "OPEN": "17.260000",
+          "HIGH": "17.500000",
+          "LOW": "15.680000",
+          "CLOSE": "15.680000"
+        },
+        {
+          "DATE": "12/24/2026",
+          "OPEN": "15.680000",
+          "HIGH": "15.690000",
+          "LOW": "14.690000",
+          "CLOSE": "14.820000"
+        }
+      ]
+    },
+    "spx": {
+      "close": 7430.93,
+      "previous_close": 7378.44,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "change_pct_unrounded": "0.711396989065439306953773400",
+      "data_as_of": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "spx",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+      "history": [
+        {
+          "DATE": "12/22/2026",
+          "SPX": "7318.070000"
+        },
+        {
+          "DATE": "12/23/2026",
+          "SPX": "7378.440000"
+        },
+        {
+          "DATE": "12/24/2026",
+          "SPX": "7430.930000"
+        }
+      ]
+    },
+    "dow": {
+      "close": 50539.1484375,
+      "previous_close": 50106.4609375,
+      "change": 432.6875,
+      "change_pct": 0.86,
+      "change_pct_unrounded": "0.863536342228819979708829300",
+      "display_close": 50539.15,
+      "data_as_of": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "yahoo-DJI",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797800400&period2=1798419600&interval=1d&events=history",
+      "source_authority": "secondary distributor fallback; Nasdaq DJI and INDU both return Symbol not exists",
+      "raw_daily_close": 50539.1484375,
+      "history": [
+        {
+          "date": "2026-12-21",
+          "close": 49799.828125
+        },
+        {
+          "date": "2026-12-22",
+          "close": 49781.23046875
+        },
+        {
+          "date": "2026-12-23",
+          "close": 50106.4609375
+        },
+        {
+          "date": "2026-12-24",
+          "close": 50539.1484375
+        }
+      ]
+    }
+  },
+  "mag7": [
+    {
+      "close": 345.67,
+      "previous_close": 342.43,
+      "change": 3.24,
+      "change_pct": 0.95,
+      "change_pct_unrounded": "0.946178781064743159185819000",
+      "ticker": "AAPL",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-AAPL",
+      "source_url": "https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$345.67",
+          "volume": "12,929,930",
+          "open": "$343.575",
+          "high": "$345.83",
+          "low": "$342.6005"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$342.43",
+          "volume": "24,437,840",
+          "open": "$342.47",
+          "high": "$343.1079",
+          "low": "$340.38"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$341.54",
+          "volume": "32,543,790",
+          "open": "$345.025",
+          "high": "$345.62",
+          "low": "$340.72"
+        }
+      ]
+    },
+    {
+      "close": 466.63,
+      "previous_close": 460.21,
+      "change": 6.42,
+      "change_pct": 1.4,
+      "change_pct_unrounded": "1.395015319093457334695030500",
+      "ticker": "MSFT",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-MSFT",
+      "source_url": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$466.63",
+          "volume": "7,264,202",
+          "open": "$465.28",
+          "high": "$466.88",
+          "low": "$462.58"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$460.21",
+          "volume": "12,496,470",
+          "open": "$458.58",
+          "high": "$460.3199",
+          "low": "$454.60"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$458.91",
+          "volume": "18,200,090",
+          "open": "$460.495",
+          "high": "$462.65",
+          "low": "$455.3501"
+        }
+      ]
+    },
+    {
+      "close": 274.21,
+      "previous_close": 273.24,
+      "change": 0.97,
+      "change_pct": 0.35,
+      "change_pct_unrounded": "0.354999268042746303615868800",
+      "ticker": "AMZN",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-AMZN",
+      "source_url": "https://api.nasdaq.com/api/quote/AMZN/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$274.21",
+          "volume": "13,949,830",
+          "open": "$274.66",
+          "high": "$275.60",
+          "low": "$273.15"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$273.24",
+          "volume": "22,893,210",
+          "open": "$273.10",
+          "high": "$273.50",
+          "low": "$270.01"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$272.83",
+          "volume": "40,073,920",
+          "open": "$270.795",
+          "high": "$273.02",
+          "low": "$269.88"
+        }
+      ]
+    },
+    {
+      "close": 292.91,
+      "previous_close": 289.42,
+      "change": 3.49,
+      "change_pct": 1.21,
+      "change_pct_unrounded": "1.205859995853776518554350100",
+      "ticker": "GOOGL",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-GOOGL",
+      "source_url": "https://api.nasdaq.com/api/quote/GOOGL/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$292.91",
+          "volume": "13,247,150",
+          "open": "$291.50",
+          "high": "$293.52",
+          "low": "$290.90"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$289.42",
+          "volume": "19,871,820",
+          "open": "$289.69",
+          "high": "$290.25",
+          "low": "$286.89"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$289.92",
+          "volume": "22,234,620",
+          "open": "$287.635",
+          "high": "$290.17",
+          "low": "$286.7172"
+        }
+      ],
+      "share_class": "Alphabet Class A"
+    },
+    {
+      "close": 736.89,
+      "previous_close": 730.22,
+      "change": 6.67,
+      "change_pct": 0.91,
+      "change_pct_unrounded": "0.913423351866560762509928500",
+      "ticker": "META",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-META",
+      "source_url": "https://api.nasdaq.com/api/quote/META/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$736.89",
+          "volume": "5,385,109",
+          "open": "$731.765",
+          "high": "$744.64",
+          "low": "$729.51"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$730.22",
+          "volume": "8,122,746",
+          "open": "$735.03",
+          "high": "$737.00",
+          "low": "$722.76"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$732.04",
+          "volume": "12,000,110",
+          "open": "$729.97",
+          "high": "$735.86",
+          "low": "$725.0801"
+        }
+      ]
+    },
+    {
+      "close": 141.83,
+      "previous_close": 140.81,
+      "change": 1.02,
+      "change_pct": 0.72,
+      "change_pct_unrounded": "0.724380370712307364533768900",
+      "ticker": "NVDA",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-NVDA",
+      "source_url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$141.83",
+          "volume": "116,821,500",
+          "open": "$140.02",
+          "high": "$143.5684",
+          "low": "$139.88"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$140.81",
+          "volume": "200,505,600",
+          "open": "$133.905",
+          "high": "$141.33",
+          "low": "$133.6065"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$134.93",
+          "volume": "206,977,700",
+          "open": "$134.895",
+          "high": "$136.45",
+          "low": "$133.89"
+        }
+      ]
+    },
+    {
+      "close": 393.52,
+      "previous_close": 394.02,
+      "change": -0.5,
+      "change_pct": -0.13,
+      "change_pct_unrounded": "-0.1268971118217349373128267600",
+      "ticker": "TSLA",
+      "data_as_of": "2026-12-24",
+      "quote_date": "2026-12-24",
+      "reference_date": "2026-12-23",
+      "timezone": "America/New_York",
+      "source_id": "nasdaq-TSLA",
+      "source_url": "https://api.nasdaq.com/api/quote/TSLA/historical?assetclass=stocks&fromdate=2026-12-21&todate=2026-12-28&limit=10",
+      "quote_type": "historical daily close",
+      "history": [
+        {
+          "date": "12/24/2026",
+          "close": "$393.52",
+          "volume": "13,762,930",
+          "open": "$399.25",
+          "high": "$399.50",
+          "low": "$393.00"
+        },
+        {
+          "date": "12/23/2026",
+          "close": "$394.02",
+          "volume": "20,913,210",
+          "open": "$391.635",
+          "high": "$394.99",
+          "low": "$385.16"
+        },
+        {
+          "date": "12/22/2026",
+          "close": "$392.16",
+          "volume": "18,438,160",
+          "open": "$387.29",
+          "high": "$393.13",
+          "low": "$382.68"
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "taiwan_open_today": true,
+    "exchange_date": "2026-12-28",
+    "quote_time": "09:38:00",
+    "rtcode": "0000",
+    "first_bar": "090100",
+    "selected_completed_bar": "093800",
+    "forming_tail_excluded": "093900",
+    "previous_trading_date": "2026-12-24",
+    "evidence": [
+      "twse-quote",
+      "twse-minute",
+      "twse-dec",
+      "twse-holiday"
+    ],
+    "reason": "Official dated active quotes/non-empty intraday bars prove 12/28 open; December completed table ends 12/24, 12/25 Constitution Day exchange holiday; 12/26-27 weekend.",
+    "us_latest_completed_date": "2026-12-24",
+    "us_calendar_evidence": "nasdaq-calendar",
+    "us_calendar_note": "12/24 early close 13:00 ET; 12/25 Christmas closed, then weekend."
+  }
+}

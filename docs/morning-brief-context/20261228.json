@@ -1,0 +1,107 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-28",
+  "valid_for_trading_date": "2026-12-28",
+  "data_as_of": "2026-12-28",
+  "stale": false,
+  "issue_no": 154,
+  "scenario": {
+    "id": "05",
+    "slug": "orderly-pullback",
+    "label": "有序回檔",
+    "confidence": 1.0,
+    "reason": "方舟水位升至69.5%，但台股已回吐上週四的反彈。先觀察37,271點附近有沒有承接；若跌破早盤低點，再提高防禦。",
+    "source": "manual_override",
+    "classifier_suggestion": "08"
+  },
+  "water": {
+    "level": 69.5,
+    "previous": 68.9,
+    "change": 0.6,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-24",
+    "comparison_date": "2026-12-24",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "defensive_hold_review",
+    "risk_posture": "defensive",
+    "water_policy": {
+      "direction": "rising",
+      "change": 0.6,
+      "interpretation": "方舟水位從12/24的68.9%升至69.5%，上升0.6個百分點。市場健康度略有改善，可布局空間增加，但早盤買盤還沒跟上。"
+    },
+    "scenario_context": {
+      "id": "05",
+      "label": "有序回檔",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看指數能否站回37,271.13點，再看廣達能否收復290.5元、台積電能否收復2,100元。",
+      "若跌破早盤低點37,208.29點，且伺服器股持續走弱，先暫緩新增布局。",
+      "台北09:38，加權指數報37,269.09點，跌770.93點（2.03%），上週四的768.89點漲幅全數回吐。",
+      "中國商務部表示已完成兩項對美貿易壁壘調查，結果尚未公布。對台灣電子出口商而言，值得關注的是後續措施是否改變出貨條件；目前不能當成新關稅已生效。"
+    ],
+    "systemic_risk": "美股波動率回落，但台股伺服器股承壓。留意加權指數能否守住37,208點早盤低點。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "defensive",
+    "allow_add": false,
+    "allow_trim": true,
+    "deploy_mode": "wait_for_pullback",
+    "rebuy_condition": [
+      "MA20_support",
+      "volume_contract",
+      "murphy_right_side_reconfirmation",
+      "water_stabilizes"
+    ],
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": false,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "water_stabilizes",
+        "support_confirmed"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "MA20_support",
+        "volume_contract",
+        "murphy_right_side_reconfirmation",
+        "water_stabilizes"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "有序回檔",
+    "summary": "方舟水位升至69.5%，但台股已回吐上週四的反彈。先觀察37,271點附近有沒有承接；若跌破早盤低點，再提高防禦。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261228.json",
+    "generated_at": "2026-12-28T09:45:39+08:00"
+  }
+}
