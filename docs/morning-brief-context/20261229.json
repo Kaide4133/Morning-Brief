@@ -1,0 +1,104 @@
+{
+  "schema_version": "morning_brief_context.v1",
+  "taxonomy_version": "ark_eight_regime.v1",
+  "date": "2026-12-29",
+  "valid_for_trading_date": "2026-12-29",
+  "data_as_of": "2026-12-29",
+  "stale": false,
+  "issue_no": 155,
+  "scenario": {
+    "id": "03",
+    "slug": "high-level-speed-control",
+    "label": "高位控速",
+    "confidence": 1.0,
+    "reason": "昨天下跌後，今早台股已收復失土，方舟水位也上升。但費半與美股大盤不同步，台灣伺服器股強弱不一；先看漲勢能否維持，不把早盤拉高當成追價理由。",
+    "source": "manual_override",
+    "classifier_suggestion": "01"
+  },
+  "water": {
+    "level": 70.5,
+    "previous": 69.5,
+    "change": 1.0,
+    "direction": "rising",
+    "previous_trading_date": "2026-12-28",
+    "comparison_date": "2026-12-28",
+    "comparison_is_provisional": false
+  },
+  "leader_policy": {
+    "source": "morning_brief_editorial_policy",
+    "short_term_bias": "increase_exposure_allowed",
+    "risk_posture": "balanced_cautious",
+    "water_policy": {
+      "direction": "rising",
+      "change": 1.0,
+      "interpretation": "方舟水位由12/28的69.5%升至70.5%，上升1個百分點。布局空間增加，但不是每檔股票都轉強。"
+    },
+    "scenario_context": {
+      "id": "03",
+      "label": "高位控速",
+      "confidence": 1.0
+    },
+    "policy_focus": [
+      "先看台積電能否站回今早開盤的2,150元，再看廣達能否收復291.5元。",
+      "若指數回吐漲幅、廣達仍落後緯創，不因群聯單日急漲就追高整個電子族群。",
+      "09:54加權報38,610.76點，漲740.42點；不只收復昨天跌幅，也高於上週四收盤。",
+      "路透報導，川普表示擬讓限制中國取得先進AI晶片的法案在未簽署下成法。這是對法案的表態，不能當成新規已生效，更不是台廠已接到或失去訂單。"
+    ],
+    "systemic_risk": "台股反彈，但美股波動回升；若權值股回落，留意早盤漲幅是否收窄。",
+    "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
+  },
+  "action_guidance": {
+    "risk_bias": "balanced_cautious",
+    "allow_add": true,
+    "allow_trim": true,
+    "deploy_mode": "slow_selective_add",
+    "max_initial_deploy_pct": 0.25,
+    "trim": {
+      "allowed": true,
+      "mode": "selective_trim",
+      "max_overshoot_pct": 0.25,
+      "priority": [
+        "positive_return_overheated_branch",
+        "non_moat_branch",
+        "leveraged_etf_overheat",
+        "low_efficiency_small_branch"
+      ]
+    },
+    "deploy": {
+      "allowed": true,
+      "mode": "slow_selective_add",
+      "max_initial_deploy_pct": 0.25,
+      "conditions": [
+        "conditional_only",
+        "core_or_high_quality_only",
+        "pullback_confirmed",
+        "no_chase"
+      ]
+    },
+    "rebuy": {
+      "allowed": true,
+      "mode": "wait_for_pullback",
+      "conditions": [
+        "sold_name_drawdown_2_to_3_pct",
+        "MA20_support",
+        "murphy_right_side_reconfirmation"
+      ]
+    },
+    "trim_priority": [
+      "positive_return_overheated_branch",
+      "non_moat_branch",
+      "leveraged_etf_overheat",
+      "low_efficiency_small_branch"
+    ],
+    "confidence": 1.0,
+    "source": "morning_brief_classifier"
+  },
+  "editorial": {
+    "state_label": "高位控速",
+    "summary": "昨天下跌後，今早台股已收復失土，方舟水位也上升。但費半與美股大盤不同步，台灣伺服器股強弱不一；先看漲勢能否維持，不把早盤拉高當成追價理由。"
+  },
+  "source": {
+    "issue_file": "data/issues/20261229.json",
+    "generated_at": "2026-12-29T10:01:21+08:00"
+  }
+}
