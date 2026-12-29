@@ -119,13 +119,14 @@
           </div>
         </div>
         <div class="countdown-panel">
-          {% if ark.countdown_is_source_context | default(false) %}
+          {#- Preserve the published snapshot presentation when rebuilding older issues. #}
+          {%- if date_iso < '2026-12-29' and ark.countdown_is_source_context | default(false) %}
           <div class="countdown-label">截圖更新倒數 · 非即時計時</div>
           <div class="countdown-time" data-source-countdown="true">{{ ark.update_countdown }}</div>
-          {% else %}
-          <div class="countdown-label">更新倒數 · Next Update</div>
-          <div class="countdown-time" id="holdingCountdown" aria-live="polite">30<span class="blink">:</span>00</div>
-          {% endif %}
+          {%- else %}
+          <div class="countdown-label">頁面倒數 · 30 分鐘循環</div>
+          <div class="countdown-time" id="holdingCountdown" role="timer" aria-label="頁面倒數">30<span class="blink">:</span>00</div>
+          {%- endif %}
         </div>
       </div>
 {% if indicator_display is defined %}
@@ -452,19 +453,23 @@
   if (!timer) return;
   const DURATION_MS = 30 * 60 * 1000;
   const KEY = 'kelvin-holding-countdown-v1';
+  function save(end) {
+    try { localStorage.setItem(KEY, String(end)); } catch (_) { /* In-memory timer still works. */ }
+  }
   function deadline() {
-    const saved = Number(localStorage.getItem(KEY));
+    let saved = 0;
+    try { saved = Number(localStorage.getItem(KEY)); } catch (_) { /* Storage may be disabled. */ }
     const now = Date.now();
     if (Number.isFinite(saved) && saved > now && saved <= now + DURATION_MS) return saved;
     const next = now + DURATION_MS;
-    localStorage.setItem(KEY, String(next));
+    save(next);
     return next;
   }
   let end = deadline();
   function tick() {
     const now = Date.now();
     let left = end - now;
-    if (left <= 0) { end = now + DURATION_MS; localStorage.setItem(KEY, String(end)); left = DURATION_MS; }
+    if (left <= 0) { end = now + DURATION_MS; save(end); left = DURATION_MS; }
     const s = Math.ceil(left / 1000);
     const mm = String(Math.floor(s / 60)).padStart(2, '0');
     const ss = String(s % 60).padStart(2, '0');
