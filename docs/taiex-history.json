@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_name": "Taiwan Stock Exchange (TWSE) MI_5MINS_HIST",
-  "retrieved_at": "2026-12-30T10:36:55+08:00",
+  "retrieved_at": "2026-12-30T10:35:43+08:00",
   "months": {
     "2026-05": {
       "status": "complete",
@@ -64,13 +64,9 @@
     "2026-12": {
       "status": "partial",
       "coverage_end": "2026-12-29",
-      "request_url": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201",
-      "retrieved_at": "2026-12-30T10:36:55+08:00",
-      "row_count": 20,
-      "fallback_after": [
-        "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST: <urlopen error [Errno -2] Name or service not known>",
-        "https://www.twse.com.tw/rwd/zh/indicesReport/MI_5MINS_HIST?date=20261201&response=json: <urlopen error [Errno -2] Name or service not known>"
-      ]
+      "request_url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
+      "retrieved_at": "2026-12-30T10:35:43+08:00",
+      "row_count": 20
     }
   },
   "rows": [
