@@ -1,0 +1,223 @@
+{
+  "ok": true,
+  "status": "success",
+  "stage": "complete",
+  "reason": "",
+  "runId": "2026-12-30_09-05-05",
+  "version": "20261210T155116-47ec215a27a9",
+  "trigger": "launchagent-entry",
+  "date": "2026-12-30",
+  "timezone": "Asia/Taipei",
+  "startedAt": "2026-12-30T09:05:05+08:00",
+  "finishedAt": "2026-12-30T09:09:29+08:00",
+  "generatedAt": "2026-12-30T09:09:29+08:00",
+  "elapsedSeconds": 264,
+  "elapsedHuman": "4m 24s",
+  "tokenUsage": {
+    "tokens": 0,
+    "note": "Local automation; no LLM API used by this job."
+  },
+  "runDir": "data/sources/20261230-ark",
+  "summary": {
+    "screenshots": 18,
+    "totalStocks": 77,
+    "sections": {
+      "ETF價值區": 10,
+      "ETF升溫區": 7,
+      "產業價值區": 30,
+      "產業升溫區": 30
+    },
+    "riskControl": "71.3%",
+    "axMatch": true,
+    "indicators": {
+      "全球散戶": 50,
+      "外資情緒": 14,
+      "位階增溫": 66,
+      "社交反指": 73,
+      "量能爆衝": 85
+    },
+    "indicatorsValidated": true
+  },
+  "sha256": {
+    "ark_ocr.json": "62d2826f0b8d8e5494234f2a48e5d487a767ad18e357d9c6038695478dc963a1",
+    "ark_stocks.json": "9d5396f8dd359f9408963e5afc0845fb5e4e7ec02fa6a5976d4a08c771c52bd4",
+    "ark_stocks_ax.json": "989c6a7a8177994a77461563a34f62abb9a711f74e8187129863e7190bafc4af",
+    "ark_validation.json": "347cabf2237e17061fa9717eb78d6a2c425812b5b2f8e35c58a5e81d0e2266ea",
+    "ark_indicators.json": "597e7cf7ff72ff8c24d0c1846cff2dc1a33e1d87af064d5c2b98c3f536c6f6af",
+    "00_運算五指標.png": "b836c76953a2d6fcc544a0c7be942797475b330cc93c0f187020dc670452f2a4",
+    "01_風控水位.png": "ac4cf44230c6f9538d4904fdce7b67d78f8a8099ed3d56ae5da471059eb82474",
+    "02_ETF價值區_1.png": "5f70368c82e9241fc9c1aef1591f689b41d3bb790f3bbd172dc737a08e85b3a7",
+    "03_ETF價值區_2.png": "efee3f16b8925a04a31aad82e44ccc91d63da175ae46589117b08120f78a0758",
+    "04_ETF升溫區_1.png": "a3c519f8ff8ed34f79f7194be242fa5690727efb93b6bb3250b5d27da9651c9d",
+    "05_ETF升溫區_2.png": "b192fbb91ac53da059eddd9e38d2c07897b9d2d12a5b4a0bec82ec993c618206",
+    "06_產業價值區_1.png": "0f94cf5be8b129e14f608010d55e0f86d329c26c37959a6b619bea1105e6a933",
+    "07_產業價值區_2.png": "efce8aa40fd9921c6d2e8ea1127cabed3b44ede99cf533dfe3f31fc9f82f924d",
+    "08_產業價值區_3.png": "763edbe94935c71290165647e176ef90d82769d55dc59ee6c80e6f7684fe53bb",
+    "09_產業價值區_4.png": "005c57f213004cb5181b0d42557f66122ae492ab076caf9c34980efa5f888cb5",
+    "10_產業價值區_5.png": "2f5c52423b1142736dcc7a275ce9213133a69e6a81610a5c8d1de40fa3693555",
+    "11_產業價值區_6.png": "1da3af2aaea43a2b9cb4734568d07d9be298a61deacf7d6d1e2eee0e6bd9aa03",
+    "12_產業升溫區_1.png": "64e3cb21fdc98a8b68b977498feababda495e318f333e846311b2aba0ae636a2",
+    "13_產業升溫區_2.png": "3e8b5c1edd316aee82cb3fa0edf54d3eb9b120574cfc2c8fddde3a137f3ce8c8",
+    "14_產業升溫區_3.png": "68782edfea8905aaa626079f3fe97f8c58223c7e7bcd2e1aef316c910dd221f7",
+    "15_產業升溫區_4.png": "f72323867440ca8986302f12517976469831d98663c1e7f4b11cab5266455c5a",
+    "16_產業升溫區_5.png": "6be2f721e664ae251d026c6d1f02fd130e639bd4d564fd510dfa68b2c71f9292",
+    "17_產業升溫區_6.png": "1fa649bf87c02946ba07f5f6a47a5b1c98dfe89858c8e888534ac10701dc31b9",
+    "capture_manifest.jsonl": "517e281ab81d5e059922a7cbea08e79f52fb930328259bcb820decdc0a6752fd",
+    "ark_ax_rows.jsonl": "d2bada1b3e66822d1af68ae702eb540807382515f49e5ce9b0b98d9f18b3d7a2"
+  },
+  "outputs": {
+    "ark_ocr": "data/sources/20261230-ark/ark_ocr.json",
+    "ark_stocks": "data/sources/20261230-ark/ark_stocks.json",
+    "ark_stocks_ax": "data/sources/20261230-ark/ark_stocks_ax.json",
+    "ark_validation": "data/sources/20261230-ark/ark_validation.json",
+    "ark_indicators": "data/sources/20261230-ark/ark_indicators.json"
+  },
+  "timing": {
+    "testRun": false,
+    "startedAt": "2026-12-30T09:05:05.809+08:00",
+    "finishedAt": "2026-12-30T09:09:29.513+08:00",
+    "totalSeconds": 264.514,
+    "events": [
+      {
+        "stage": "script_start",
+        "epoch": 1798592705.80928,
+        "elapsedSeconds": 0.809,
+        "timestamp": "2026-12-30T09:05:05.809+08:00"
+      },
+      {
+        "stage": "login_ready",
+        "epoch": 1798592731.1232371,
+        "elapsedSeconds": 26.123,
+        "timestamp": "2026-12-30T09:05:31.123+08:00"
+      },
+      {
+        "stage": "risk_captured",
+        "epoch": 1798592759.620264,
+        "elapsedSeconds": 54.62,
+        "timestamp": "2026-12-30T09:05:59.620+08:00"
+      },
+      {
+        "stage": "etf_value_captured",
+        "epoch": 1798592787.371744,
+        "elapsedSeconds": 82.372,
+        "timestamp": "2026-12-30T09:06:27.371+08:00"
+      },
+      {
+        "stage": "etf_heating_captured",
+        "epoch": 1798592819.313008,
+        "elapsedSeconds": 114.313,
+        "timestamp": "2026-12-30T09:06:59.313+08:00"
+      },
+      {
+        "stage": "industry_value_captured",
+        "epoch": 1798592891.16164,
+        "elapsedSeconds": 186.162,
+        "timestamp": "2026-12-30T09:08:11.161+08:00"
+      },
+      {
+        "stage": "industry_heating_captured",
+        "epoch": 1798592961.185983,
+        "elapsedSeconds": 256.186,
+        "timestamp": "2026-12-30T09:09:21.185+08:00"
+      },
+      {
+        "stage": "ocr_generated",
+        "epoch": 1798592968.9864461,
+        "elapsedSeconds": 263.986,
+        "timestamp": "2026-12-30T09:09:28.986+08:00"
+      },
+      {
+        "stage": "ax_stocks_generated",
+        "epoch": 1798592969.0980108,
+        "elapsedSeconds": 264.098,
+        "timestamp": "2026-12-30T09:09:29.098+08:00"
+      },
+      {
+        "stage": "ocr_stocks_generated",
+        "epoch": 1798592969.217599,
+        "elapsedSeconds": 264.218,
+        "timestamp": "2026-12-30T09:09:29.217+08:00"
+      },
+      {
+        "stage": "ax_ocr_validated",
+        "epoch": 1798592969.327511,
+        "elapsedSeconds": 264.328,
+        "timestamp": "2026-12-30T09:09:29.327+08:00"
+      },
+      {
+        "stage": "output_validated",
+        "epoch": 1798592969.464594,
+        "elapsedSeconds": 264.465,
+        "timestamp": "2026-12-30T09:09:29.464+08:00"
+      },
+      {
+        "stage": "complete",
+        "epoch": 1798592969.513637,
+        "elapsedSeconds": 264.514,
+        "timestamp": "2026-12-30T09:09:29.513+08:00"
+      }
+    ],
+    "segments": [
+      {
+        "from": "script_start",
+        "to": "login_ready",
+        "seconds": 25.314
+      },
+      {
+        "from": "login_ready",
+        "to": "risk_captured",
+        "seconds": 28.497
+      },
+      {
+        "from": "risk_captured",
+        "to": "etf_value_captured",
+        "seconds": 27.751
+      },
+      {
+        "from": "etf_value_captured",
+        "to": "etf_heating_captured",
+        "seconds": 31.941
+      },
+      {
+        "from": "etf_heating_captured",
+        "to": "industry_value_captured",
+        "seconds": 71.849
+      },
+      {
+        "from": "industry_value_captured",
+        "to": "industry_heating_captured",
+        "seconds": 70.024
+      },
+      {
+        "from": "industry_heating_captured",
+        "to": "ocr_generated",
+        "seconds": 7.8
+      },
+      {
+        "from": "ocr_generated",
+        "to": "ax_stocks_generated",
+        "seconds": 0.112
+      },
+      {
+        "from": "ax_stocks_generated",
+        "to": "ocr_stocks_generated",
+        "seconds": 0.12
+      },
+      {
+        "from": "ocr_stocks_generated",
+        "to": "ax_ocr_validated",
+        "seconds": 0.11
+      },
+      {
+        "from": "ax_ocr_validated",
+        "to": "output_validated",
+        "seconds": 0.137
+      },
+      {
+        "from": "output_validated",
+        "to": "complete",
+        "seconds": 0.049
+      }
+    ]
+  }
+}
