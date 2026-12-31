@@ -1,27 +1,27 @@
 {
   "schema_version": "morning_brief_context.v1",
   "taxonomy_version": "ark_eight_regime.v1",
-  "date": "2026-12-30",
-  "valid_for_trading_date": "2026-12-30",
-  "data_as_of": "2026-12-30",
+  "date": "2026-12-31",
+  "valid_for_trading_date": "2026-12-31",
+  "data_as_of": "2026-12-31",
   "stale": false,
-  "issue_no": 156,
+  "issue_no": 157,
   "scenario": {
     "id": "05",
     "slug": "orderly-pullback",
     "label": "有序回檔",
     "confidence": 1.0,
-    "reason": "昨天加權上漲904點，今早只回吐一部分；方舟水位仍升，但廣達、緯創走低。先看賣壓是否停在伺服器股，不把水位上升當成追價理由。",
+    "reason": "加權早盤跌破12/29收盤點位，11:18已從低點反彈418.85點，收復今天過半跌幅。金融仍弱，群聯、創見逆勢上漲。方舟水位僅微降，先看反彈能否擴及金融。",
     "source": "manual_override",
-    "classifier_suggestion": "02"
+    "classifier_suggestion": "08"
   },
   "water": {
-    "level": 71.3,
-    "previous": 70.5,
-    "change": 0.8,
-    "direction": "rising",
-    "previous_trading_date": "2026-12-29",
-    "comparison_date": "2026-12-29",
+    "level": 71.2,
+    "previous": 71.3,
+    "change": -0.1,
+    "direction": "falling",
+    "previous_trading_date": "2026-12-30",
+    "comparison_date": "2026-12-30",
     "comparison_is_provisional": false
   },
   "leader_policy": {
@@ -29,8 +29,8 @@
     "short_term_bias": "defensive_hold_review",
     "risk_posture": "defensive",
     "water_policy": {
-      "direction": "rising",
-      "change": 0.8,
+      "direction": "falling",
+      "change": -0.1,
       "interpretation": "目前不允許新增曝險；維持防禦檢查，等待水位、價格與情境重新確認。"
     },
     "scenario_context": {
@@ -39,12 +39,12 @@
       "confidence": 1.0
     },
     "policy_focus": [
-      "先看廣達、緯創能否站回今早開盤的287元、149元，再看台積電能否守住昨收2,140元。",
-      "若台積電失守昨收，兩家伺服器股也未收復開盤價，就不能只靠群聯上漲判定電子股轉強。",
-      "10:27加權報38,563.72點，跌0.54%；仍高於週一收盤的37,870.34點。",
-      "路透引述Google表示，Gemini測試環境的部分程式碼遭竊。公司未發現客戶資料遭存取的跡象；失竊範圍仍不明，也沒有台廠訂單受影響的證據。"
+      "先看加權能否站回39,000點，再看金融指數能否收復開盤的2,951.69點。若只有電子走高，反彈仍集中在少數族群。",
+      "若加權再跌破12/29收盤的38,774.44點，昨天漲幅就會全數回吐。屆時觀察今早低點38,490.02點能否守住。",
+      "11:18 加權跌167.04點，報38,908.87點，較早盤低點反彈418.85點，仍未站回三萬九。",
+      "聯準會在台北凌晨03:00公布12月會議紀錄。多數官員認為明年仍需進一步升息，但這次公布的不是新利率決議。"
     ],
-    "systemic_risk": "費半跌幅大於美股大盤；台股先看伺服器股能否止跌。",
+    "systemic_risk": "金融跌幅大於電子，觀察賣壓是否擴散至權值股。",
     "moorlock_use": "Use as top-level market/water/policy gate only; ticker-level seven-engine signals still decide candidates."
   },
   "action_guidance": {
@@ -98,10 +98,10 @@
   },
   "editorial": {
     "state_label": "有序回檔",
-    "summary": "昨天加權上漲904點，今早只回吐一部分；方舟水位仍升，但廣達、緯創走低。先看賣壓是否停在伺服器股，不把水位上升當成追價理由。"
+    "summary": "加權早盤跌破12/29收盤點位，11:18已從低點反彈418.85點，收復今天過半跌幅。金融仍弱，群聯、創見逆勢上漲。方舟水位僅微降，先看反彈能否擴及金融。"
   },
   "source": {
-    "issue_file": "data/issues/20261230.json",
-    "generated_at": "2026-12-30T02:36:54+00:00"
+    "issue_file": "data/issues/20261231.json",
+    "generated_at": "2026-12-31T11:25:13+08:00"
   }
 }
